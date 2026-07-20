@@ -1,8 +1,0 @@
-pyproject.toml
-bfarm_linker/__init__.py
-bfarm_linker/client.py
-fdb_inv_bfarm_linker.egg-info/PKG-INFO
-fdb_inv_bfarm_linker.egg-info/SOURCES.txt
-fdb_inv_bfarm_linker.egg-info/dependency_links.txt
-fdb_inv_bfarm_linker.egg-info/requires.txt
-fdb_inv_bfarm_linker.egg-info/top_level.txt

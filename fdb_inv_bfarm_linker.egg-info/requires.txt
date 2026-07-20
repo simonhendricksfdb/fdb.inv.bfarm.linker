@@ -1,6 +1,0 @@
-conductor-python
-playwright
-python-dotenv
-
-[dev]
-pytest
