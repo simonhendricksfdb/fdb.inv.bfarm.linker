@@ -191,14 +191,19 @@ class BfarmClient:
                 (pzn) => {
                     const text = document.body.innerText || "";
 
-                    return (
+                    const correctSearch =
                         text.includes("Pharmazentralnummer") &&
-                        text.includes(pzn) &&
-                        (
-                            text.includes("Gefundene Dokumente:") ||
-                            text.includes("Keine Dokumente")
-                        )
-                    );
+                        text.includes(pzn);
+
+                    const hasResults =
+                        text.includes("Gefundene Dokumente:");
+
+                    const hasNoResults =
+                        text.includes(
+                            "Es wurden keine mit Ihrer Suchanfrage"
+                        );
+
+                    return correctSearch && (hasResults || hasNoResults);
                 }
                 """,
                 arg=pzn,
@@ -221,7 +226,12 @@ class BfarmClient:
         if match:
             return int(match.group(1))
 
-        if "Keine Dokumente" in body_text:
+        no_result_text = (
+            "Es wurden keine mit Ihrer Suchanfrage "
+            "übereinstimmenden Dokumente gefunden."
+        )
+
+        if no_result_text in body_text:
             return 0
 
         raise RuntimeError(
