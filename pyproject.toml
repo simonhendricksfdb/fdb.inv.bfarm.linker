@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fdb-inv-bfarm-linker"
+version = "0.1.0"
+description = "Deterministic BfArM exact-PZN lookup worker for Orkes Conductor"
+requires-python = ">=3.12"
+dependencies = [
+    "conductor-python",
+    "playwright",
+    "python-dotenv"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bfarm_linker*"]

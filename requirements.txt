@@ -1,0 +1,4 @@
+conductor-python
+playwright
+python-dotenv
+pytest
