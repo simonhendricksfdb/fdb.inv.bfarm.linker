@@ -153,6 +153,11 @@ class BfarmClient:
         search_field.select_option(value="PZN")
         search_button.click()
 
+        self.page.wait_for_load_state(
+            "domcontentloaded",
+            timeout=self.timeout_ms,
+        )
+
         self._wait_for_results(pzn)
 
         body_text = self.page.locator("body").inner_text()
@@ -189,18 +194,29 @@ class BfarmClient:
             self.page.wait_for_function(
                 """
                 (pzn) => {
-                    const text = document.body.innerText || "";
+                    // During navigation, document.body can briefly be null.
+                    const body = document.body;
+
+                    if (!body) {
+                        return false;
+                    }
+
+                    const text = body.innerText || "";
 
                     const correctSearch =
-                        text.includes("Pharmazentralnummer") &&
-                        text.includes(pzn);
+                        text.includes(`Pharmazentralnummer=${pzn}`) ||
+                        (
+                            text.includes("Pharmazentralnummer") &&
+                            text.includes(pzn)
+                        );
 
                     const hasResults =
                         text.includes("Gefundene Dokumente:");
 
                     const hasNoResults =
                         text.includes(
-                            "Es wurden keine mit Ihrer Suchanfrage"
+                            "Es wurden keine mit Ihrer Suchanfrage " +
+                            "übereinstimmenden Dokumente gefunden."
                         );
 
                     return correctSearch && (hasResults || hasNoResults);
