@@ -1,0 +1,73 @@
+Kürzel	Langform
+AMP	Ampullen
+AMPD	Depotampullen
+AMPT	Trinkampullen
+ANSLB	Augen- und Nasensalbe
+AUGG	Augengel
+AUGS	Augensalbe
+AUGT	Augentropfen, Augentropfen (Emulsion), Augentropfen (Lösung), Augentropfensuspension
+BTL	Beutel
+CREM	Creme, Creme zur Anwendung auf der Haut
+DA	Druckgasinhalation (Lösung / Suspension)
+DRAG	Dragees
+EDAT	Augentropfen (Lösung im Einzeldosisbehältnis)
+EDGL	Augengel (Einzeldosisbehältnis), Augengel im Einzeldosisbehältnis
+EMUL	Emulsion zur Anwendung auf der Haut
+EMULE	Emulsion zum Einnehmen, Emulsion zur gastrointestinalen Anwendung
+EXPT	Expidettäfelchen
+FTBL	Filmtabletten
+FTBM	magensaftresistente Filmtabletten
+GEL	Gel, Gel zur Anwendung auf der Haut
+GELE	Gel zum Einnehmen
+GRAM	magensaftresistentes Granulat, magensaftresistentes Granulat zur Herstellung einer Suspension zum Einnehmen
+GRAN	befilmtes Granulat, Granulat, Granulat zur Herstellung einer Lösung / Suspension zum Einnehmen, Granulat zur Herstellung eines Sirups
+IFIJ	Injektions-/Infusionslösung, Konzentrat und Lösungsmittel zur Herstellung einer Injektions-/Infusionslösung, Konzentrat zur Herstellung einer Injektions-/Infusionslösung
+IFLG	Infusionslösung, Konzentrat zur Herstellung einer Infusionslösung / Infusionsdispersion
+IJLG	Injektionslösung
+IJSU	Injektionssuspension
+INHK	Hartkapseln mit Pulver zur Inhalation
+INHL	Lösung für einen Vernebler, Lösung zur Inhalation
+INHP	Pulver zur Inhalation
+KAPM	magensaftresistente Hartkapseln / Kapseln
+KAPR	Retardkapseln, retardierte Hart-/Weichkapseln, Hartkapseln mit veränderter Wirkstofffreisetzung
+KAPS	Kapseln, Hartkapseln, Weichkapseln
+KGUM	wirkstoffhaltige Kaugummis
+KOMB	Kombipackung
+KTAB	Kautabletten
+LOTI	Emulsion zur Anwendung auf der Haut
+LSG	Flüssigkeit / Lösung / Tropfen zum Einnehmen, Konzentrat zur Herstellung einer Lösung zum Einnehmen, Lösung zur gastrointestinalen Anwendung
+LYOP	Lyophilisat zum Einnehmen
+NCREM	Nasencreme
+NGEL	Nasengel
+NSPR	Nasenspray, Nasenspray (Lösung / Suspension)
+NTRP	Nasentropfen, Nasentropfen (Lösung / Suspension)
+PAST	Paste zur Anwendung auf der Haut
+PFLA	transdermale Pflaster, wirkstoffhaltige Pflaster
+PLVD	einzeldosiertes Pulver zur Inhalation
+PSTI	Pastillen, Lutschpastillen
+PULV	Pulver / Pulver für ein Konzentrat / Pulver und Lösungsmittel zur Herstellung einer Injektionslösung / Pulver und Lösungsmittel zur Herstellung einer Injektions- / Infusionslösung
+PULVE	Pulver zum Einnehmen, Pulver zur Herstellung einer Lösung / Suspension zum Einnehmen
+RSCHA	Rektalschaum
+RSUSP	Rektalsuspension
+SALB	Salbe, Salbe zur Anwendung auf der Haut/Nasensalbe
+SCHAU	Schaum zur Anwendung auf der Haut
+SIRP	Sirup
+SPRY	Spray zur Anwendung in der Mundhöhle
+SPRYX	Spray zur Anwendung auf der Haut (Lösung / Suspension)
+STABL	Schmelztabletten
+SUPP	Zäpfchen
+SUSP	Suspension zum Einnehmen
+SUTA	Sublingualtabletten
+TABB	Brausetabletten
+TABL	Tabletten
+TABMD	Tabletten mit veränderter Wirkstofffreisetzung
+TABR	Retardtabletten
+TABRM	magensaftresistente Retardtabletten
+TBLL	Lutschtabletten
+TBLM	magensaftresistente Tabletten
+TROP	Tropfen zum Einnehmen (Emulsion / Lösung / Suspension)
+TTAB	Tabletten zur Herstellung einer Lösung / Suspension zum Einnehmen
+UTBL	überzogene Tabletten
+VACR	Vaginalcreme
+VAGT	Vaginaltabletten
+VASP	Vaginalzäpfchen

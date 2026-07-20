@@ -1,0 +1,358 @@
+Kürzel	Langform
+_ASS	Acetylsalicylsäure
+_DMT	Dimeticon und Simeticon
+_FE2	Eisen-II
+_FIL	Filmbildner
+_PC	Paracetamol 1000 + Codeinphosphat 60
+_PC1	Paracetamol 500 + Codeinphosphat 30
+_TP	Thiamin + Pyridoxin
+ABLA	Abacavir + Lamivudin
+ACFC	Aceclofenac
+ACMN	Acemetacin
+ACVI	Aciclovir
+ADAB	Adalimumab
+ADIN	Aclidinium
+ALCA	Alfacalcidol
+ALDS	Alendronsäure
+ALTN	Almotriptan
+ALZN	Alfuzosin
+AMBN	Ambrisentan
+AMDN	Amlodipin
+APZM	Alprazolam
+AVEZ	Atorvastatin + Ezetimib
+AVSN	Atorvastatin
+AZIT	Azithromycin
+AZSN	Azilsartan
+BA	Bendroflumethiazid + Amilorid-HCl
+BACL	Baclofen
+BCFM	Beclometasondipropionat + Formoterol
+BCPR	Beclometasondipropionat
+BDFM	Budesonid + Formoterol
+BDSD	Budesonid
+BEPL	Benazepril
+BH	Benazepril + Hydrochlorothiazid
+BIAM	Bisoprolol + Amlodipin
+BIFO	Bifonazol
+BIPRO	Bimatoprost
+BITI	Bimatoprost + Timolol
+BMS1	Betamethasonvalerat
+BMS2	Betamethasondipropionat
+BMTL	Bambuterol
+BNAP	Bornaprin
+BOSN	Bosentan
+BPRD	Benperidol
+BRCR	Bromocriptin
+BRIV	Brivudin
+BRPD	Bromperidol
+BRTI	Brinzolamid + Timolol
+BRZD	Brinzolamid
+BSPL	Bisoprolol
+BTXL	Betaxolol
+BTZM	Brotizolam
+BZFT	Bezafibrat
+CAH	Candesartan + Amlodipin + Hydrochlorothiazid
+CAPL	Captopril
+CATR	Calcitriol
+CBO1	Clobetasolpropionat
+CBZM	Clobazam
+CCSD	Ciclesonid
+CCXB	Celecoxib
+CDPT	Codein
+CDZD	Chlordiazepoxid
+CEAP	Certolizumab pegol
+CEPA	Certoparin
+CFCL	Cefaclor
+CFDX	Cefadroxil
+CFLX	Cefalexin
+CFPX	Cefpodoxim
+CFRX	Cefuroxim
+CFXC	Ciprofloxacin
+CFXM	Cefixim
+CH	Captopril + Hydrochlorothiazid
+CIPL	Cilazapril
+CIZL	Cilostazol
+CLAN	Clemastin
+CLAR	Clarithromycin
+CLH	Cilazapril + Hydrochlorothiazid
+CLPL	Celiprolol
+CLPR	Clomipramin-hydrochlorid
+CLTL	Clenbuterol
+CNSN	Candesartan
+COYR	Colestyramin
+CPNL	Cloprednol
+CPTX	Chlorprothixen
+CRRT	Cromoglicinsäure + Reproterol
+CRZT	Clorazepat
+CSAM	Candesartan + Amlodipin
+CSH	Candesartan + Hydrochlorothiazid
+CTDN	Chlortalidon
+CTIN	Cetirizin
+CTP	Citalopram
+CVDL	Carvedilol
+DAFE	Darifenacin
+DAPA	Dalteparin
+DATC	Damoctocog alfa pegol 
+DCHT	Dihydrocodein
+DELT	Desloratadin
+DFET	Desfesoterodin
+DFL1	Diflucortolonvalerat
+DLNZL	Dexlansoprazol
+DMIN	Dimetinden
+DMNB	Dextromethorphan
+DMSN	Dexamethason
+DMSP	Dexamethasondihydrogenphosphat-Dinatrium
+DOPE	Donepezil
+DOTI	Dorzolamid + Timolol
+DOZD	Dorzolamid
+DPON	Darbepoetin
+DPPC	Dropropizin
+DTSR	Dutasterid
+DVEFA	Desvenlafaxin
+DXEP	Doxepin
+DXZN	Doxazosin
+DYGS	Dydrogesteron
+DZCT	Deflazacort
+EATC	Efanesoctocog alfa
+EBTN	Ebastin
+ECON	Econazolnitrat
+ECTP	Escitalopram
+ECXB	Etoricoxib
+EDDI	Estradiol + Dienogest
+EDDR	Estradiol + Drospirenon
+EDDY	Estradiol + Dydrogesteron
+EDLE	Estradiol + Levonorgestrel
+EDMX	Estradiol + Medroxyprogesteronacetat
+EDNR	Estradiol + Norethisteron
+EDPR	Estradiol + Progesteron
+EFGM	Efbemalenograstim alfa
+EFTC	Efmoroctocog alfa
+EH	Enalapril + Hydrochlorothiazid
+EL	Enalapril + Lercanidipin
+ELTN	Eletriptan
+EMZL	Esomeprazol
+EN	Enalapril + Nitrendipin
+ENCV	Entecavir
+ENPA	Enoxaparin
+ENPL	Enalapril
+EPON	Erythropoetin
+EPSN	Eprosartan
+ESH	Eprosartan + Hydrochlorothiazid
+ETCE	Etanercept
+ETFM	Etofenamat
+EZCL	Eszopiclon 
+FATN	Famotidin
+FAVI	Famciclovir
+FCND	Fluocinonid
+FCZL	Fluconazol
+FEDN	Felodipin
+FELB	Felbinac
+FETE	Fesoterodin
+FETL	Fenoterol
+FFAS	Flufenaminsäure
+FFND	Fexofenadin
+FFVL	Fluticason furoat + Vilanterol
+FIL1	Fluocinolonacetonid
+FLCN	Fluticason propionat
+FLFU	Fluticason furoat
+FMS1	Flumethasonpivalat
+FMTL	Formoterol
+FNFT	Fenofibrat
+FNSD	Flunisolid
+FNSR	Finasterid
+FNZM	Flunitrazepam
+FOPL	Fosinopril
+FPN1	Fluprednidenacetat
+FPNZ	Fluphenazin
+FPTX	Flupentixol
+FRTN	Frovatriptan
+FRZM	Flurazepam
+FSRL	Fluspirilen
+FTFM	Fluticason propionat + Formoterol
+FTSM	Fluticason propionat + Salmeterol
+FVAM	Fluvoxaminhydrogenmaleat
+FVSN	Fluvastatin
+FXET	Fluoxetin
+GATA	Galantamin
+GLCD	Gliclazid
+GLPY	Glycopyrronium
+GLQN	Gliquidon
+GMFL	Gemfibrocil
+GMPD	Glimepirid
+GOAB	Golimumab
+GRTN	Granisetron
+HCHL	Hydroxychloroquinsulfat
+HCS1	Hydrocortisonacetat
+HCS2	Hydrocortisonbutyrat
+HCS3	Hydrocortison-17-butyrat, -21-propionat
+HCSN	Hydrocortison
+HCTD	Hydrochlorothiazid
+HYTT	Hydrotalcit
+IBDS	Ibandronsäure
+ICZL	Itraconazol
+IMIP	Imipramin-hydrochlorid
+INTL	Indacaterol
+IRSN	Irbesartan
+ISH	Irbesartan + Hydrochlorothiazid
+KCON	Ketoconazol
+KTPN	Ketoprofen
+LAPRO	Latanoprost
+LATI	Latanoprost + Timolol
+LCE	Levodopa + Carbidopa + Entacapon
+LCZI	Levocetirizin
+LEVJ	Levothyroxin + Jodid
+LFGM	Lipegfilgrastim
+LFXC	Levofloxacin
+LH	Lisinopril + Hydrochlorothiazid
+LIPL	Lisinopril
+LMPZ	Levomepromazin
+LMZM	Lormetazepam
+LNZL	Lansoprazol
+LOAN	Loratadin
+LOSN	Losartan
+LOTO	Lonoctocog alfa
+LRDN	Lercanidipin
+LSAM	Losartan + Amlodipin
+LSH	Losartan + Hydrochlorothiazid
+LVSN	Lovastatin
+MACI	Macitentan
+MANS	Mianserin-hydrochlorid
+MDLN	Methylprednisolon
+MEDX	Metildigoxin
+MEFE	Metoprolol + Felodipin
+MEZM	Medazepam
+MIBN	Mirabegron
+MICI	Milnacipran
+MICN	Miconazolnitrat
+MIZL	Mizolastin
+MLPR	Melperon
+MOFU	Mometason furoat
+MOIN	Mometason furoat + Indacaterol
+MOME	Mometason
+MORO	Moroctocog alfa
+MOXM	Meloxicam
+MPLA	Methylprednisolonaceponat
+MTPL	Metoprolol
+NAPA	Nadroparin
+NAZN	Naphazolin
+NBMN	Nabumeton
+NBVL	Nebivolol
+NFXC	Norfloxacin
+NPXN	Naproxen
+NRTN	Naratriptan
+NSCP	Noscapin
+NTDN	Nitrendipin
+OAH	Olmesartan + Amlodipin + Hydrochlorothiazid
+OCTO	Octocog alfa
+ODTL	Olodaterol
+OFXC	Ofloxacin
+OLSN	Olmesartan
+OMZL	Omeprazol
+ONTN	Ondansetron
+OPPM	Opipramol
+OSAM	Olmesartan + Amlodipin
+OSH	Olmesartan + Hydrochlorothiazid
+PA	Perindopril + Amlodipin
+PAI	Perindopril + Amlodipin + Indapamid
+PALP	Paliperidon
+PCYC	Procyclidin
+PDIC	Prednicarbat
+PDLN	Prednisolon
+PEPL	Perindopril
+PERZ	Perazin
+PFGM	Pegfilgrastim
+PI	Perindopril + Indapamid
+PMZD	Pimozid
+PNZL	Pantoprazol
+POXM	Piroxicam
+PPHZ	Perphenazin
+PPON	PEG-Erythropoetin
+PRPI	Propiverin
+PRXT	Paroxetin
+PTPD	Prothipendyl
+PTSN	Pitavastatin
+PVSN	Pravastatin
+PXVH	Pentoxyverin
+QH	Quinapril + Hydrochlorothiazid
+RA	Ramipril + Amlodipin
+RAGN	Rasagilin
+RAH	Ramipril + Hydrochlorothiazid
+RAHC	Ramipril + Amlodipin + Hydrochlorothiazid
+RAPL	Ramipril
+RBZL	Rabeprazol
+RF	Ramipril + Felodipin
+RIDS	Risedronsäure
+RISP	Risperidon
+RITI	Rivastigmin
+ROXI	Roxithromycin
+RP	Ramipril + Piretanid
+RUTC	Rurioctocog alfa pegol
+RUTD	Rupatadin
+RVEZ	Rosuvastatin + Ezetimib
+RVSN	Rosuvastatin
+RZTN	Rizatriptan
+SAGL	Saxagliptin
+SATL	Salbutamol
+SCON	Sertaconazol
+SFAD	Safinamid
+SIFI	Sildenafil
+SIGL	Sitagliptin
+SIMF	Sitagliptin + Metformin
+SISN	Silodosin
+SMTC	Simoctocog alfa
+SMTL	Salmeterol
+SMTN	Sumatriptan
+SOFE	Solifenacin
+SVEZ	Simvastatin + Ezetimib
+SVSN	Simvastatin
+TAEM	Tenofoviralafenamid + Emtricitabin
+TAFI	Tadalafil
+TAFPRO	Tafluprost
+TASN	Tamsulosin
+TATI	Tafluprost + Timolol
+TBLN	Terbutalin
+TCL1	Triamcinolon acetonid
+TCLN	Triamcinolon
+TDEM	Tenofovirdisoproxil + Emtricitabin
+TEZN	Tetryzolin
+TFAL	Tenofoviralafenamid
+TFDI	Tenofovirdisoproxil
+TIML	Timolol
+TITR	Tiotropium
+TIZN	Tizanidin
+TLSN	Telmisartan
+TMPM	Trimipramin
+TMZM	Temazepam
+TODI	Tolterodin
+TOSD	Torasemid
+TRAPRO	Travoprost
+TRHX	Trihexyphenidyl
+TRPI	Trospiumchlorid
+TRPL	Trandolapril
+TRTI	Travoprost + Timolol
+TRZD	Trazodon
+TRZM	Triazolam
+TRZN	Terazosin
+TSAM	Telmisartan + Amlodipin
+TSH	Telmisartan + Hydrochlorothiazid
+TURO	Turoctocog alfa
+TURP	Turoctocog alfa pegol
+TV	Trandolapril + Verapamil
+TZPA	Tinzaparin
+UMCL	Umeclidinium
+URPL	Urapidil
+VAH	Valsartan + Amlodipin + Hydrochlorothiazid
+VAVI	Valaciclovir
+VEFA	Venlafaxin
+VGMF	Vildagliptin + Metformin
+VIGL	Vildagliptin
+VLSN	Valsartan
+VSAM	Valsartan + Amlodipin
+VSH	Valsartan + Hydrochlorothiazid
+XIPD	Xipamid
+XT	Xipamid + Triamteren
+ZCTP	Zuclopenthixol
+ZH	Zofenopril + Hydrochlorothiazid
+ZLPD	Zolpidem
+ZMTN	Zolmitriptan
+ZOPL	Zofenopril
+ZPCL	Zopiclon
