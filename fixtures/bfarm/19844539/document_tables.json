@@ -1,0 +1,4554 @@
+[
+  {
+    "table_index": 0,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Eingangsnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2202372",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Arzneimittelbezeichnung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Anzahl der Wirkstoffe im AM",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Berechnete Stärke",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Darreichungsform",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Suspension zum Einnehmen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Zielgruppe (Domain)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Mensch",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": []
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Status der Version",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "CURRENT",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Hauptversionsnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "19.0.2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 9,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Regulatorische Aktivität",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Änderung Typ IAIN",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 10,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datensatz zuletzt aktualisiert am",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "18.06.2026",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 1,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Anwendungsgebiete",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Dieses Arzneimittel wird angewendet als: - Monotherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung, bei Erwachsenen mit neu diagnostizierter Epilepsie (siehe Abschnitt 5.1); - Zusatztherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung bei Erwachsenen, Jugendlichen und Kindern ab 6 Jahren. (Stand: 10.09.2019)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 2,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Indikation/ATC-Code",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "N03AX15",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Indikation/ATC-Bedeutung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Indikation/ATC-Hierarchie",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "NERVENSYSTEM =» ANTIEPILEPTIKA =» ANTIEPILEPTIKA =» Andere Antiepileptika =» Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 3,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verkehrsfähigkeit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Ja",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Zuständigkeit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "BfArM",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 4,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Zulassungsnummer/ Registrierungsnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2202372.00.00",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum der Zulassung/Registrierung (Wirksamkeitsdatum)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "13.09.2019",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verfahrenstyp",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "DCP - europäisches dezentrales Verfahren",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Antragsart",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Zulassung (DCP) mit Bezugnahme und weiteren Unterlagen (hybrid) gem. §25b (3) AMG i.V.m. Art. 10(3) RL 2001/83",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Arzneimitteltyp",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Status",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "verlängert",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum der Verlängerung (Wirksamkeitsdatum)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "10.10.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 5,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Stammnummer zur Eingangsnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2202372",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 6,
+    "id": null,
+    "class_name": "default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bescheidart",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Bescheid- datum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TH",
+            "text": "Dauer der Gültig- keit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TH",
+            "text": "Datum der Post- zustell- urkunde",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TH",
+            "text": "Bundes- anzeiger- datum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TH",
+            "text": "Bundes- anzeiger- nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TH",
+            "text": "Regulatorische Aktivität",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Zulassung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "10.09.2019",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "5 Jahre",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "13.09.2019",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "08.09.2020",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "486",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Verlängerung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "10.10.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "Unbefristet",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "10.10.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 7,
+    "id": null,
+    "class_name": "default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bescheidart",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Bescheiddatum/ Abschlussdatum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TH",
+            "text": "Datum der Postzustell- urkunde",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TH",
+            "text": "Bundes- anzeiger- datum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TH",
+            "text": "Bundes- anzeiger- nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TH",
+            "text": "Regulatorische Aktivität",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Kenntnisnahme (bei Änderungen)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "03.06.2026",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "Änderung Typ IAIN",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 8,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "EU-Verfahrensnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "DE/H/5669/001/DC",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 9,
+    "id": null,
+    "class_name": "default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "EU-Staat",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "EU-Funktion",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TH",
+            "text": "EU-Arzneimittelbezeichnung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TH",
+            "text": "EU-Zulassungsnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TH",
+            "text": "EU-Zulassungsdatum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Deutschland",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "RMS",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 10,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PU-Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "3000816",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Name",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Desitin Arzneimittel GmbH",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Straße Hausnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Weg beim Jäger 214",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PLZ Ort",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "22335 Hamburg",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Regierungsbezirk",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bundesland",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Hamburg",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Land",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Deutschland",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 11,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PU-Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "3000816",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Name",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Desitin Arzneimittel GmbH",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Straße Hausnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Weg beim Jäger 214",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PLZ Ort",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "22335 Hamburg",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Regierungsbezirk",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bundesland",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Hamburg",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Land",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Deutschland",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 12,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PU-Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "8102792",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Name",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Hetero Labs Limited (BS 1)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Straße Hausnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Unit-I, Survey No. 10, I.D.A. -",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "PLZ Ort",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Land",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Indien",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 13,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Anzahl der Teile (Pharmazeutische Produkte, PPT)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 14,
+    "id": null,
+    "class_name": "pharmaceuticalProductTable document",
+    "caption": "Teil 1 - Suspension zum Einnehmen",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer des PPT",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Reihenfolge des PPT",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Name",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Darreichungsform des PPT",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Suspension zum Einnehmen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Anwendungsart",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "zum Einnehmen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Mengenangabe Bezugsmenge",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": "unitOfMeasure"
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1 Milliliter",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Anzahl der Wirkstoffe im PPT",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 15,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "ASK-Nr.",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Stoffname",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TH",
+            "text": "Potenz",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TH",
+            "text": "Mengen- operator",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TH",
+            "text": "Stoffmenge",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TH",
+            "text": "Stoffmenge maximal",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TH",
+            "text": "Maßeinheit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TH",
+            "text": "Bemerkung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TH",
+            "text": "Nr.",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "23052",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "20",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "Milligramm",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 16,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "ASK-Nr.",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Stoffname",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TH",
+            "text": "Potenz",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TH",
+            "text": "Mengen- operator",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TH",
+            "text": "Stoffmenge",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TH",
+            "text": "Stoffmenge maximal",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TH",
+            "text": "Maßeinheit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TH",
+            "text": "Bemerkung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TH",
+            "text": "Nr.",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "01730",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Natriummethyl-4-hydroxybenzoat (Ph.Eur.)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "01420",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Natriumpropyl-4-hydroxybenzoat (Ph.Eur.)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "3",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "30526",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Sucralose",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "4",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "02585",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Docusat-Natrium",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "5",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "10877",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Xanthangummi",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "6",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "00213",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Natriumdihydrogenphosphat-Dihydrat",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "7",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "01878",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Kaliummonohydrogenphosphat (Ph.Eur.)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "8",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "32341",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Erdbeer-Aroma, natürlich, Pulver, SC 611929, International Flavors & Fragrances (IFF)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "9",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 9,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "12836",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Phosphorsäure 85%",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "10",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 10,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "00341",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Gereinigtes Wasser",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "11",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 11,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "30102",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Aroma zur Maskierung, natürlich, Pulver, SC 202039, International Flavors & Fragrances (IFF)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "12",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 12,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "32701",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Süßeverfeinerungs-Aroma, Pulver, natürlich, SN 968713, International Flavors & Fragrances (IFF)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 2,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 3,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 4,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 5,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 6,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 7,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 8,
+            "tag": "TD",
+            "text": "13",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 17,
+    "id": null,
+    "class_name": "pharmaceuticalProductTable document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Darreichungsform",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Schüttellösung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Darreichungsform, verkürzt",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Mixtur",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 18,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Wirkstoffbezeichnung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Wirkstärke",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "20 mg/ml",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 19,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Pharmazentralnummern (PZN)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "15785805, 19844539, 15432171",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 20,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Packungsgrößen-ID",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2202372_1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Packungsgröße",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Originalpackung 250 ml",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Äußere Behältnisse",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1 x Faltschachtel",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Innere Behältnisse",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1 x 250 Milliliter, Flasche, Braunglas",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verschluss",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Beigefügtes Medizinprodukt",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verkaufsabgrenzung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "verschreibungspflichtig",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Rechtsgrundlage für Vertrieb",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "verschreibungspflichtig gemäß § 48(1),(2)2 AMG",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Dauer der Haltbarkeit der Packung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "3 Jahr(e)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 9,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Dauer der Haltbarkeit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Originalverschlossene Packung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 10,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Lagerungs- bzw. Transportbedingungen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Lagerung: In Originalverpackung aufbewahren",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 11,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Besonderheiten",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 21,
+    "id": null,
+    "class_name": "document",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Packungsgrößen-ID",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2202372_2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Packungsgröße",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Originalpackung 500 ml",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Äußere Behältnisse",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1 x Faltschachtel",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Innere Behältnisse",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2 x 250 Milliliter, Flasche, Braunglas",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verschluss",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Beigefügtes Medizinprodukt",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Verkaufsabgrenzung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "verschreibungspflichtig",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Rechtsgrundlage für Vertrieb",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "verschreibungspflichtig gemäß § 48(1),(2)2 AMG",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Dauer der Haltbarkeit der Packung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "3 Jahr(e)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 9,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Dauer der Haltbarkeit",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Originalverschlossene Packung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 10,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Lagerungs- bzw. Transportbedingungen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "Lagerung: In Originalverpackung aufbewahren",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 11,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Besonderheiten",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 22,
+    "id": null,
+    "class_name": "default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "SiMerk--Rx-J: Sicherheitsmerkmal Pflicht - Verschreibungspflichtiges Arzneimittel (Rx), das die Sicherheitsmerkmale nach Artikel 54 Buchstabe o der Richtlinie 2001/83/EG und der Delegierten VO (EU) 2016/161 tragen muss",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 23,
+    "id": null,
+    "class_name": "document",
+    "caption": "Pharmakovigilanzverfahren",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Stufenplannummer oder PSUR-Datenbank-Nummer (national)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "EMEA-H-C-PSUSA-00003152-202003",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bezeichnung des Risikoverfahrens",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "AM mit Wirkstoff Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art des Risikoverfahrens",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "(Europäische) PhVig-Verfahrensnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "EMEA-H-C-PSUSA-00003152-202003",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Risikobeschreibung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Abschließendes Ergebnis",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Abschlussdatum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -",
+            "colspan": "2",
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Maßnahme(n) Laufende Nummer 2 Start der Maßnahme 07.02.2021 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 1 Start der Maßnahme 04.02.2021 Art der Maßnahme n/a Ende der Maßnahme -",
+            "colspan": "2",
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 24,
+    "id": null,
+    "class_name": "document",
+    "caption": "Entscheidung(en)",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "07.02.2021",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Gremium",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Nummer des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "04.02.2021",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Gremium",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Nummer des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 25,
+    "id": null,
+    "class_name": "document",
+    "caption": "Maßnahme(n)",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Start der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "07.02.2021",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Ende der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Start der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "04.02.2021",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Ende der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 26,
+    "id": null,
+    "class_name": "document",
+    "caption": "Pharmakovigilanzverfahren",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Stufenplannummer oder PSUR-Datenbank-Nummer (national)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "EMEA-H-C-PSUSA-00003152-202203",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Bezeichnung des Risikoverfahrens",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "AM mit Wirkstoff Zonisamid",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art des Risikoverfahrens",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "(Europäische) PhVig-Verfahrensnummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "EMEA-H-C-PSUSA-00003152-202203",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Risikobeschreibung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Abschließendes Ergebnis",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Abschlussdatum",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -",
+            "colspan": "2",
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 8,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Maßnahme(n) Laufende Nummer 1 Start der Maßnahme 23.02.2023 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 2 Start der Maßnahme 21.03.2023 Art der Maßnahme n/a Ende der Maßnahme -",
+            "colspan": "2",
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 27,
+    "id": null,
+    "class_name": "document",
+    "caption": "Entscheidung(en)",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "21.03.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Gremium",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Nummer des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Datum des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "23.02.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Gremium",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Nummer des Beschlusses der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 28,
+    "id": null,
+    "class_name": "document",
+    "caption": "Maßnahme(n)",
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "1",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Start der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "23.02.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 2,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 3,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Ende der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 4,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Laufende Nummer",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "2",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 5,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Start der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "21.03.2023",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 6,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Art der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "n/a",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 7,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Ende der Maßnahme",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "-",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "table_index": 29,
+    "id": null,
+    "class_name": "default",
+    "caption": null,
+    "rows": [
+      {
+        "row_index": 0,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TH",
+            "text": "Historische Arzneimittelbezeichnung",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TH",
+            "text": "Gültig ab",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      },
+      {
+        "row_index": 1,
+        "cells": [
+          {
+            "cell_index": 0,
+            "tag": "TD",
+            "text": "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          },
+          {
+            "cell_index": 1,
+            "tag": "TD",
+            "text": "27.03.2025",
+            "colspan": null,
+            "rowspan": null,
+            "class_name": null
+          }
+        ]
+      }
+    ]
+  }
+]

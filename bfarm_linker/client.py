@@ -2,16 +2,23 @@ from __future__ import annotations
 
 import re
 from dataclasses import asdict, dataclass
+from datetime import datetime, timezone
 from typing import Any
+from urllib.parse import parse_qs, urlparse
 
 from playwright.sync_api import (
     Browser,
     BrowserContext,
+    Locator,
     Page,
     Playwright,
     TimeoutError as PlaywrightTimeoutError,
     expect,
     sync_playwright,
+)
+
+from bfarm_linker.document_parser import (
+    parse_document_tables,
 )
 
 
@@ -31,6 +38,10 @@ SEARCH_BUTTON_SELECTOR = (
     '[id="searchForm:searchInputsComponent:suchestarten"]'
 )
 
+DOCUMENT_LINK_SELECTOR = (
+    'a[href*="/amguifree/am/docoutput/jpadocdisplay.xhtml"]'
+)
+
 
 @dataclass(frozen=True)
 class BfarmRecord:
@@ -40,6 +51,8 @@ class BfarmRecord:
     entry_number: str
     approval_number: str
     version: str
+    document_url: str | None
+    global_document_id: str | None
 
 
 class BfarmClient:
@@ -97,6 +110,15 @@ class BfarmClient:
             )
 
         return self._page
+
+    @property
+    def context(self) -> BrowserContext:
+        if self._context is None:
+            raise RuntimeError(
+                "The BfArM browser context has not been started."
+            )
+
+        return self._context
 
     def open_search_page(self) -> None:
         """Open BfArM and accept the terms page when displayed."""
@@ -187,6 +209,78 @@ class BfarmClient:
             "records": records,
         }
 
+    def get_document_output(
+        self,
+        document_url: str,
+        *,
+        global_document_id: str | None = None,
+    ) -> dict[str, Any]:
+        """
+        Open and parse one BfArM structured product-document record.
+
+        A second page is used so the search page remains available for
+        subsequent PZN searches.
+        """
+
+        if not document_url:
+            raise ValueError(
+                "A BfArM document URL is required."
+            )
+
+        if global_document_id is None:
+            global_document_id = (
+                self._extract_global_document_id(
+                    document_url
+                )
+            )
+
+        detail_page = self.context.new_page()
+        detail_page.set_default_timeout(
+            self.timeout_ms
+        )
+
+        try:
+            detail_page.goto(
+                document_url,
+                wait_until="domcontentloaded",
+                timeout=self.timeout_ms,
+            )
+
+            self._wait_for_document_output(
+                detail_page
+            )
+
+            tables = self._extract_document_tables(
+                detail_page
+            )
+
+            parsed_document = parse_document_tables(
+                tables,
+                document_url=document_url,
+                global_document_id=(
+                    global_document_id
+                ),
+            )
+
+            parsed_document[
+                "provenance"
+            ]["retrieved_at"] = (
+                datetime.now(
+                    timezone.utc
+                ).isoformat()
+            )
+
+            parsed_document[
+                "provenance"
+            ]["page_title"] = (
+                detail_page.title()
+            )
+
+            return parsed_document
+
+        finally:
+            detail_page.close()
+
     def _wait_for_results(self, pzn: str) -> None:
         """Wait until BfArM has rendered the current PZN result."""
 
@@ -231,6 +325,42 @@ class BfarmClient:
                 f"Timed out waiting for BfArM result for PZN {pzn}."
             ) from error
 
+    def _wait_for_document_output(
+        self,
+        page: Page,
+    ) -> None:
+        """
+        Wait until the structured BfArM record is fully available.
+        """
+
+        try:
+            page.wait_for_function(
+                """
+                () => {
+                    const body = document.body;
+
+                    if (!body) {
+                        return false;
+                    }
+
+                    const text = body.innerText || "";
+
+                    return (
+                        text.includes("Eingangsnummer") &&
+                        text.includes("Arzneimittelbezeichnung") &&
+                        text.includes("Darreichungsform")
+                    );
+                }
+                """,
+                timeout=self.timeout_ms,
+            )
+
+        except PlaywrightTimeoutError as error:
+            raise RuntimeError(
+                "Timed out waiting for the BfArM "
+                "document-output record."
+            ) from error
+
     @staticmethod
     def _extract_result_count(body_text: str) -> int:
         match = re.search(
@@ -254,7 +384,54 @@ class BfarmClient:
             "Could not determine the BfArM result count."
         )
 
-    def _extract_records(self) -> list[dict[str, str]]:
+    @staticmethod
+    def _extract_global_document_id(
+        document_url: str,
+    ) -> str | None:
+        query = parse_qs(
+            urlparse(document_url).query
+        )
+
+        values = query.get("globalDocId")
+
+        if not values:
+            return None
+
+        return values[0] or None
+
+    def _extract_document_reference(
+        self,
+        row: Locator,
+    ) -> tuple[str | None, str | None]:
+        links = row.locator(
+            DOCUMENT_LINK_SELECTOR
+        )
+
+        if links.count() == 0:
+            return None, None
+
+        resolved_url = links.first.evaluate(
+            "(link) => link.href"
+        )
+
+        if not isinstance(
+            resolved_url,
+            str,
+        ) or not resolved_url:
+            return None, None
+
+        global_document_id = (
+            self._extract_global_document_id(
+                resolved_url
+            )
+        )
+
+        return (
+            resolved_url,
+            global_document_id,
+        )
+
+    def _extract_records(self) -> list[dict[str, Any]]:
         """Locate the BfArM results table and extract its records."""
 
         tables = self.page.locator("table")
@@ -278,13 +455,14 @@ class BfarmClient:
             ):
                 continue
 
-            records: list[dict[str, str]] = []
+            records: list[dict[str, Any]] = []
             rows = table.locator("tr")
 
             for row_index in range(rows.count()):
+                row = rows.nth(row_index)
+
                 cells = (
-                    rows.nth(row_index)
-                    .locator("td")
+                    row.locator("td")
                     .all_inner_texts()
                 )
 
@@ -296,6 +474,13 @@ class BfarmClient:
                 if len(cells) < 7:
                     continue
 
+                (
+                    document_url,
+                    global_document_id,
+                ) = self._extract_document_reference(
+                    row
+                )
+
                 record = BfarmRecord(
                     drug_name=cells[1],
                     drug_form=cells[2],
@@ -303,6 +488,10 @@ class BfarmClient:
                     entry_number=cells[4],
                     approval_number=cells[5],
                     version=cells[6],
+                    document_url=document_url,
+                    global_document_id=(
+                        global_document_id
+                    ),
                 )
 
                 records.append(asdict(record))
@@ -312,4 +501,47 @@ class BfarmClient:
         raise RuntimeError(
             "BfArM returned records, but the results table "
             "could not be located."
+        )
+
+    @staticmethod
+    def _extract_document_tables(
+        page: Page,
+    ) -> list[dict[str, Any]]:
+        """
+        Extract the complete table structure from a document-output page.
+        """
+
+        return page.locator("table").evaluate_all(
+            """
+            tables => tables.map((table, tableIndex) => ({
+                table_index: tableIndex,
+                id: table.id || null,
+                class_name: table.className || null,
+                caption: table.caption
+                    ? (table.caption.innerText || "")
+                        .replace(/\\s+/g, " ")
+                        .trim()
+                    : null,
+                rows: Array.from(table.rows).map(
+                    (row, rowIndex) => ({
+                        row_index: rowIndex,
+                        cells: Array.from(row.cells).map(
+                            (cell, cellIndex) => ({
+                                cell_index: cellIndex,
+                                tag: cell.tagName,
+                                text: (cell.innerText || "")
+                                    .replace(/\\s+/g, " ")
+                                    .trim(),
+                                colspan:
+                                    cell.getAttribute("colspan"),
+                                rowspan:
+                                    cell.getAttribute("rowspan"),
+                                class_name:
+                                    cell.className || null
+                            })
+                        )
+                    })
+                )
+            }))
+            """
         )
