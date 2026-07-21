@@ -3,7 +3,9 @@ from __future__ import annotations
 import json
 from types import SimpleNamespace
 
-from orchestration.handlers.bfarm_lookup_batch import bfarmLookupBatch
+from orchestration.handlers.bfarm_lookup_batch import (
+    bfarmLookupBatch,
+)
 
 
 TEST_INPUT = {
@@ -14,6 +16,8 @@ TEST_INPUT = {
             "source_name": "ZONISAMID DESITIN 20MG/ML",
             "source_form": "SUSP",
             "source_pack_size": 250,
+            "source_pack_unit": "ml",
+            "source_pack_text": "250 ml",
         },
         {
             "source_row": 2,
@@ -21,6 +25,8 @@ TEST_INPUT = {
             "source_name": "ZONISAMID ARISTO 25MG",
             "source_form": "KAPS",
             "source_pack_size": 28,
+            "source_pack_unit": "unit",
+            "source_pack_text": "28 Stück",
         },
         {
             "source_row": 20,
@@ -28,11 +34,15 @@ TEST_INPUT = {
             "source_name": "ZONEGRAN 50MG B",
             "source_form": "KAPS",
             "source_pack_size": 28,
+            "source_pack_unit": "unit",
+            "source_pack_text": "28 Stück",
         },
     ],
     "headless": False,
     "timeout_ms": 60_000,
     "pause_between_searches_ms": 500,
+    "include_document_details": True,
+    "include_pack_presentations": True,
 }
 
 

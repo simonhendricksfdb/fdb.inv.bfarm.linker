@@ -1,0 +1,113 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from bfarm_linker.document_parser import (
+    parse_document_tables,
+)
+from bfarm_linker.enrichment import (
+    enrich_match_result,
+)
+
+
+FIXTURE_PATH = Path(
+    "fixtures/bfarm/19844539/document_tables.json"
+)
+
+
+def parsed_document() -> dict:
+    tables = json.loads(
+        FIXTURE_PATH.read_text(
+            encoding="utf-8"
+        )
+    )
+
+    return parse_document_tables(tables)
+
+
+def base_match_result(
+    pzn: str = "19844539",
+) -> dict:
+    return {
+        "source_row": 1,
+        "pzn": pzn,
+        "status": "VERIFIED_PZN_MATCH",
+        "validation": {
+            "name_compatible": True,
+            "strength_compatible": True,
+            "form_compatible": True,
+        },
+    }
+
+
+def test_ready_for_product_and_pack_mapping() -> None:
+    result = enrich_match_result(
+        {
+            "source_pack_size": 250,
+            "source_pack_unit": "ml",
+        },
+        base_match_result(),
+        parsed_document(),
+    )
+
+    assert result["enrichment_status"] == "ENRICHED"
+    assert result["mapping_readiness"] == (
+        "READY_FOR_PRODUCT_AND_PACK_MAPPING"
+    )
+
+    assert result["mapping_evidence"][
+        "pzn_document_membership"
+    ] == "CONFIRMED"
+
+    assert result["mapping_evidence"][
+        "atc_available"
+    ] is True
+
+    assert result["bfarm_pack_match"][
+        "matching_pack_ids"
+    ] == ["2202372_1"]
+
+
+def test_ready_for_product_only_without_pack_unit() -> None:
+    result = enrich_match_result(
+        {
+            "source_pack_size": 250,
+        },
+        base_match_result(),
+        parsed_document(),
+    )
+
+    assert result["enrichment_status"] == "ENRICHED"
+    assert result["mapping_readiness"] == (
+        "READY_FOR_PRODUCT_MAPPING"
+    )
+
+    assert result["bfarm_pack_match"][
+        "status"
+    ] == "PACK_NOT_VALIDATED"
+
+
+def test_document_pzn_conflict_requires_review() -> None:
+    result = enrich_match_result(
+        {
+            "source_pack_size": 250,
+            "source_pack_unit": "ml",
+        },
+        base_match_result(
+            pzn="99999999",
+        ),
+        parsed_document(),
+    )
+
+    assert result["enrichment_status"] == (
+        "DOCUMENT_PZN_CONFLICT"
+    )
+
+    assert result["mapping_readiness"] == (
+        "REVIEW_REQUIRED"
+    )
+
+    assert result["mapping_evidence"][
+        "pzn_document_membership"
+    ] == "CONFLICT"
