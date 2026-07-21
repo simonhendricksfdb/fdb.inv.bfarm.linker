@@ -385,11 +385,11 @@ def match_source_pack(
         candidates = filtered
         applied_attributes.append(source_key)
 
-    matching_pack_ids = [
+    matching_pack_ids = sorted(
         pack.get("bfarm_pack_id")
         for pack in candidates
         if pack.get("bfarm_pack_id")
-    ]
+    )
 
     if len(candidates) == 1:
         return {

@@ -7,6 +7,7 @@ from conductor.client.worker.worker_task import worker_task
 
 from bfarm_linker.client import BfarmClient
 from bfarm_linker.enrichment import (
+    apply_mapping_decision_fields,
     enrich_match_result,
 )
 from bfarm_linker.matching import (
@@ -234,6 +235,13 @@ def bfarmLookupBatch(task):
                 )
 
             results.append(result)
+
+    # Apply the same explicit mapping decision fields to
+    # successful, unmatched, invalid and failed records.
+    results = [
+        apply_mapping_decision_fields(result)
+        for result in results
+    ]
 
     status_counts = dict(
         Counter(

@@ -111,3 +111,31 @@ def test_document_pzn_conflict_requires_review() -> None:
     assert result["mapping_evidence"][
         "pzn_document_membership"
     ] == "CONFLICT"
+
+
+def test_ambiguous_pack_is_ready_for_product_mapping() -> None:
+    document = parsed_document()
+
+    document["pack_presentations"].append(
+        {
+            **document["pack_presentations"][0],
+            "bfarm_pack_id": "SECOND_250_ML_PACK",
+        }
+    )
+
+    result = enrich_match_result(
+        {
+            "source_pack_size": 250,
+            "source_pack_unit": "ml",
+        },
+        base_match_result(),
+        document,
+    )
+
+    assert result["bfarm_pack_match"]["status"] == (
+        "AMBIGUOUS_PRESENTATION_MATCH"
+    )
+
+    assert result["mapping_readiness"] == (
+        "READY_FOR_PRODUCT_MAPPING_PACK_REVIEW_REQUIRED"
+    )

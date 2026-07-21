@@ -542,14 +542,14 @@ def _parse_pzns(
         "",
     )
 
-    return [
+    return sorted(
         pzn.strip()
         for pzn in raw_value.split(",")
         if re.fullmatch(
             r"\d{8}",
             pzn.strip(),
         )
-    ]
+    )
 
 
 def _parse_declared_strengths(
