@@ -12,6 +12,12 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 if str(REPOSITORY_ROOT) not in sys.path:
     sys.path.insert(0, str(REPOSITORY_ROOT))
 
+from bfarm_linker.festbetrag_pack_context import (  # noqa: E402
+    add_festbetrag_context,
+)
+from bfarm_linker.reference_data import (  # noqa: E402
+    load_dosage_forms,
+)
 from bfarm_linker.source_adapter import (  # noqa: E402
     dsv_product_to_orkes_record,
 )
@@ -64,6 +70,16 @@ def parse_arguments() -> argparse.Namespace:
     )
 
     parser.add_argument(
+        "--festbetraege-jsonl",
+        type=Path,
+        default=None,
+        help=(
+            "Optional parsed Festbeträge JSONL used to add "
+            "PZN-level pack context."
+        ),
+    )
+
+    parser.add_argument(
         "--overwrite",
         action="store_true",
         help="Allow existing batch files to be replaced",
@@ -83,6 +99,15 @@ def validate_arguments(args: argparse.Namespace) -> None:
     ):
         raise SystemExit(
             "--snapshot-date must use YYYYMMDD format"
+        )
+
+    if (
+        args.festbetraege_jsonl is not None
+        and not args.festbetraege_jsonl.is_file()
+    ):
+        raise SystemExit(
+            "Festbeträge JSONL does not exist: "
+            f"{args.festbetraege_jsonl}"
         )
 
     if not 1 <= args.batch_size <= MAX_BATCH_SIZE:
@@ -137,6 +162,59 @@ def read_jsonl(
 
             if limit is not None and emitted >= limit:
                 return
+
+
+def load_festbetraege_index(
+    input_path: Path,
+) -> dict[str, dict[str, Any]]:
+    index: dict[str, dict[str, Any]] = {}
+
+    with input_path.open(
+        "r",
+        encoding="utf-8",
+    ) as input_file:
+        for line_number, raw_line in enumerate(
+            input_file,
+            start=1,
+        ):
+            line = raw_line.strip()
+
+            if not line:
+                continue
+
+            try:
+                record = json.loads(line)
+            except json.JSONDecodeError as error:
+                raise SystemExit(
+                    "Invalid Festbeträge JSON on line "
+                    f"{line_number}: {error}"
+                ) from error
+
+            if not isinstance(record, dict):
+                raise SystemExit(
+                    "Festbeträge line "
+                    f"{line_number} is not an object"
+                )
+
+            pzn = str(
+                record.get("pzn") or ""
+            ).strip()
+
+            if not pzn:
+                raise SystemExit(
+                    "Festbeträge line "
+                    f"{line_number} has no PZN"
+                )
+
+            if pzn in index:
+                raise SystemExit(
+                    "Duplicate Festbeträge PZN: "
+                    f"{pzn}"
+                )
+
+            index[pzn] = record
+
+    return index
 
 
 def batched(
@@ -196,17 +274,72 @@ def main() -> int:
         exist_ok=True,
     )
 
-    adapted_records = (
-        dsv_product_to_orkes_record(
-            product,
-            source_row=line_number,
-            snapshot_date=args.snapshot_date,
+    festbetraege_index = (
+        load_festbetraege_index(
+            args.festbetraege_jsonl
         )
+        if args.festbetraege_jsonl is not None
+        else {}
+    )
+
+    dosage_forms = (
+        load_dosage_forms()
+        if festbetraege_index
+        else None
+    )
+
+    festbetraege_stats = {
+        "matched": 0,
+        "deterministic": 0,
+        "context_only": 0,
+    }
+
+    def adapted_record_iterator() -> Iterator[
+        dict[str, Any]
+    ]:
         for line_number, product in read_jsonl(
             args.input,
             limit=args.limit,
-        )
-    )
+        ):
+            record = dsv_product_to_orkes_record(
+                product,
+                source_row=line_number,
+                snapshot_date=args.snapshot_date,
+            )
+
+            festbetraege_record = (
+                festbetraege_index.get(
+                    record["pzn"]
+                )
+            )
+
+            # Do not add a NOT_COVERED object to every source
+            # record. Unmatched records remain unchanged.
+            if festbetraege_record is not None:
+                festbetraege_stats["matched"] += 1
+
+                record = add_festbetrag_context(
+                    record,
+                    festbetraege_record,
+                    dosage_forms=dosage_forms,
+                )
+
+                classification = record[
+                    "festbetrag_pack_context"
+                ]["classification"]
+
+                if classification == "DETERMINISTIC":
+                    festbetraege_stats[
+                        "deterministic"
+                    ] += 1
+                else:
+                    festbetraege_stats[
+                        "context_only"
+                    ] += 1
+
+            yield record
+
+    adapted_records = adapted_record_iterator()
 
     batch_files: list[str] = []
     record_count = 0
@@ -267,6 +400,23 @@ def main() -> int:
         "batch_count": len(batch_files),
         "batch_size": args.batch_size,
         "batch_files": batch_files,
+        "festbetraege_source_file": (
+            str(
+                args.festbetraege_jsonl.resolve()
+            )
+            if args.festbetraege_jsonl
+            is not None
+            else None
+        ),
+        "festbetraege_match_count": (
+            festbetraege_stats["matched"]
+        ),
+        "festbetraege_deterministic_count": (
+            festbetraege_stats["deterministic"]
+        ),
+        "festbetraege_context_only_count": (
+            festbetraege_stats["context_only"]
+        ),
     }
 
     write_json(
