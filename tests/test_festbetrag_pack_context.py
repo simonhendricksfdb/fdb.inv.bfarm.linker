@@ -61,7 +61,7 @@ def test_tablet_pack_is_deterministic() -> None:
     }
 
 
-def test_pressurised_inhalation_dose_count() -> None:
+def test_pressurised_inhalation_is_context_only() -> None:
     result = classify_festbetrag_pack(
         fest_record(
             pack_size=200,
@@ -71,14 +71,12 @@ def test_pressurised_inhalation_dose_count() -> None:
     )
 
     assert result["classification"] == (
-        "DETERMINISTIC"
+        "CONTEXT_ONLY"
     )
-    assert result["source_pack"][
-        "total_quantity"
-    ] == 200
-    assert result["source_pack"][
-        "quantity_unit"
-    ] == "dose"
+    assert result["reason"] == (
+        "INHALATION_PACK_DIMENSION_NOT_COMPARABLE"
+    )
+    assert result["source_pack"] is None
 
 
 def test_single_inhaler_is_context_only() -> None:

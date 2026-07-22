@@ -165,34 +165,17 @@ def classify_festbetrag_pack(
             "evidence": evidence,
         }
 
-    # Druckgasinhalationen commonly express Packungsgröße as a dose
-    # count when the value is greater than one. A value of one may
-    # instead represent one inhaler/container, so it remains contextual.
-    if (
-        form_code == "DA"
-        and isinstance(pack_size, (int, float))
-        and pack_size > 1
-    ):
+    # For Druckgasinhalationen, Festbeträge Packungsgröße may
+    # represent dose count while BfArM presentation data is often
+    # expressed as physical container volume. These dimensions are
+    # not directly comparable, so the value is retained as context.
+    if form_code == "DA":
         return {
-            "classification": "DETERMINISTIC",
-            "reason": "PRESSURISED_INHALATION_DOSE_COUNT",
-            "source_pack": {
-                "total_quantity": pack_size,
-                "quantity_unit": "dose",
-                "raw_text": (
-                    f"Festbeträge Packungsgröße "
-                    f"{record.get('pack_size_raw')}; "
-                    f"Form {form_code}"
-                ),
-                "source": "FESTBETRAEGE",
-                "source_snapshot": record.get(
-                    "source_snapshot"
-                ),
-                "confidence": "high",
-                "derivation_method": (
-                    "PACK_SIZE_AND_INHALATION_FORM"
-                ),
-            },
+            "classification": "CONTEXT_ONLY",
+            "reason": (
+                "INHALATION_PACK_DIMENSION_NOT_COMPARABLE"
+            ),
+            "source_pack": None,
             "evidence": evidence,
         }
 
