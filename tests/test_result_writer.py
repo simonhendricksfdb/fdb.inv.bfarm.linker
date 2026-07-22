@@ -77,11 +77,15 @@ def sample_source_records() -> list[dict]:
     return [
         {
             "source_row": 1,
+            "source_snapshot": "20260715",
+            "source_type": "BFARM_REFERENCE_DSV",
+            "rmp_key": "19844539",
             "pzn": "19844539",
             "source_name": (
                 "ZONISAMID DESITIN 20MG/ML"
             ),
             "source_form": "SUSP",
+            "source_form_id": "form-123",
             "source_pack_size": 250,
             "source_pack_unit": "ml",
         }
@@ -102,9 +106,17 @@ def test_writes_json_and_csv(tmp_path) -> None:
         output_format="both",
         file_prefix="test_bfarm",
         workflow_instance_id="workflow-123",
+        batch_id="20260715-000001",
+        source_snapshot="20260715",
     )
 
     assert result["write_status"] == "WRITTEN"
+    assert result["batch_id"] == (
+        "20260715-000001"
+    )
+    assert result["source_snapshot"] == (
+        "20260715"
+    )
     assert len(result["files"]) == 2
 
     json_path = (
@@ -126,6 +138,12 @@ def test_writes_json_and_csv(tmp_path) -> None:
         )
     )
 
+    assert json_payload["batch_id"] == (
+        "20260715-000001"
+    )
+    assert json_payload["source_snapshot"] == (
+        "20260715"
+    )
     assert json_payload["results"][0][
         "pzn"
     ] == "19844539"
@@ -140,6 +158,16 @@ def test_writes_json_and_csv(tmp_path) -> None:
 
     assert len(rows) == 1
     assert rows[0]["pzn"] == "19844539"
+    assert rows[0]["source_snapshot"] == (
+        "20260715"
+    )
+    assert rows[0]["source_type"] == (
+        "BFARM_REFERENCE_DSV"
+    )
+    assert rows[0]["rmp_key"] == "19844539"
+    assert rows[0]["source_form_id"] == (
+        "form-123"
+    )
     assert (
         rows[0]["bfarm_atc_codes"]
         == "N03AX15"

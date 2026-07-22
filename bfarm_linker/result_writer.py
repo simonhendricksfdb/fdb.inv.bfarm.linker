@@ -187,6 +187,18 @@ def _csv_row(
             "source_row"
         ),
         "pzn": result.get("pzn"),
+        "source_snapshot": source_record.get(
+            "source_snapshot"
+        ),
+        "source_type": source_record.get(
+            "source_type"
+        ),
+        "rmp_key": source_record.get(
+            "rmp_key"
+        ),
+        "source_form_id": source_record.get(
+            "source_form_id"
+        ),
         "source_name": source_record.get(
             "source_name"
         ),
@@ -324,6 +336,8 @@ def write_result_files(
     output_format: str = "both",
     file_prefix: str = "bfarm_enriched",
     workflow_instance_id: str | None = None,
+    batch_id: str | None = None,
+    source_snapshot: str | None = None,
 ) -> dict[str, Any]:
     output_format = str(
         output_format
@@ -378,6 +392,8 @@ def write_result_files(
             "workflow_instance_id": (
                 workflow_instance_id
             ),
+            "batch_id": batch_id,
+            "source_snapshot": source_snapshot,
             "source_records": source_records,
             "results": results,
             "summary": summary,
@@ -469,6 +485,8 @@ def write_result_files(
         "write_status": "WRITTEN",
         "output_format": output_format,
         "record_count": len(results),
+        "batch_id": batch_id,
+        "source_snapshot": source_snapshot,
         "output_directory": str(
             output_directory.resolve()
         ),

@@ -35,6 +35,10 @@ def writeBfarmResults(task):
     source_records = (
         input_data.get("source_records") or []
     )
+    batch_id = input_data.get("batch_id")
+    source_snapshot = input_data.get(
+        "source_snapshot"
+    )
 
     if not isinstance(results, list):
         return {
@@ -88,6 +92,8 @@ def writeBfarmResults(task):
             workflow_instance_id=(
                 workflow_instance_id
             ),
+            batch_id=batch_id,
+            source_snapshot=source_snapshot,
         )
 
     except Exception as error:

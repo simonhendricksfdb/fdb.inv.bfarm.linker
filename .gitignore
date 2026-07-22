@@ -14,3 +14,6 @@ orchestration/setup.py
 
 # Generated workflow output
 output/
+
+# Local BfArM source datasets
+reference_data/bfarm/
