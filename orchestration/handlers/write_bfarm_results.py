@@ -97,6 +97,9 @@ def writeBfarmResults(task):
             ),
             batch_id=batch_id,
             source_snapshot=source_snapshot,
+            festbetraege_snapshot=(
+                festbetraege_snapshot
+            ),
         )
 
     except Exception as error:
