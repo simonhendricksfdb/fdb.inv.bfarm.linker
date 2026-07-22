@@ -147,19 +147,22 @@ def bfarmLookupBatch(task):
                 )
                 continue
 
-            if (
-                result["status"]
-                != "VERIFIED_PZN_MATCH"
-            ):
+            if result["status"] not in {
+                "EXACT_PZN_RESULT",
+                "VERIFIED_PZN_MATCH",
+            }:
                 results.append(result)
                 continue
 
             if not include_document_details:
+                result["status"] = (
+                    "PZN_MATCH_REVIEW_REQUIRED"
+                )
                 result["enrichment_status"] = (
                     "ENRICHMENT_SKIPPED"
                 )
                 result["mapping_readiness"] = (
-                    "READY_FOR_PRODUCT_MAPPING"
+                    "REVIEW_REQUIRED"
                 )
                 results.append(result)
                 continue
@@ -173,6 +176,9 @@ def bfarmLookupBatch(task):
             )
 
             if not document_url:
+                result["status"] = (
+                    "PZN_MATCH_REVIEW_REQUIRED"
+                )
                 result["enrichment_status"] = (
                     "DOCUMENT_REFERENCE_MISSING"
                 )
@@ -223,7 +229,10 @@ def bfarmLookupBatch(task):
                     )
 
             except Exception as error:
-                # Preserve the successful exact-PZN result.
+                # Preserve the exact-PZN evidence, but require review.
+                result["status"] = (
+                    "PZN_MATCH_REVIEW_REQUIRED"
+                )
                 result["enrichment_status"] = (
                     "DOCUMENT_ENRICHMENT_FAILED"
                 )

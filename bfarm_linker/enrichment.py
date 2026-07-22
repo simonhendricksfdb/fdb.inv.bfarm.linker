@@ -120,6 +120,41 @@ def _review_reason(
             )
         )
 
+    if status == "PZN_MATCH_REVIEW_REQUIRED":
+        if enrichment_status == "DOCUMENT_ENRICHMENT_FAILED":
+            return (
+                result.get("enrichment_error")
+                or (
+                    "The exact PZN was found, but the "
+                    "BfArM product record could not be enriched."
+                )
+            )
+
+        if enrichment_status == "DOCUMENT_REFERENCE_MISSING":
+            return (
+                "The exact PZN was found, but the search result "
+                "did not contain a BfArM document reference."
+            )
+
+        if enrichment_status == "ENRICHMENT_SKIPPED":
+            return (
+                "Document enrichment was skipped, so the exact "
+                "PZN result could not be confirmed against the "
+                "structured BfArM product record."
+            )
+
+        return (
+            "The exact PZN search returned one record, but the "
+            "structured BfArM product record did not provide a "
+            "PZN list for confirmation."
+        )
+
+    if status == "DOCUMENT_PZN_CONFLICT":
+        return (
+            "The searched PZN was not present in the "
+            "PZN list extracted from the BfArM product record."
+        )
+
     if status == "CONFLICTING_PZN_RESULT":
         return (
             match_notes
@@ -302,20 +337,32 @@ def enrich_match_result(
     )
 
     if pzn_membership_status == "CONFIRMED":
+        final_status = "VERIFIED_PZN_MATCH"
         enrichment_status = "ENRICHED"
 
     elif pzn_membership_status == "NOT_AVAILABLE":
+        final_status = "PZN_MATCH_REVIEW_REQUIRED"
         enrichment_status = (
             "ENRICHED_WITHOUT_DOCUMENT_PZN_LIST"
         )
 
     else:
+        final_status = "DOCUMENT_PZN_CONFLICT"
         enrichment_status = (
             "DOCUMENT_PZN_CONFLICT"
         )
 
+    exact_pzn_search_verified = (
+        match_result.get("status")
+        in {
+            "EXACT_PZN_RESULT",
+            "VERIFIED_PZN_MATCH",
+        }
+    )
+
     result.update(
         {
+            "status": final_status,
             "enrichment_status": enrichment_status,
             "mapping_readiness": mapping_readiness,
             "bfarm_product": product,
@@ -339,8 +386,7 @@ def enrich_match_result(
             ),
             "mapping_evidence": {
                 "exact_pzn_search_verified": (
-                    result.get("status")
-                    == "VERIFIED_PZN_MATCH"
+                    exact_pzn_search_verified
                 ),
                 "pzn_document_membership": (
                     pzn_membership_status

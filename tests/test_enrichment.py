@@ -32,7 +32,7 @@ def base_match_result(
     return {
         "source_row": 1,
         "pzn": pzn,
-        "status": "VERIFIED_PZN_MATCH",
+        "status": "EXACT_PZN_RESULT",
         "validation": {
             "name_compatible": True,
             "strength_compatible": True,
@@ -51,6 +51,7 @@ def test_ready_for_product_and_pack_mapping() -> None:
         parsed_document(),
     )
 
+    assert result["status"] == "VERIFIED_PZN_MATCH"
     assert result["enrichment_status"] == "ENRICHED"
     assert result["mapping_readiness"] == (
         "READY_FOR_PRODUCT_AND_PACK_MAPPING"
@@ -59,6 +60,10 @@ def test_ready_for_product_and_pack_mapping() -> None:
     assert result["mapping_evidence"][
         "pzn_document_membership"
     ] == "CONFIRMED"
+
+    assert result["mapping_evidence"][
+        "exact_pzn_search_verified"
+    ] is True
 
     assert result["mapping_evidence"][
         "atc_available"
@@ -100,6 +105,10 @@ def test_document_pzn_conflict_requires_review() -> None:
         parsed_document(),
     )
 
+    assert result["status"] == (
+        "DOCUMENT_PZN_CONFLICT"
+    )
+
     assert result["enrichment_status"] == (
         "DOCUMENT_PZN_CONFLICT"
     )
@@ -139,3 +148,32 @@ def test_ambiguous_pack_is_ready_for_product_mapping() -> None:
     assert result["mapping_readiness"] == (
         "READY_FOR_PRODUCT_MAPPING_PACK_REVIEW_REQUIRED"
     )
+
+
+def test_missing_document_pzn_list_requires_review() -> None:
+    document = parsed_document()
+    document["product"]["all_pzns"] = []
+
+    result = enrich_match_result(
+        {},
+        base_match_result(),
+        document,
+    )
+
+    assert result["status"] == (
+        "PZN_MATCH_REVIEW_REQUIRED"
+    )
+
+    assert result["enrichment_status"] == (
+        "ENRICHED_WITHOUT_DOCUMENT_PZN_LIST"
+    )
+
+    assert result["mapping_readiness"] == (
+        "REVIEW_REQUIRED"
+    )
+
+    assert result["mapping_evidence"][
+        "pzn_document_membership"
+    ] == "NOT_AVAILABLE"
+
+    assert result["review_reason"] is not None
