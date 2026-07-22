@@ -9,6 +9,7 @@ from bfarm_linker.client import BfarmClient
 from bfarm_linker.enrichment import (
     apply_mapping_decision_fields,
     enrich_match_result,
+    enrich_name_fallback_candidate,
 )
 from bfarm_linker.matching import (
     classify_lookup,
@@ -145,6 +146,311 @@ def bfarmLookupBatch(task):
                         "match_notes": str(error),
                     }
                 )
+                continue
+
+            if result["status"] == "NO_PZN_RESULT":
+                source_name = str(
+                    source_record.get(
+                        "source_name"
+                    )
+                    or ""
+                ).strip()
+
+                if not source_name:
+                    result["status"] = (
+                        "NO_MATCH_AFTER_NAME_FALLBACK"
+                    )
+                    result["lookup_method"] = (
+                        "PZN_THEN_ARZNEIMITTELNAME"
+                    )
+                    result["name_search_term"] = None
+                    result["name_search_result_count"] = 0
+                    result["match_notes"] = (
+                        "Exact PZN search returned no record, "
+                        "and the source record did not contain "
+                        "an Arzneimittelname for fallback."
+                    )
+                    result["mapping_readiness"] = (
+                        "REVIEW_REQUIRED"
+                    )
+                    results.append(result)
+                    continue
+
+                try:
+                    name_lookup = (
+                        client.search_product_name(
+                            source_name
+                        )
+                    )
+
+                except Exception as error:
+                    result["status"] = (
+                        "NAME_FALLBACK_SEARCH_FAILED"
+                    )
+                    result["lookup_method"] = (
+                        "PZN_THEN_ARZNEIMITTELNAME"
+                    )
+                    result["name_search_term"] = (
+                        source_name
+                    )
+                    result["name_search_result_count"] = (
+                        None
+                    )
+                    result["name_fallback_error"] = (
+                        str(error)
+                    )
+                    result["match_notes"] = (
+                        "Exact PZN search returned no record, "
+                        "and the Arzneimittelname fallback "
+                        "search failed."
+                    )
+                    result["mapping_readiness"] = (
+                        "REVIEW_REQUIRED"
+                    )
+                    results.append(result)
+                    continue
+
+                name_result_count = int(
+                    name_lookup.get(
+                        "result_count"
+                    )
+                    or 0
+                )
+
+                if (
+                    not name_lookup.get(
+                        "search_verified"
+                    )
+                ):
+                    result["status"] = (
+                        "NAME_FALLBACK_SEARCH_FAILED"
+                    )
+                    result["lookup_method"] = (
+                        "PZN_THEN_ARZNEIMITTELNAME"
+                    )
+                    result["name_search_term"] = (
+                        source_name
+                    )
+                    result[
+                        "name_search_result_count"
+                    ] = name_result_count
+                    result["match_notes"] = (
+                        "The Arzneimittelname result page "
+                        "did not confirm the submitted "
+                        "search term."
+                    )
+                    result["mapping_readiness"] = (
+                        "REVIEW_REQUIRED"
+                    )
+                    results.append(result)
+                    continue
+
+                if name_result_count == 0:
+                    result["status"] = (
+                        "NO_MATCH_AFTER_NAME_FALLBACK"
+                    )
+                    result["lookup_method"] = (
+                        "PZN_THEN_ARZNEIMITTELNAME"
+                    )
+                    result["name_search_term"] = (
+                        source_name
+                    )
+                    result[
+                        "name_search_result_count"
+                    ] = 0
+                    result["match_notes"] = (
+                        "Exact PZN search returned no record, "
+                        "and the full Arzneimittelname search "
+                        "also returned no record."
+                    )
+                    result["mapping_readiness"] = (
+                        "REVIEW_REQUIRED"
+                    )
+                    results.append(result)
+                    continue
+
+                candidate_records = (
+                    name_lookup.get("records")
+                    or []
+                )
+
+                enriched_candidates = []
+
+                for (
+                    candidate_index,
+                    candidate_record,
+                ) in enumerate(
+                    candidate_records,
+                    start=1,
+                ):
+                    candidate = {
+                        "candidate_index": (
+                            candidate_index
+                        ),
+                        **candidate_record,
+                    }
+
+                    document_url = (
+                        candidate_record.get(
+                            "document_url"
+                        )
+                    )
+
+                    global_document_id = (
+                        candidate_record.get(
+                            "global_document_id"
+                        )
+                    )
+
+                    if not include_document_details:
+                        candidate[
+                            "enrichment_status"
+                        ] = "ENRICHMENT_SKIPPED"
+
+                        enriched_candidates.append(
+                            candidate
+                        )
+                        continue
+
+                    if not document_url:
+                        candidate[
+                            "enrichment_status"
+                        ] = (
+                            "DOCUMENT_REFERENCE_MISSING"
+                        )
+
+                        enriched_candidates.append(
+                            candidate
+                        )
+                        continue
+
+                    cache_key = (
+                        global_document_id
+                        or document_url
+                    )
+
+                    try:
+                        if cache_key in document_cache:
+                            document = document_cache[
+                                cache_key
+                            ]
+                            document_cache_hits += 1
+
+                        else:
+                            document = (
+                                client.get_document_output(
+                                    document_url,
+                                    global_document_id=(
+                                        global_document_id
+                                    ),
+                                )
+                            )
+
+                            document_cache[
+                                cache_key
+                            ] = document
+
+                            documents_fetched += 1
+
+                        candidate = (
+                            enrich_name_fallback_candidate(
+                                source_record,
+                                candidate_record,
+                                document,
+                                candidate_index=(
+                                    candidate_index
+                                ),
+                            )
+                        )
+
+                        if (
+                            not include_pack_presentations
+                        ):
+                            candidate.pop(
+                                "bfarm_pack_presentations",
+                                None,
+                            )
+
+                    except Exception as error:
+                        candidate[
+                            "enrichment_status"
+                        ] = (
+                            "DOCUMENT_ENRICHMENT_FAILED"
+                        )
+                        candidate[
+                            "enrichment_error"
+                        ] = str(error)
+
+                    enriched_candidates.append(
+                        candidate
+                    )
+
+                enriched_count = sum(
+                    1
+                    for candidate in enriched_candidates
+                    if candidate.get(
+                        "enrichment_status"
+                    )
+                    == "ENRICHED"
+                )
+
+                if (
+                    enriched_count
+                    == len(enriched_candidates)
+                ):
+                    fallback_enrichment_status = (
+                        "ENRICHED_NAME_FALLBACK_"
+                        "CANDIDATES"
+                    )
+
+                elif enriched_count > 0:
+                    fallback_enrichment_status = (
+                        "PARTIAL_NAME_FALLBACK_"
+                        "ENRICHMENT"
+                    )
+
+                else:
+                    fallback_enrichment_status = (
+                        "NAME_FALLBACK_"
+                        "ENRICHMENT_FAILED"
+                    )
+
+                result = {
+                    "source_row": source_row,
+                    "pzn": pzn,
+                    "status": (
+                        "NAME_FALLBACK_CANDIDATES_FOUND"
+                    ),
+                    "lookup_method": (
+                        "PZN_THEN_ARZNEIMITTELNAME"
+                    ),
+                    "pzn_search_result_count": 0,
+                    "name_search_term": (
+                        source_name
+                    ),
+                    "name_search_result_count": (
+                        name_result_count
+                    ),
+                    "name_fallback_candidates": (
+                        enriched_candidates
+                    ),
+                    "enrichment_status": (
+                        fallback_enrichment_status
+                    ),
+                    "mapping_readiness": (
+                        "CANDIDATE_REVIEW_REQUIRED"
+                    ),
+                    "match_notes": (
+                        "Exact PZN search returned no record. "
+                        "The full Arzneimittelname search "
+                        f"returned {name_result_count} "
+                        "candidate record(s), all of which "
+                        "have been retained for later "
+                        "comparison."
+                    ),
+                }
+
+                results.append(result)
                 continue
 
             if result["status"] not in {

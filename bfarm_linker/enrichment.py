@@ -93,6 +93,31 @@ def _review_reason(
             )
         )
 
+    if status == "NO_MATCH_AFTER_NAME_FALLBACK":
+        return (
+            match_notes
+            or (
+                "Neither the exact PZN search nor the "
+                "full Arzneimittelname fallback search "
+                "returned a BfArM record."
+            )
+        )
+
+    if status == "NAME_FALLBACK_CANDIDATES_FOUND":
+        candidate_count = int(
+            result.get(
+                "name_search_result_count"
+            )
+            or 0
+        )
+
+        return (
+            f"The exact PZN was not found. "
+            f"The full Arzneimittelname search returned "
+            f"{candidate_count} candidate record(s) for "
+            f"later comparison."
+        )
+
     if status == "INVALID_OR_MISSING_PZN":
         return (
             match_notes
@@ -423,3 +448,73 @@ def enrich_match_result(
     return apply_mapping_decision_fields(
         result
     )
+
+def enrich_name_fallback_candidate(
+    source_record: dict[str, Any],
+    candidate_record: dict[str, Any],
+    document: dict[str, Any],
+    *,
+    candidate_index: int,
+) -> dict[str, Any]:
+    """
+    Enrich one Arzneimittelname-search candidate.
+
+    The original DSV PZN is not treated as verified because the
+    candidate was found by product name rather than exact PZN.
+    """
+
+    product = document.get("product") or {}
+
+    pack_presentations = (
+        document.get("pack_presentations")
+        or []
+    )
+
+    pack_match = match_source_pack(
+        source_record,
+        pack_presentations,
+    )
+
+    return {
+        "candidate_index": candidate_index,
+        **candidate_record,
+        "enrichment_status": "ENRICHED",
+        "bfarm_product": product,
+        "bfarm_pack_presentations": (
+            pack_presentations
+        ),
+        "bfarm_pack_match": pack_match,
+        "bfarm_regulatory": (
+            document.get("regulatory")
+            or {}
+        ),
+        "bfarm_historical_names": (
+            document.get(
+                "historical_names"
+            )
+            or []
+        ),
+        "bfarm_provenance": (
+            document.get("provenance")
+            or {}
+        ),
+        "mapping_evidence": {
+            "lookup_method": (
+                "ARZNEIMITTELNAME_FALLBACK"
+            ),
+            "exact_pzn_search_verified": False,
+            "pzn_document_membership": (
+                "NOT_CONFIRMED"
+            ),
+            "route_available": bool(
+                product.get("routes")
+            ),
+            "atc_available": bool(
+                product.get("atc_codes")
+            ),
+            "unique_pack_match": (
+                pack_match.get("status")
+                == "UNIQUE_PRESENTATION_MATCH"
+            ),
+        },
+    }

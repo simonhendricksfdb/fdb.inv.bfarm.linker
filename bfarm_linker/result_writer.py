@@ -223,6 +223,26 @@ def _csv_row(
         "source_pack_text": source_record.get(
             "source_pack_text"
         ),
+        "lookup_method": result.get(
+            "lookup_method"
+        ),
+        "name_search_term": result.get(
+            "name_search_term"
+        ),
+        "name_search_result_count": result.get(
+            "name_search_result_count"
+        ),
+        "fallback_candidate_index": result.get(
+            "fallback_candidate_index"
+        ),
+        "fallback_candidate_count": result.get(
+            "fallback_candidate_count"
+        ),
+        "fallback_candidate_enrichment_status": (
+            result.get(
+                "fallback_candidate_enrichment_status"
+            )
+        ),
         "status": result.get("status"),
         "enrichment_status": result.get(
             "enrichment_status"
@@ -453,6 +473,108 @@ def write_result_files(
                 source_key,
                 {},
             )
+
+            fallback_candidates = result.get(
+                "name_fallback_candidates"
+            )
+
+            if (
+                isinstance(
+                    fallback_candidates,
+                    list,
+                )
+                and fallback_candidates
+            ):
+                candidate_count = len(
+                    fallback_candidates
+                )
+
+                for candidate in fallback_candidates:
+                    if not isinstance(
+                        candidate,
+                        dict,
+                    ):
+                        continue
+
+                    candidate_result = {
+                        **result,
+                        **candidate,
+                        "source_row": result.get(
+                            "source_row"
+                        ),
+                        "pzn": result.get("pzn"),
+                        "status": result.get(
+                            "status"
+                        ),
+                        "enrichment_status": (
+                            result.get(
+                                "enrichment_status"
+                            )
+                        ),
+                        "mapping_readiness": (
+                            result.get(
+                                "mapping_readiness"
+                            )
+                        ),
+                        "product_mapping_ready": (
+                            result.get(
+                                "product_mapping_ready"
+                            )
+                        ),
+                        "pack_mapping_ready": (
+                            result.get(
+                                "pack_mapping_ready"
+                            )
+                        ),
+                        "review_reason": result.get(
+                            "review_reason"
+                        ),
+                        "match_notes": result.get(
+                            "match_notes"
+                        ),
+                        "lookup_method": result.get(
+                            "lookup_method"
+                        ),
+                        "name_search_term": (
+                            result.get(
+                                "name_search_term"
+                            )
+                        ),
+                        "name_search_result_count": (
+                            result.get(
+                                "name_search_result_count"
+                            )
+                        ),
+                        "fallback_candidate_index": (
+                            candidate.get(
+                                "candidate_index"
+                            )
+                        ),
+                        "fallback_candidate_count": (
+                            candidate_count
+                        ),
+                        "fallback_candidate_enrichment_status": (
+                            candidate.get(
+                                "enrichment_status"
+                            )
+                        ),
+                    }
+
+                    rows.append(
+                        _csv_row(
+                            candidate_result,
+                            source_record,
+                            batch_id=batch_id,
+                            source_snapshot=(
+                                source_snapshot
+                            ),
+                            festbetraege_snapshot=(
+                                festbetraege_snapshot
+                            ),
+                        )
+                    )
+
+                continue
 
             rows.append(
                 _csv_row(

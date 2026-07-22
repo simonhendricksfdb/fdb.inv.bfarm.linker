@@ -8,6 +8,7 @@ from bfarm_linker.document_parser import (
 )
 from bfarm_linker.enrichment import (
     enrich_match_result,
+    enrich_name_fallback_candidate,
 )
 
 
@@ -177,3 +178,41 @@ def test_missing_document_pzn_list_requires_review() -> None:
     ] == "NOT_AVAILABLE"
 
     assert result["review_reason"] is not None
+
+
+def test_name_fallback_candidate_does_not_verify_pzn() -> None:
+    document = parsed_document()
+
+    candidate = enrich_name_fallback_candidate(
+        {
+            "pzn": "00003458",
+            "source_name": "Example product",
+        },
+        {
+            "drug_name": "Example product",
+            "drug_form": "Lösung",
+            "licence_holder": "Example holder",
+            "entry_number": "123",
+            "approval_number": "ABC",
+            "version": "1.0.0",
+            "document_url": "https://example.test/doc",
+            "global_document_id": "DOC-1",
+        },
+        document,
+        candidate_index=1,
+    )
+
+    assert candidate["candidate_index"] == 1
+    assert candidate["enrichment_status"] == "ENRICHED"
+
+    assert candidate["mapping_evidence"][
+        "lookup_method"
+    ] == "ARZNEIMITTELNAME_FALLBACK"
+
+    assert candidate["mapping_evidence"][
+        "exact_pzn_search_verified"
+    ] is False
+
+    assert candidate["mapping_evidence"][
+        "pzn_document_membership"
+    ] == "NOT_CONFIRMED"

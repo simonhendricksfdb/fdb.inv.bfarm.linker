@@ -56,7 +56,7 @@ class BfarmRecord:
 
 
 class BfarmClient:
-    """Deterministic browser client for exact-PZN BfArM searches."""
+    """Deterministic browser client for BfArM product searches."""
 
     def __init__(
         self,
@@ -165,14 +165,71 @@ class BfarmClient:
                 f"PZN must contain exactly eight digits: {pzn!r}"
             )
 
+        lookup = self._search(
+            search_field_value="PZN",
+            search_label="Pharmazentralnummer",
+            search_term=pzn,
+        )
+
+        return {
+            "pzn": pzn,
+            **lookup,
+        }
+
+    def search_product_name(
+        self,
+        product_name: str,
+    ) -> dict[str, Any]:
+        """
+        Search using the full Arzneimittelname supplied by the DSV.
+        """
+
+        cleaned_name = str(product_name or "").strip()
+
+        if not cleaned_name:
+            raise ValueError(
+                "A product name is required for "
+                "Arzneimittelname search."
+            )
+
+        lookup = self._search(
+            search_field_value="MPD_NAME",
+            search_label="Arzneimittelname",
+            search_term=cleaned_name,
+        )
+
+        return {
+            "product_name": cleaned_name,
+            **lookup,
+        }
+
+    def _search(
+        self,
+        *,
+        search_field_value: str,
+        search_label: str,
+        search_term: str,
+    ) -> dict[str, Any]:
+        """
+        Run one BfArM search and parse the standard result table.
+        """
+
         self.open_search_page()
 
-        pzn_input = self.page.locator(PZN_INPUT_SELECTOR)
-        search_field = self.page.locator(SEARCH_FIELD_SELECTOR)
-        search_button = self.page.locator(SEARCH_BUTTON_SELECTOR)
+        search_input = self.page.locator(
+            PZN_INPUT_SELECTOR
+        )
+        search_field = self.page.locator(
+            SEARCH_FIELD_SELECTOR
+        )
+        search_button = self.page.locator(
+            SEARCH_BUTTON_SELECTOR
+        )
 
-        pzn_input.fill(pzn)
-        search_field.select_option(value="PZN")
+        search_input.fill(search_term)
+        search_field.select_option(
+            value=search_field_value
+        )
         search_button.click()
 
         self.page.wait_for_load_state(
@@ -180,16 +237,23 @@ class BfarmClient:
             timeout=self.timeout_ms,
         )
 
-        self._wait_for_results(pzn)
-
-        body_text = self.page.locator("body").inner_text()
-
-        search_verified = (
-            "Pharmazentralnummer" in body_text
-            and pzn in body_text
+        self._wait_for_results(
+            search_label=search_label,
+            search_term=search_term,
         )
 
-        result_count = self._extract_result_count(body_text)
+        body_text = self.page.locator(
+            "body"
+        ).inner_text()
+
+        search_verified = (
+            search_label in body_text
+            and search_term in body_text
+        )
+
+        result_count = self._extract_result_count(
+            body_text
+        )
 
         records = (
             self._extract_records()
@@ -203,7 +267,9 @@ class BfarmClient:
             )
 
         return {
-            "pzn": pzn,
+            "search_field": search_field_value,
+            "search_label": search_label,
+            "search_term": search_term,
             "search_verified": search_verified,
             "result_count": result_count,
             "records": records,
@@ -281,13 +347,18 @@ class BfarmClient:
         finally:
             detail_page.close()
 
-    def _wait_for_results(self, pzn: str) -> None:
-        """Wait until BfArM has rendered the current PZN result."""
+    def _wait_for_results(
+        self,
+        *,
+        search_label: str,
+        search_term: str,
+    ) -> None:
+        """Wait until BfArM has rendered the current search result."""
 
         try:
             self.page.wait_for_function(
                 """
-                (pzn) => {
+                ({searchLabel, searchTerm}) => {
                     // During navigation, document.body can briefly be null.
                     const body = document.body;
 
@@ -298,10 +369,12 @@ class BfarmClient:
                     const text = body.innerText || "";
 
                     const correctSearch =
-                        text.includes(`Pharmazentralnummer=${pzn}`) ||
+                        text.includes(
+                            `${searchLabel}=${searchTerm}`
+                        ) ||
                         (
-                            text.includes("Pharmazentralnummer") &&
-                            text.includes(pzn)
+                            text.includes(searchLabel) &&
+                            text.includes(searchTerm)
                         );
 
                     const hasResults =
@@ -313,16 +386,23 @@ class BfarmClient:
                             "übereinstimmenden Dokumente gefunden."
                         );
 
-                    return correctSearch && (hasResults || hasNoResults);
+                    return (
+                        correctSearch &&
+                        (hasResults || hasNoResults)
+                    );
                 }
                 """,
-                arg=pzn,
+                arg={
+                    "searchLabel": search_label,
+                    "searchTerm": search_term,
+                },
                 timeout=self.timeout_ms,
             )
 
         except PlaywrightTimeoutError as error:
             raise RuntimeError(
-                f"Timed out waiting for BfArM result for PZN {pzn}."
+                "Timed out waiting for BfArM result for "
+                f"{search_label} {search_term!r}."
             ) from error
 
     def _wait_for_document_output(
