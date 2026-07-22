@@ -108,6 +108,7 @@ def test_writes_json_and_csv(tmp_path) -> None:
         workflow_instance_id="workflow-123",
         batch_id="20260715-000001",
         source_snapshot="20260715",
+        festbetraege_snapshot="20260701",
     )
 
     assert result["write_status"] == "WRITTEN"
@@ -116,6 +117,9 @@ def test_writes_json_and_csv(tmp_path) -> None:
     )
     assert result["source_snapshot"] == (
         "20260715"
+    )
+    assert result["festbetraege_snapshot"] == (
+        "20260701"
     )
     assert len(result["files"]) == 2
 
@@ -144,6 +148,9 @@ def test_writes_json_and_csv(tmp_path) -> None:
     assert json_payload["source_snapshot"] == (
         "20260715"
     )
+    assert json_payload[
+        "festbetraege_snapshot"
+    ] == "20260701"
     assert json_payload["results"][0][
         "pzn"
     ] == "19844539"
@@ -157,22 +164,32 @@ def test_writes_json_and_csv(tmp_path) -> None:
         )
 
     assert len(rows) == 1
-    assert rows[0]["pzn"] == "19844539"
-    assert rows[0]["source_snapshot"] == (
+
+    row = rows[0]
+
+    assert row["batch_id"] == (
+        "20260715-000001"
+    )
+    assert row["batch_source_snapshot"] == (
         "20260715"
     )
-    assert rows[0]["source_type"] == (
+    assert row["festbetraege_snapshot"] == (
+        "20260701"
+    )
+    assert row["pzn"] == "19844539"
+    assert row["source_snapshot"] == (
+        "20260715"
+    )
+    assert row["source_type"] == (
         "BFARM_REFERENCE_DSV"
     )
-    assert rows[0]["rmp_key"] == "19844539"
-    assert rows[0]["source_form_id"] == (
+    assert row["rmp_key"] == "19844539"
+    assert row["source_form_id"] == (
         "form-123"
     )
-    assert (
-        rows[0]["bfarm_atc_codes"]
-        == "N03AX15"
+    assert row["bfarm_atc_codes"] == (
+        "N03AX15"
     )
-    assert (
-        rows[0]["matched_bfarm_pack_id"]
-        == "2202372_1"
+    assert row["matched_bfarm_pack_id"] == (
+        "2202372_1"
     )

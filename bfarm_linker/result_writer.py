@@ -115,6 +115,10 @@ def _csv_boolean(
 def _csv_row(
     result: dict[str, Any],
     source_record: dict[str, Any],
+    *,
+    batch_id: str | None = None,
+    source_snapshot: str | None = None,
+    festbetraege_snapshot: str | None = None,
 ) -> dict[str, Any]:
     product = result.get("bfarm_product") or {}
     pack_match = (
@@ -183,6 +187,13 @@ def _csv_row(
     )
 
     return {
+        "batch_id": batch_id,
+        "batch_source_snapshot": (
+            source_snapshot
+        ),
+        "festbetraege_snapshot": (
+            festbetraege_snapshot
+        ),
         "source_row": result.get(
             "source_row"
         ),
@@ -338,6 +349,7 @@ def write_result_files(
     workflow_instance_id: str | None = None,
     batch_id: str | None = None,
     source_snapshot: str | None = None,
+    festbetraege_snapshot: str | None = None,
 ) -> dict[str, Any]:
     output_format = str(
         output_format
@@ -394,6 +406,9 @@ def write_result_files(
             ),
             "batch_id": batch_id,
             "source_snapshot": source_snapshot,
+            "festbetraege_snapshot": (
+                festbetraege_snapshot
+            ),
             "source_records": source_records,
             "results": results,
             "summary": summary,
@@ -443,6 +458,13 @@ def write_result_files(
                 _csv_row(
                     result,
                     source_record,
+                    batch_id=batch_id,
+                    source_snapshot=(
+                        source_snapshot
+                    ),
+                    festbetraege_snapshot=(
+                        festbetraege_snapshot
+                    ),
                 )
             )
 
@@ -487,6 +509,9 @@ def write_result_files(
         "record_count": len(results),
         "batch_id": batch_id,
         "source_snapshot": source_snapshot,
+        "festbetraege_snapshot": (
+            festbetraege_snapshot
+        ),
         "output_directory": str(
             output_directory.resolve()
         ),

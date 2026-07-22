@@ -39,6 +39,9 @@ def writeBfarmResults(task):
     source_snapshot = input_data.get(
         "source_snapshot"
     )
+    festbetraege_snapshot = input_data.get(
+        "festbetraege_snapshot"
+    )
 
     if not isinstance(results, list):
         return {
