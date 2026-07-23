@@ -243,6 +243,31 @@ def _csv_row(
                 "fallback_candidate_enrichment_status"
             )
         ),
+        "fallback_candidate_classification": (
+            result.get(
+                "fallback_candidate_classification"
+            )
+        ),
+        "fallback_unique_product_names": (
+            result.get(
+                "fallback_unique_product_names"
+            )
+        ),
+        "fallback_unique_dosage_forms": (
+            result.get(
+                "fallback_unique_dosage_forms"
+            )
+        ),
+        "fallback_unique_approval_numbers": (
+            result.get(
+                "fallback_unique_approval_numbers"
+            )
+        ),
+        "fallback_unique_licence_holders": (
+            result.get(
+                "fallback_unique_licence_holders"
+            )
+        ),
         "status": result.get("status"),
         "enrichment_status": result.get(
             "enrichment_status"
@@ -556,6 +581,51 @@ def write_result_files(
                         "fallback_candidate_enrichment_status": (
                             candidate.get(
                                 "enrichment_status"
+                            )
+                        ),
+                        "fallback_candidate_classification": (
+                            result.get(
+                                "fallback_candidate_classification"
+                            )
+                        ),
+                        "fallback_unique_product_names": (
+                            (
+                                result.get(
+                                    "fallback_candidate_summary"
+                                )
+                                or {}
+                            ).get(
+                                "unique_product_names"
+                            )
+                        ),
+                        "fallback_unique_dosage_forms": (
+                            (
+                                result.get(
+                                    "fallback_candidate_summary"
+                                )
+                                or {}
+                            ).get(
+                                "unique_dosage_forms"
+                            )
+                        ),
+                        "fallback_unique_approval_numbers": (
+                            (
+                                result.get(
+                                    "fallback_candidate_summary"
+                                )
+                                or {}
+                            ).get(
+                                "unique_approval_numbers"
+                            )
+                        ),
+                        "fallback_unique_licence_holders": (
+                            (
+                                result.get(
+                                    "fallback_candidate_summary"
+                                )
+                                or {}
+                            ).get(
+                                "unique_licence_holders"
                             )
                         ),
                     }

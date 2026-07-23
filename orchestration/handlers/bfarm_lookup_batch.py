@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from typing import Any
 
 from conductor.client.worker.worker_task import worker_task
@@ -8,6 +9,7 @@ from conductor.client.worker.worker_task import worker_task
 from bfarm_linker.client import BfarmClient
 from bfarm_linker.enrichment import (
     apply_mapping_decision_fields,
+    classify_name_fallback_candidates,
     enrich_match_result,
     enrich_name_fallback_candidate,
 )
@@ -20,13 +22,7 @@ from bfarm_linker.matching import (
 MAX_BATCH_SIZE = 10
 
 
-@worker_task(
-    task_definition_name="bfarmLookupBatch",
-    thread_count=1,
-    lease_extend_enabled=True,
-    register_task_def=False,
-)
-def bfarmLookupBatch(task):
+def _bfarm_lookup_batch_impl(task):
     """
     Perform deterministic exact-PZN BfArM searches and enrich
     successful matches with structured product and pack information.
@@ -415,6 +411,12 @@ def bfarmLookupBatch(task):
                         "ENRICHMENT_FAILED"
                     )
 
+                fallback_candidate_summary = (
+                    classify_name_fallback_candidates(
+                        enriched_candidates
+                    )
+                )
+
                 result = {
                     "source_row": source_row,
                     "pzn": pzn,
@@ -433,6 +435,14 @@ def bfarmLookupBatch(task):
                     ),
                     "name_fallback_candidates": (
                         enriched_candidates
+                    ),
+                    "fallback_candidate_classification": (
+                        fallback_candidate_summary[
+                            "classification"
+                        ]
+                    ),
+                    "fallback_candidate_summary": (
+                        fallback_candidate_summary
                     ),
                     "enrichment_status": (
                         fallback_enrichment_status
@@ -615,3 +625,30 @@ def bfarmLookupBatch(task):
             ),
         },
     }
+
+
+@worker_task(
+    task_definition_name="bfarmLookupBatch",
+    thread_count=1,
+    lease_extend_enabled=True,
+    register_task_def=False,
+)
+def bfarmLookupBatch(task):
+    """
+    Execute synchronous Playwright work in a fresh dedicated thread.
+
+    This prevents the Playwright Sync API from inheriting an active
+    asyncio event loop from the surrounding worker runtime.
+    """
+
+    with ThreadPoolExecutor(
+        max_workers=1,
+        thread_name_prefix="bfarm-playwright",
+    ) as executor:
+        future = executor.submit(
+            _bfarm_lookup_batch_impl,
+            task,
+        )
+
+        return future.result()
+

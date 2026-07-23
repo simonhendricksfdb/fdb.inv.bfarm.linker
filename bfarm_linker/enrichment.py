@@ -449,6 +449,128 @@ def enrich_match_result(
         result
     )
 
+def _normalised_candidate_value(
+    value: Any,
+) -> str:
+    """
+    Normalise a candidate value for deterministic grouping only.
+    """
+
+    return " ".join(
+        str(value or "")
+        .strip()
+        .casefold()
+        .split()
+    )
+
+
+def classify_name_fallback_candidates(
+    candidates: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """
+    Classify a retained Arzneimittelname candidate set.
+
+    This groups evidence only. It does not select or discard a
+    candidate and does not imply that the source PZN is verified.
+    """
+
+    valid_candidates = [
+        candidate
+        for candidate in candidates
+        if isinstance(candidate, dict)
+    ]
+
+    product_names: set[str] = set()
+    dosage_forms: set[str] = set()
+    approval_numbers: set[str] = set()
+    licence_holders: set[str] = set()
+
+    for candidate in valid_candidates:
+        product = (
+            candidate.get("bfarm_product")
+            or {}
+        )
+
+        product_name = (
+            product.get("product_name")
+            or candidate.get("drug_name")
+        )
+
+        dosage_form = (
+            product.get("dosage_form")
+            or candidate.get("drug_form")
+        )
+
+        approval_number = (
+            product.get("approval_number")
+            or candidate.get(
+                "approval_number"
+            )
+        )
+
+        licence_holder = candidate.get(
+            "licence_holder"
+        )
+
+        for value, target in (
+            (product_name, product_names),
+            (dosage_form, dosage_forms),
+            (
+                approval_number,
+                approval_numbers,
+            ),
+            (
+                licence_holder,
+                licence_holders,
+            ),
+        ):
+            normalised = (
+                _normalised_candidate_value(
+                    value
+                )
+            )
+
+            if normalised:
+                target.add(normalised)
+
+    candidate_count = len(valid_candidates)
+
+    if candidate_count == 1:
+        classification = "SINGLE_CANDIDATE"
+
+    elif (
+        len(product_names) == 1
+        and len(dosage_forms) <= 1
+        and len(approval_numbers) == 1
+        and len(licence_holders) > 1
+    ):
+        classification = (
+            "SAME_PRODUCT_MULTIPLE_HOLDERS"
+        )
+
+    else:
+        classification = (
+            "MULTIPLE_REGULATORY_PRODUCTS"
+        )
+
+    return {
+        "classification": classification,
+        "candidate_count": candidate_count,
+        "unique_product_names": len(
+            product_names
+        ),
+        "unique_dosage_forms": len(
+            dosage_forms
+        ),
+        "unique_approval_numbers": len(
+            approval_numbers
+        ),
+        "unique_licence_holders": len(
+            licence_holders
+        ),
+    }
+
+
 def enrich_name_fallback_candidate(
     source_record: dict[str, Any],
     candidate_record: dict[str, Any],

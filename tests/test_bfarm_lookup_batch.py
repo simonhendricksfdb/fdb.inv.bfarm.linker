@@ -272,6 +272,23 @@ def test_no_pzn_result_enriches_all_name_candidates(
 
     assert len(candidates) == 3
 
+    assert result[
+        "fallback_candidate_classification"
+    ] == "SAME_PRODUCT_MULTIPLE_HOLDERS"
+
+    assert result[
+        "fallback_candidate_summary"
+    ] == {
+        "classification": (
+            "SAME_PRODUCT_MULTIPLE_HOLDERS"
+        ),
+        "candidate_count": 3,
+        "unique_product_names": 1,
+        "unique_dosage_forms": 1,
+        "unique_approval_numbers": 1,
+        "unique_licence_holders": 3,
+    }
+
     assert all(
         candidate["enrichment_status"]
         == "ENRICHED"
@@ -469,3 +486,44 @@ def test_missing_source_name_cannot_run_fallback(
         "NO_MATCH_AFTER_NAME_FALLBACK"
     )
     assert result["name_search_term"] is None
+
+
+def test_worker_wrapper_isolates_active_asyncio_loop(
+    monkeypatch,
+) -> None:
+    import asyncio
+    import threading
+
+    outer_thread_id = None
+
+    def fake_impl(task):
+        try:
+            asyncio.get_running_loop()
+            running_loop = True
+        except RuntimeError:
+            running_loop = False
+
+        return {
+            "running_loop": running_loop,
+            "thread_id": threading.get_ident(),
+        }
+
+    monkeypatch.setattr(
+        handler_module,
+        "_bfarm_lookup_batch_impl",
+        fake_impl,
+    )
+
+    async def call_worker():
+        nonlocal outer_thread_id
+
+        outer_thread_id = threading.get_ident()
+
+        return handler_module.bfarmLookupBatch(
+            build_task()
+        )
+
+    output = asyncio.run(call_worker())
+
+    assert output["running_loop"] is False
+    assert output["thread_id"] != outer_thread_id

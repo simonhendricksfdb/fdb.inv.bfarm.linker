@@ -216,3 +216,90 @@ def test_name_fallback_candidate_does_not_verify_pzn() -> None:
     assert candidate["mapping_evidence"][
         "pzn_document_membership"
     ] == "NOT_CONFIRMED"
+
+
+def test_classifies_single_name_fallback_candidate() -> None:
+    from bfarm_linker.enrichment import (
+        classify_name_fallback_candidates,
+    )
+
+    result = classify_name_fallback_candidates(
+        [
+            {
+                "drug_name": "Example",
+                "drug_form": "Tablette",
+                "approval_number": "A-1",
+                "licence_holder": "Holder One",
+            }
+        ]
+    )
+
+    assert result["classification"] == (
+        "SINGLE_CANDIDATE"
+    )
+    assert result["candidate_count"] == 1
+    assert result["unique_product_names"] == 1
+    assert result["unique_approval_numbers"] == 1
+    assert result["unique_licence_holders"] == 1
+
+
+def test_classifies_same_product_multiple_holders() -> None:
+    from bfarm_linker.enrichment import (
+        classify_name_fallback_candidates,
+    )
+
+    result = classify_name_fallback_candidates(
+        [
+            {
+                "drug_name": "Example",
+                "drug_form": "Tablette",
+                "approval_number": "A-1",
+                "licence_holder": "Holder One",
+            },
+            {
+                "drug_name": "Example",
+                "drug_form": "Tablette",
+                "approval_number": "A-1",
+                "licence_holder": "Holder Two",
+            },
+        ]
+    )
+
+    assert result["classification"] == (
+        "SAME_PRODUCT_MULTIPLE_HOLDERS"
+    )
+    assert result["candidate_count"] == 2
+    assert result["unique_product_names"] == 1
+    assert result["unique_dosage_forms"] == 1
+    assert result["unique_approval_numbers"] == 1
+    assert result["unique_licence_holders"] == 2
+
+
+def test_classifies_multiple_regulatory_products() -> None:
+    from bfarm_linker.enrichment import (
+        classify_name_fallback_candidates,
+    )
+
+    result = classify_name_fallback_candidates(
+        [
+            {
+                "drug_name": "Example",
+                "drug_form": "Tablette",
+                "approval_number": "A-1",
+                "licence_holder": "Holder One",
+            },
+            {
+                "drug_name": "Example Forte",
+                "drug_form": "Tablette",
+                "approval_number": "A-2",
+                "licence_holder": "Holder Two",
+            },
+        ]
+    )
+
+    assert result["classification"] == (
+        "MULTIPLE_REGULATORY_PRODUCTS"
+    )
+    assert result["candidate_count"] == 2
+    assert result["unique_product_names"] == 2
+    assert result["unique_approval_numbers"] == 2
