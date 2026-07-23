@@ -746,7 +746,7 @@ def _bfarm_lookup_batch_impl(task):
 
 @worker_task(
     task_definition_name="bfarmLookupBatch",
-    thread_count=1,
+    thread_count=2,
     lease_extend_enabled=True,
     register_task_def=False,
 )
