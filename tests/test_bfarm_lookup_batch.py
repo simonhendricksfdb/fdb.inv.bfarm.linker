@@ -30,6 +30,7 @@ def build_task(
             "pause_between_searches_ms": 0,
             "include_document_details": True,
             "include_pack_presentations": True,
+            "persistent_cache_enabled": False,
         }
     )
 
@@ -527,3 +528,298 @@ def test_worker_wrapper_isolates_active_asyncio_loop(
 
     assert output["running_loop"] is False
     assert output["thread_id"] != outer_thread_id
+
+
+def test_persistent_name_and_document_cache_are_reused(
+    monkeypatch,
+    tmp_path,
+) -> None:
+    cache_path = tmp_path / "bfarm_cache.sqlite3"
+
+    source_record = {
+        **SOURCE_RECORD,
+        "source_name": "Cached product",
+    }
+
+    class FirstRunClient(BaseFakeClient):
+        name_search_calls = 0
+        document_calls = 0
+
+        def search_pzn(
+            self,
+            pzn: str,
+        ) -> dict[str, Any]:
+            return {
+                "pzn": pzn,
+                "search_verified": True,
+                "result_count": 0,
+                "records": [],
+            }
+
+        def search_product_name(
+            self,
+            product_name: str,
+        ) -> dict[str, Any]:
+            type(self).name_search_calls += 1
+
+            return {
+                "product_name": product_name,
+                "search_verified": True,
+                "result_count": 1,
+                "records": [
+                    candidate_record(index=1),
+                ],
+            }
+
+        def get_document_output(
+            self,
+            document_url: str,
+            *,
+            global_document_id: str | None = None,
+        ) -> dict[str, Any]:
+            type(self).document_calls += 1
+
+            return candidate_document(index=1)
+
+    monkeypatch.setattr(
+        handler_module,
+        "BfarmClient",
+        FirstRunClient,
+    )
+
+    first_task = build_task(source_record)
+
+    first_task.input_data[
+        "persistent_cache_enabled"
+    ] = True
+
+    first_task.input_data[
+        "persistent_cache_path"
+    ] = str(cache_path)
+
+    first_output = (
+        handler_module.bfarmLookupBatch(
+            first_task
+        )
+    )
+
+    assert FirstRunClient.name_search_calls == 1
+    assert FirstRunClient.document_calls == 1
+
+    assert first_output["summary"][
+        "persistent_name_cache_writes"
+    ] == 1
+
+    assert first_output["summary"][
+        "persistent_document_cache_writes"
+    ] == 1
+
+    class SecondRunClient(BaseFakeClient):
+        def search_pzn(
+            self,
+            pzn: str,
+        ) -> dict[str, Any]:
+            return {
+                "pzn": pzn,
+                "search_verified": True,
+                "result_count": 0,
+                "records": [],
+            }
+
+        def search_product_name(
+            self,
+            product_name: str,
+        ) -> dict[str, Any]:
+            raise AssertionError(
+                "Name search should come from "
+                "the persistent cache."
+            )
+
+        def get_document_output(
+            self,
+            document_url: str,
+            *,
+            global_document_id: str | None = None,
+        ) -> dict[str, Any]:
+            raise AssertionError(
+                "Document should come from "
+                "the persistent cache."
+            )
+
+    monkeypatch.setattr(
+        handler_module,
+        "BfarmClient",
+        SecondRunClient,
+    )
+
+    second_task = build_task(source_record)
+
+    second_task.input_data[
+        "persistent_cache_enabled"
+    ] = True
+
+    second_task.input_data[
+        "persistent_cache_path"
+    ] = str(cache_path)
+
+    second_output = (
+        handler_module.bfarmLookupBatch(
+            second_task
+        )
+    )
+
+    result = second_output["results"][0]
+
+    assert result["status"] == (
+        "NAME_FALLBACK_CANDIDATES_FOUND"
+    )
+
+    assert second_output["summary"][
+        "persistent_name_cache_hits"
+    ] == 1
+
+    assert second_output["summary"][
+        "persistent_document_cache_hits"
+    ] == 1
+
+    assert second_output["summary"][
+        "documents_fetched"
+    ] == 0
+
+    assert second_output["summary"][
+        "persistent_name_cache_writes"
+    ] == 0
+
+    assert second_output["summary"][
+        "persistent_document_cache_writes"
+    ] == 0
+
+
+def test_exact_pzn_document_uses_persistent_cache(
+    monkeypatch,
+    tmp_path,
+) -> None:
+    cache_path = tmp_path / "bfarm_cache.sqlite3"
+
+    class FirstRunClient(BaseFakeClient):
+        document_calls = 0
+
+        def search_pzn(
+            self,
+            pzn: str,
+        ) -> dict[str, Any]:
+            return {
+                "pzn": pzn,
+                "search_verified": True,
+                "result_count": 1,
+                "records": [
+                    candidate_record(index=1),
+                ],
+            }
+
+        def get_document_output(
+            self,
+            document_url: str,
+            *,
+            global_document_id: str | None = None,
+        ) -> dict[str, Any]:
+            type(self).document_calls += 1
+
+            document = candidate_document(
+                index=1
+            )
+
+            document["product"]["all_pzns"] = [
+                SOURCE_RECORD["pzn"],
+            ]
+
+            return document
+
+    monkeypatch.setattr(
+        handler_module,
+        "BfarmClient",
+        FirstRunClient,
+    )
+
+    first_task = build_task()
+
+    first_task.input_data[
+        "persistent_cache_enabled"
+    ] = True
+
+    first_task.input_data[
+        "persistent_cache_path"
+    ] = str(cache_path)
+
+    first_output = (
+        handler_module.bfarmLookupBatch(
+            first_task
+        )
+    )
+
+    assert FirstRunClient.document_calls == 1
+
+    assert first_output["summary"][
+        "persistent_document_cache_writes"
+    ] == 1
+
+    class SecondRunClient(BaseFakeClient):
+        def search_pzn(
+            self,
+            pzn: str,
+        ) -> dict[str, Any]:
+            return {
+                "pzn": pzn,
+                "search_verified": True,
+                "result_count": 1,
+                "records": [
+                    candidate_record(index=1),
+                ],
+            }
+
+        def get_document_output(
+            self,
+            document_url: str,
+            *,
+            global_document_id: str | None = None,
+        ) -> dict[str, Any]:
+            raise AssertionError(
+                "Exact-PZN document should come "
+                "from the persistent cache."
+            )
+
+    monkeypatch.setattr(
+        handler_module,
+        "BfarmClient",
+        SecondRunClient,
+    )
+
+    second_task = build_task()
+
+    second_task.input_data[
+        "persistent_cache_enabled"
+    ] = True
+
+    second_task.input_data[
+        "persistent_cache_path"
+    ] = str(cache_path)
+
+    second_output = (
+        handler_module.bfarmLookupBatch(
+            second_task
+        )
+    )
+
+    result = second_output["results"][0]
+
+    assert result["status"] == (
+        "VERIFIED_PZN_MATCH"
+    )
+
+    assert second_output["summary"][
+        "persistent_document_cache_hits"
+    ] == 1
+
+    assert second_output["summary"][
+        "documents_fetched"
+    ] == 0

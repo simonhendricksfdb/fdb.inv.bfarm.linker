@@ -17,6 +17,10 @@ from bfarm_linker.matching import (
     classify_lookup,
     clean_pzn,
 )
+from bfarm_linker.persistent_cache import (
+    BfarmPersistentCache,
+    DEFAULT_CACHE_PATH,
+)
 
 
 MAX_BATCH_SIZE = 10
@@ -75,6 +79,26 @@ def _bfarm_lookup_batch_impl(task):
         )
     )
 
+    persistent_cache_enabled = bool(
+        input_data.get(
+            "persistent_cache_enabled",
+            True,
+        )
+    )
+
+    persistent_cache_path = input_data.get(
+        "persistent_cache_path",
+        str(DEFAULT_CACHE_PATH),
+    )
+
+    persistent_cache = (
+        BfarmPersistentCache(
+            persistent_cache_path
+        )
+        if persistent_cache_enabled
+        else None
+    )
+
     results: list[dict[str, Any]] = []
 
     document_cache: dict[
@@ -84,6 +108,11 @@ def _bfarm_lookup_batch_impl(task):
 
     documents_fetched = 0
     document_cache_hits = 0
+
+    persistent_name_cache_hits = 0
+    persistent_document_cache_hits = 0
+    persistent_name_cache_writes = 0
+    persistent_document_cache_writes = 0
 
     with BfarmClient(
         headless=headless,
@@ -174,10 +203,30 @@ def _bfarm_lookup_batch_impl(task):
 
                 try:
                     name_lookup = (
-                        client.search_product_name(
+                        persistent_cache.get_name_search(
                             source_name
                         )
+                        if persistent_cache
+                        else None
                     )
+
+                    if name_lookup is not None:
+                        persistent_name_cache_hits += 1
+
+                    else:
+                        name_lookup = (
+                            client.search_product_name(
+                                source_name
+                            )
+                        )
+
+                        if persistent_cache:
+                            persistent_cache.set_name_search(
+                                source_name,
+                                name_lookup,
+                            )
+
+                            persistent_name_cache_writes += 1
 
                 except Exception as error:
                     result["status"] = (
@@ -334,19 +383,43 @@ def _bfarm_lookup_batch_impl(task):
 
                         else:
                             document = (
-                                client.get_document_output(
-                                    document_url,
-                                    global_document_id=(
-                                        global_document_id
-                                    ),
+                                persistent_cache.get_document(
+                                    cache_key
                                 )
+                                if persistent_cache
+                                else None
                             )
+
+                            if document is not None:
+                                persistent_document_cache_hits += 1
+
+                            else:
+                                document = (
+                                    client.get_document_output(
+                                        document_url,
+                                        global_document_id=(
+                                            global_document_id
+                                        ),
+                                    )
+                                )
+
+                                documents_fetched += 1
+
+                                if persistent_cache:
+                                    persistent_cache.set_document(
+                                        cache_key,
+                                        document,
+                                        global_document_id=(
+                                            global_document_id
+                                        ),
+                                        document_url=document_url,
+                                    )
+
+                                    persistent_document_cache_writes += 1
 
                             document_cache[
                                 cache_key
                             ] = document
-
-                            documents_fetched += 1
 
                         candidate = (
                             enrich_name_fallback_candidate(
@@ -518,19 +591,43 @@ def _bfarm_lookup_batch_impl(task):
 
                 else:
                     document = (
-                        client.get_document_output(
-                            document_url,
-                            global_document_id=(
-                                global_document_id
-                            ),
+                        persistent_cache.get_document(
+                            cache_key
                         )
+                        if persistent_cache
+                        else None
                     )
+
+                    if document is not None:
+                        persistent_document_cache_hits += 1
+
+                    else:
+                        document = (
+                            client.get_document_output(
+                                document_url,
+                                global_document_id=(
+                                    global_document_id
+                                ),
+                            )
+                        )
+
+                        documents_fetched += 1
+
+                        if persistent_cache:
+                            persistent_cache.set_document(
+                                cache_key,
+                                document,
+                                global_document_id=(
+                                    global_document_id
+                                ),
+                                document_url=document_url,
+                            )
+
+                            persistent_document_cache_writes += 1
 
                     document_cache[
                         cache_key
                     ] = document
-
-                    documents_fetched += 1
 
                 result = enrich_match_result(
                     source_record,
@@ -622,6 +719,26 @@ def _bfarm_lookup_batch_impl(task):
             ),
             "document_cache_hits": (
                 document_cache_hits
+            ),
+            "persistent_cache_enabled": (
+                persistent_cache_enabled
+            ),
+            "persistent_cache_path": (
+                str(persistent_cache_path)
+                if persistent_cache_enabled
+                else None
+            ),
+            "persistent_name_cache_hits": (
+                persistent_name_cache_hits
+            ),
+            "persistent_document_cache_hits": (
+                persistent_document_cache_hits
+            ),
+            "persistent_name_cache_writes": (
+                persistent_name_cache_writes
+            ),
+            "persistent_document_cache_writes": (
+                persistent_document_cache_writes
             ),
         },
     }
