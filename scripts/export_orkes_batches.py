@@ -166,8 +166,12 @@ def read_jsonl(
 
 def load_festbetraege_index(
     input_path: Path,
-) -> dict[str, dict[str, Any]]:
+) -> tuple[
+    dict[str, dict[str, Any]],
+    str,
+]:
     index: dict[str, dict[str, Any]] = {}
+    snapshots: set[str] = set()
 
     with input_path.open(
         "r",
@@ -212,9 +216,43 @@ def load_festbetraege_index(
                     f"{pzn}"
                 )
 
+            source_snapshot = str(
+                record.get("source_snapshot") or ""
+            ).strip()
+
+            if not source_snapshot:
+                raise SystemExit(
+                    "Festbeträge line "
+                    f"{line_number} has no "
+                    "source_snapshot"
+                )
+
+            if not SNAPSHOT_PATTERN.fullmatch(
+                source_snapshot
+            ):
+                raise SystemExit(
+                    "Festbeträge line "
+                    f"{line_number} has invalid "
+                    "source_snapshot: "
+                    f"{source_snapshot}"
+                )
+
+            snapshots.add(source_snapshot)
             index[pzn] = record
 
-    return index
+    if not index:
+        raise SystemExit(
+            "Festbeträge JSONL contains no records"
+        )
+
+    if len(snapshots) != 1:
+        raise SystemExit(
+            "Festbeträge JSONL contains multiple "
+            "source snapshots: "
+            f"{sorted(snapshots)}"
+        )
+
+    return index, next(iter(snapshots))
 
 
 def batched(
@@ -274,13 +312,16 @@ def main() -> int:
         exist_ok=True,
     )
 
-    festbetraege_index = (
-        load_festbetraege_index(
+    if args.festbetraege_jsonl is not None:
+        (
+            festbetraege_index,
+            festbetraege_snapshot,
+        ) = load_festbetraege_index(
             args.festbetraege_jsonl
         )
-        if args.festbetraege_jsonl is not None
-        else {}
-    )
+    else:
+        festbetraege_index = {}
+        festbetraege_snapshot = None
 
     dosage_forms = (
         load_dosage_forms()
@@ -372,6 +413,9 @@ def main() -> int:
             "source_snapshot": (
                 args.snapshot_date
             ),
+            "festbetraege_snapshot": (
+                festbetraege_snapshot
+            ),
             "records": records,
         }
 
@@ -407,6 +451,9 @@ def main() -> int:
             if args.festbetraege_jsonl
             is not None
             else None
+        ),
+        "festbetraege_snapshot": (
+            festbetraege_snapshot
         ),
         "festbetraege_match_count": (
             festbetraege_stats["matched"]
