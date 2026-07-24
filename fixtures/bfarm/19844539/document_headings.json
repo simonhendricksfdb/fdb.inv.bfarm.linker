@@ -1,0 +1,163 @@
+[
+  {
+    "index": 0,
+    "tag": "H2",
+    "text": "",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 1,
+    "tag": "H3",
+    "text": "Allgemeine Angaben BfArM: AMIce-ÖFF/ Arzneimittel © BfArM",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 2,
+    "tag": "H3",
+    "text": "Anwendungsgebiete",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 3,
+    "tag": "H4",
+    "text": "Indikation/ATC",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 4,
+    "tag": "H3",
+    "text": "Administrative Daten",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 5,
+    "tag": "H4",
+    "text": "Verkehrsfähigkeit, Zuständigkeit",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 6,
+    "tag": "H4",
+    "text": "Zulassungsinformationen",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 7,
+    "tag": "H4",
+    "text": "Ergänzende Zulassungsinformationen",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 8,
+    "tag": "H3",
+    "text": "Bescheide",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 9,
+    "tag": "H4",
+    "text": "Zulassung",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 10,
+    "tag": "H4",
+    "text": "Letzte Änderungsanzeige/Variation",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 11,
+    "tag": "H3",
+    "text": "EU-Informationen",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 12,
+    "tag": "H3",
+    "text": "Pharmazeutische Unternehmer",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 13,
+    "tag": "H4",
+    "text": "Zulassungsinhaber*",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 14,
+    "tag": "H4",
+    "text": "Hersteller Endfreigabe",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 15,
+    "tag": "H4",
+    "text": "Wirkstoffherstellung",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 16,
+    "tag": "H3",
+    "text": "Zusammensetzung",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 17,
+    "tag": "H3",
+    "text": "Patientenverständliche Begriffe gemäß § 31b SGB V (Referenzdaten für Fertigarzneimittel)",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 18,
+    "tag": "H3",
+    "text": "Pharmazentralnummern",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 19,
+    "tag": "H3",
+    "text": "Packungsgrößen-Gruppe/Verkaufsabgrenzung",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 20,
+    "tag": "H3",
+    "text": "Arzneimittel-Klassifikationen",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 21,
+    "tag": "H3",
+    "text": "Risikoverfahren/Pharmakovigilanz",
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 22,
+    "tag": "H3",
+    "text": "Arzneimittelbezeichnung historisch",
+    "id": null,
+    "class_name": null
+  }
+]

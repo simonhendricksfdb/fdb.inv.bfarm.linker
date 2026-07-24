@@ -1,0 +1,122 @@
+{
+  "product": {
+    "entry_number": "2202372",
+    "approval_number": "2202372.00.00",
+    "product_name": "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+    "dosage_form": "Suspension zum Einnehmen",
+    "target_domain": "Mensch",
+    "record_status": "CURRENT",
+    "active_ingredient_count": 1,
+    "pharmaceutical_part_count": 1,
+    "routes": [
+      "zum Einnehmen"
+    ],
+    "route": "zum Einnehmen",
+    "active_ingredients": [
+      {
+        "bfarm_ingredient_id": "23052",
+        "name": "Zonisamid",
+        "amount": 20,
+        "amount_unit": "mg",
+        "reference_quantity": 1,
+        "reference_unit": "ml",
+        "pharmaceutical_part_number": 1
+      }
+    ],
+    "pharmaceutical_parts": [
+      {
+        "part_number": 1,
+        "part_order": 1,
+        "name": null,
+        "dosage_form": "Suspension zum Einnehmen",
+        "route": "zum Einnehmen",
+        "reference_quantity": 1,
+        "reference_unit": "ml",
+        "active_ingredient_count": 1,
+        "active_ingredients": [
+          {
+            "bfarm_ingredient_id": "23052",
+            "name": "Zonisamid",
+            "amount": 20,
+            "amount_unit": "mg",
+            "reference_quantity": 1,
+            "reference_unit": "ml",
+            "pharmaceutical_part_number": 1
+          }
+        ]
+      }
+    ],
+    "declared_strengths": [
+      {
+        "ingredient_name": "Zonisamid",
+        "strength_text": "20 mg/ml"
+      }
+    ],
+    "atc_codes": [
+      {
+        "code": "N03AX15",
+        "name": "Zonisamid",
+        "hierarchy": "NERVENSYSTEM =» ANTIEPILEPTIKA =» ANTIEPILEPTIKA =» Andere Antiepileptika =» Zonisamid"
+      }
+    ],
+    "all_pzns": [
+      "15785805",
+      "19844539",
+      "15432171"
+    ]
+  },
+  "pack_presentations": [
+    {
+      "bfarm_pack_id": "2202372_1",
+      "pack_size_text": "Originalpackung 250 ml",
+      "total_quantity": 250,
+      "quantity_unit": "ml",
+      "outer_container_count": 1,
+      "outer_container_type": "Faltschachtel",
+      "inner_container_count": 1,
+      "quantity_per_inner_container": 250,
+      "inner_quantity_unit": "ml",
+      "inner_container_type": "Flasche",
+      "inner_container_material": "Braunglas",
+      "closure": null,
+      "included_device": null,
+      "sales_status": "verschreibungspflichtig",
+      "raw_outer_container": "1 x Faltschachtel",
+      "raw_inner_container": "1 x 250 Milliliter, Flasche, Braunglas"
+    },
+    {
+      "bfarm_pack_id": "2202372_2",
+      "pack_size_text": "Originalpackung 500 ml",
+      "total_quantity": 500,
+      "quantity_unit": "ml",
+      "outer_container_count": 1,
+      "outer_container_type": "Faltschachtel",
+      "inner_container_count": 2,
+      "quantity_per_inner_container": 250,
+      "inner_quantity_unit": "ml",
+      "inner_container_type": "Flasche",
+      "inner_container_material": "Braunglas",
+      "closure": null,
+      "included_device": null,
+      "sales_status": "verschreibungspflichtig",
+      "raw_outer_container": "1 x Faltschachtel",
+      "raw_inner_container": "2 x 250 Milliliter, Flasche, Braunglas"
+    }
+  ],
+  "regulatory": {
+    "approval_effective_date": "13.09.2019",
+    "procedure_type": "DCP - europäisches dezentrales Verfahren",
+    "authorisation_status": "verlängert",
+    "renewal_effective_date": "10.10.2023"
+  },
+  "historical_names": [
+    {
+      "name": "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+      "valid_from": "27.03.2025"
+    }
+  ],
+  "provenance": {
+    "global_document_id": "07E4D235C2C74FF4B3BBEF48EB241969",
+    "document_url": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1"
+  }
+}

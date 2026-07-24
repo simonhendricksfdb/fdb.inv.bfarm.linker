@@ -1,0 +1,891 @@
+[
+  {
+    "table_index": 0,
+    "id": null,
+    "class_name": "document",
+    "row_count": 11,
+    "preview_rows": [
+      [
+        "Eingangsnummer",
+        "2202372"
+      ],
+      [
+        "Arzneimittelbezeichnung",
+        "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen"
+      ],
+      [
+        "Anzahl der Wirkstoffe im AM",
+        "1"
+      ],
+      [
+        "Berechnete Stärke",
+        "-"
+      ],
+      [
+        "Darreichungsform",
+        "Suspension zum Einnehmen"
+      ],
+      [
+        "Zielgruppe (Domain)",
+        "Mensch"
+      ],
+      [],
+      [
+        "Status der Version",
+        "CURRENT"
+      ]
+    ]
+  },
+  {
+    "table_index": 1,
+    "id": null,
+    "class_name": "document",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "Anwendungsgebiete",
+        "Dieses Arzneimittel wird angewendet als: - Monotherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung, bei Erwachsenen mit neu diagnostizierter Epilepsie (siehe Abschnitt 5.1); - Zusatztherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung bei Erwachsenen, Jugendlichen und Kindern ab 6 Jahren. (Stand: 10.09.2019)"
+      ]
+    ]
+  },
+  {
+    "table_index": 2,
+    "id": null,
+    "class_name": "document",
+    "row_count": 3,
+    "preview_rows": [
+      [
+        "Indikation/ATC-Code",
+        "N03AX15"
+      ],
+      [
+        "Indikation/ATC-Bedeutung",
+        "Zonisamid"
+      ],
+      [
+        "Indikation/ATC-Hierarchie",
+        "NERVENSYSTEM =» ANTIEPILEPTIKA =» ANTIEPILEPTIKA =» Andere Antiepileptika =» Zonisamid"
+      ]
+    ]
+  },
+  {
+    "table_index": 3,
+    "id": null,
+    "class_name": "document",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "Verkehrsfähigkeit",
+        "Ja"
+      ],
+      [
+        "Zuständigkeit",
+        "BfArM"
+      ]
+    ]
+  },
+  {
+    "table_index": 4,
+    "id": null,
+    "class_name": "document",
+    "row_count": 7,
+    "preview_rows": [
+      [
+        "Zulassungsnummer/ Registrierungsnummer",
+        "2202372.00.00"
+      ],
+      [
+        "Datum der Zulassung/Registrierung (Wirksamkeitsdatum)",
+        "13.09.2019"
+      ],
+      [
+        "Verfahrenstyp",
+        "DCP - europäisches dezentrales Verfahren"
+      ],
+      [
+        "Antragsart",
+        "Zulassung (DCP) mit Bezugnahme und weiteren Unterlagen (hybrid) gem. §25b (3) AMG i.V.m. Art. 10(3) RL 2001/83"
+      ],
+      [
+        "Arzneimitteltyp",
+        "-"
+      ],
+      [
+        "Status",
+        "verlängert"
+      ],
+      [
+        "Datum der Verlängerung (Wirksamkeitsdatum)",
+        "10.10.2023"
+      ]
+    ]
+  },
+  {
+    "table_index": 5,
+    "id": null,
+    "class_name": "document",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "Stammnummer zur Eingangsnummer",
+        "2202372"
+      ]
+    ]
+  },
+  {
+    "table_index": 6,
+    "id": null,
+    "class_name": "default",
+    "row_count": 3,
+    "preview_rows": [
+      [
+        "Bescheidart",
+        "Bescheid- datum",
+        "Dauer der Gültig- keit",
+        "Datum der Post- zustell- urkunde",
+        "Bundes- anzeiger- datum",
+        "Bundes- anzeiger- nummer",
+        "Regulatorische Aktivität"
+      ],
+      [
+        "Zulassung",
+        "10.09.2019",
+        "5 Jahre",
+        "13.09.2019",
+        "08.09.2020",
+        "486",
+        "-"
+      ],
+      [
+        "Verlängerung",
+        "10.10.2023",
+        "Unbefristet",
+        "10.10.2023",
+        "-",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 7,
+    "id": null,
+    "class_name": "default",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "Bescheidart",
+        "Bescheiddatum/ Abschlussdatum",
+        "Datum der Postzustell- urkunde",
+        "Bundes- anzeiger- datum",
+        "Bundes- anzeiger- nummer",
+        "Regulatorische Aktivität"
+      ],
+      [
+        "Kenntnisnahme (bei Änderungen)",
+        "03.06.2026",
+        "-",
+        "-",
+        "-",
+        "Änderung Typ IAIN"
+      ]
+    ]
+  },
+  {
+    "table_index": 8,
+    "id": null,
+    "class_name": "document",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "EU-Verfahrensnummer",
+        "DE/H/5669/001/DC"
+      ]
+    ]
+  },
+  {
+    "table_index": 9,
+    "id": null,
+    "class_name": "default",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "EU-Staat",
+        "EU-Funktion",
+        "EU-Arzneimittelbezeichnung",
+        "EU-Zulassungsnummer",
+        "EU-Zulassungsdatum"
+      ],
+      [
+        "Deutschland",
+        "RMS",
+        "-",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 10,
+    "id": null,
+    "class_name": "document",
+    "row_count": 7,
+    "preview_rows": [
+      [
+        "PU-Nummer",
+        "3000816"
+      ],
+      [
+        "Name",
+        "Desitin Arzneimittel GmbH"
+      ],
+      [
+        "Straße Hausnummer",
+        "Weg beim Jäger 214"
+      ],
+      [
+        "PLZ Ort",
+        "22335 Hamburg"
+      ],
+      [
+        "Regierungsbezirk",
+        "-"
+      ],
+      [
+        "Bundesland",
+        "Hamburg"
+      ],
+      [
+        "Land",
+        "Deutschland"
+      ]
+    ]
+  },
+  {
+    "table_index": 11,
+    "id": null,
+    "class_name": "document",
+    "row_count": 7,
+    "preview_rows": [
+      [
+        "PU-Nummer",
+        "3000816"
+      ],
+      [
+        "Name",
+        "Desitin Arzneimittel GmbH"
+      ],
+      [
+        "Straße Hausnummer",
+        "Weg beim Jäger 214"
+      ],
+      [
+        "PLZ Ort",
+        "22335 Hamburg"
+      ],
+      [
+        "Regierungsbezirk",
+        "-"
+      ],
+      [
+        "Bundesland",
+        "Hamburg"
+      ],
+      [
+        "Land",
+        "Deutschland"
+      ]
+    ]
+  },
+  {
+    "table_index": 12,
+    "id": null,
+    "class_name": "document",
+    "row_count": 5,
+    "preview_rows": [
+      [
+        "PU-Nummer",
+        "8102792"
+      ],
+      [
+        "Name",
+        "Hetero Labs Limited (BS 1)"
+      ],
+      [
+        "Straße Hausnummer",
+        "Unit-I, Survey No. 10, I.D.A. -"
+      ],
+      [
+        "PLZ Ort",
+        "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA"
+      ],
+      [
+        "Land",
+        "Indien"
+      ]
+    ]
+  },
+  {
+    "table_index": 13,
+    "id": null,
+    "class_name": "document",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "Anzahl der Teile (Pharmazeutische Produkte, PPT)",
+        "1"
+      ]
+    ]
+  },
+  {
+    "table_index": 14,
+    "id": null,
+    "class_name": "pharmaceuticalProductTable document",
+    "row_count": 7,
+    "preview_rows": [
+      [
+        "Laufende Nummer des PPT",
+        "1"
+      ],
+      [
+        "Reihenfolge des PPT",
+        "1"
+      ],
+      [
+        "Name",
+        "-"
+      ],
+      [
+        "Darreichungsform des PPT",
+        "Suspension zum Einnehmen"
+      ],
+      [
+        "Anwendungsart",
+        "zum Einnehmen"
+      ],
+      [
+        "Mengenangabe Bezugsmenge",
+        "1 Milliliter"
+      ],
+      [
+        "Anzahl der Wirkstoffe im PPT",
+        "1"
+      ]
+    ]
+  },
+  {
+    "table_index": 15,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "ASK-Nr.",
+        "Stoffname",
+        "Potenz",
+        "Mengen- operator",
+        "Stoffmenge",
+        "Stoffmenge maximal",
+        "Maßeinheit",
+        "Bemerkung",
+        "Nr."
+      ],
+      [
+        "23052",
+        "Zonisamid",
+        "-",
+        "n/a",
+        "20",
+        "-",
+        "Milligramm",
+        "-",
+        "1"
+      ]
+    ]
+  },
+  {
+    "table_index": 16,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "row_count": 13,
+    "preview_rows": [
+      [
+        "ASK-Nr.",
+        "Stoffname",
+        "Potenz",
+        "Mengen- operator",
+        "Stoffmenge",
+        "Stoffmenge maximal",
+        "Maßeinheit",
+        "Bemerkung",
+        "Nr."
+      ],
+      [
+        "01730",
+        "Natriummethyl-4-hydroxybenzoat (Ph.Eur.)",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "2"
+      ],
+      [
+        "01420",
+        "Natriumpropyl-4-hydroxybenzoat (Ph.Eur.)",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "3"
+      ],
+      [
+        "30526",
+        "Sucralose",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "4"
+      ],
+      [
+        "02585",
+        "Docusat-Natrium",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "5"
+      ],
+      [
+        "10877",
+        "Xanthangummi",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "6"
+      ],
+      [
+        "00213",
+        "Natriumdihydrogenphosphat-Dihydrat",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "7"
+      ],
+      [
+        "01878",
+        "Kaliummonohydrogenphosphat (Ph.Eur.)",
+        "-",
+        "n/a",
+        "-",
+        "-",
+        "n/a",
+        "-",
+        "8"
+      ]
+    ]
+  },
+  {
+    "table_index": 17,
+    "id": null,
+    "class_name": "pharmaceuticalProductTable document",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "Darreichungsform",
+        "Schüttellösung"
+      ],
+      [
+        "Darreichungsform, verkürzt",
+        "Mixtur"
+      ]
+    ]
+  },
+  {
+    "table_index": 18,
+    "id": null,
+    "class_name": "ingredientTable default",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "Wirkstoffbezeichnung",
+        "Wirkstärke"
+      ],
+      [
+        "Zonisamid",
+        "20 mg/ml"
+      ]
+    ]
+  },
+  {
+    "table_index": 19,
+    "id": null,
+    "class_name": "document",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "Pharmazentralnummern (PZN)",
+        "15785805, 19844539, 15432171"
+      ]
+    ]
+  },
+  {
+    "table_index": 20,
+    "id": null,
+    "class_name": "document",
+    "row_count": 12,
+    "preview_rows": [
+      [
+        "Packungsgrößen-ID",
+        "2202372_1"
+      ],
+      [
+        "Packungsgröße",
+        "Originalpackung 250 ml"
+      ],
+      [
+        "Äußere Behältnisse",
+        "1 x Faltschachtel"
+      ],
+      [
+        "Innere Behältnisse",
+        "1 x 250 Milliliter, Flasche, Braunglas"
+      ],
+      [
+        "Verschluss",
+        "-"
+      ],
+      [
+        "Beigefügtes Medizinprodukt",
+        "-"
+      ],
+      [
+        "Verkaufsabgrenzung",
+        "verschreibungspflichtig"
+      ],
+      [
+        "Rechtsgrundlage für Vertrieb",
+        "verschreibungspflichtig gemäß § 48(1),(2)2 AMG"
+      ]
+    ]
+  },
+  {
+    "table_index": 21,
+    "id": null,
+    "class_name": "document",
+    "row_count": 12,
+    "preview_rows": [
+      [
+        "Packungsgrößen-ID",
+        "2202372_2"
+      ],
+      [
+        "Packungsgröße",
+        "Originalpackung 500 ml"
+      ],
+      [
+        "Äußere Behältnisse",
+        "1 x Faltschachtel"
+      ],
+      [
+        "Innere Behältnisse",
+        "2 x 250 Milliliter, Flasche, Braunglas"
+      ],
+      [
+        "Verschluss",
+        "-"
+      ],
+      [
+        "Beigefügtes Medizinprodukt",
+        "-"
+      ],
+      [
+        "Verkaufsabgrenzung",
+        "verschreibungspflichtig"
+      ],
+      [
+        "Rechtsgrundlage für Vertrieb",
+        "verschreibungspflichtig gemäß § 48(1),(2)2 AMG"
+      ]
+    ]
+  },
+  {
+    "table_index": 22,
+    "id": null,
+    "class_name": "default",
+    "row_count": 1,
+    "preview_rows": [
+      [
+        "SiMerk--Rx-J: Sicherheitsmerkmal Pflicht - Verschreibungspflichtiges Arzneimittel (Rx), das die Sicherheitsmerkmale nach Artikel 54 Buchstabe o der Richtlinie 2001/83/EG und der Delegierten VO (EU) 2016/161 tragen muss"
+      ]
+    ]
+  },
+  {
+    "table_index": 23,
+    "id": null,
+    "class_name": "document",
+    "row_count": 9,
+    "preview_rows": [
+      [
+        "Stufenplannummer oder PSUR-Datenbank-Nummer (national)",
+        "EMEA-H-C-PSUSA-00003152-202003"
+      ],
+      [
+        "Bezeichnung des Risikoverfahrens",
+        "AM mit Wirkstoff Zonisamid"
+      ],
+      [
+        "Art des Risikoverfahrens",
+        "PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)"
+      ],
+      [
+        "(Europäische) PhVig-Verfahrensnummer",
+        "EMEA-H-C-PSUSA-00003152-202003"
+      ],
+      [
+        "Risikobeschreibung",
+        "-"
+      ],
+      [
+        "Abschließendes Ergebnis",
+        "-"
+      ],
+      [
+        "Abschlussdatum",
+        "-"
+      ],
+      [
+        "Entscheidung(en) Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -"
+      ]
+    ]
+  },
+  {
+    "table_index": 24,
+    "id": null,
+    "class_name": "document",
+    "row_count": 8,
+    "preview_rows": [
+      [
+        "Datum des Beschlusses der Maßnahme",
+        "07.02.2021"
+      ],
+      [
+        "Laufende Nummer",
+        "2"
+      ],
+      [
+        "Gremium",
+        "n/a"
+      ],
+      [
+        "Nummer des Beschlusses der Maßnahme",
+        "-"
+      ],
+      [
+        "Datum des Beschlusses der Maßnahme",
+        "04.02.2021"
+      ],
+      [
+        "Laufende Nummer",
+        "1"
+      ],
+      [
+        "Gremium",
+        "n/a"
+      ],
+      [
+        "Nummer des Beschlusses der Maßnahme",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 25,
+    "id": null,
+    "class_name": "document",
+    "row_count": 8,
+    "preview_rows": [
+      [
+        "Laufende Nummer",
+        "2"
+      ],
+      [
+        "Start der Maßnahme",
+        "07.02.2021"
+      ],
+      [
+        "Art der Maßnahme",
+        "n/a"
+      ],
+      [
+        "Ende der Maßnahme",
+        "-"
+      ],
+      [
+        "Laufende Nummer",
+        "1"
+      ],
+      [
+        "Start der Maßnahme",
+        "04.02.2021"
+      ],
+      [
+        "Art der Maßnahme",
+        "n/a"
+      ],
+      [
+        "Ende der Maßnahme",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 26,
+    "id": null,
+    "class_name": "document",
+    "row_count": 9,
+    "preview_rows": [
+      [
+        "Stufenplannummer oder PSUR-Datenbank-Nummer (national)",
+        "EMEA-H-C-PSUSA-00003152-202203"
+      ],
+      [
+        "Bezeichnung des Risikoverfahrens",
+        "AM mit Wirkstoff Zonisamid"
+      ],
+      [
+        "Art des Risikoverfahrens",
+        "PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)"
+      ],
+      [
+        "(Europäische) PhVig-Verfahrensnummer",
+        "EMEA-H-C-PSUSA-00003152-202203"
+      ],
+      [
+        "Risikobeschreibung",
+        "-"
+      ],
+      [
+        "Abschließendes Ergebnis",
+        "-"
+      ],
+      [
+        "Abschlussdatum",
+        "-"
+      ],
+      [
+        "Entscheidung(en) Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -"
+      ]
+    ]
+  },
+  {
+    "table_index": 27,
+    "id": null,
+    "class_name": "document",
+    "row_count": 8,
+    "preview_rows": [
+      [
+        "Datum des Beschlusses der Maßnahme",
+        "21.03.2023"
+      ],
+      [
+        "Laufende Nummer",
+        "2"
+      ],
+      [
+        "Gremium",
+        "n/a"
+      ],
+      [
+        "Nummer des Beschlusses der Maßnahme",
+        "-"
+      ],
+      [
+        "Datum des Beschlusses der Maßnahme",
+        "23.02.2023"
+      ],
+      [
+        "Laufende Nummer",
+        "1"
+      ],
+      [
+        "Gremium",
+        "n/a"
+      ],
+      [
+        "Nummer des Beschlusses der Maßnahme",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 28,
+    "id": null,
+    "class_name": "document",
+    "row_count": 8,
+    "preview_rows": [
+      [
+        "Laufende Nummer",
+        "1"
+      ],
+      [
+        "Start der Maßnahme",
+        "23.02.2023"
+      ],
+      [
+        "Art der Maßnahme",
+        "n/a"
+      ],
+      [
+        "Ende der Maßnahme",
+        "-"
+      ],
+      [
+        "Laufende Nummer",
+        "2"
+      ],
+      [
+        "Start der Maßnahme",
+        "21.03.2023"
+      ],
+      [
+        "Art der Maßnahme",
+        "n/a"
+      ],
+      [
+        "Ende der Maßnahme",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table_index": 29,
+    "id": null,
+    "class_name": "default",
+    "row_count": 2,
+    "preview_rows": [
+      [
+        "Historische Arzneimittelbezeichnung",
+        "Gültig ab"
+      ],
+      [
+        "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+        "27.03.2025"
+      ]
+    ]
+  }
+]
