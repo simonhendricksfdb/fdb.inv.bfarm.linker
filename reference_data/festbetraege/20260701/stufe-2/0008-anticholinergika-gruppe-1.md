@@ -1,0 +1,167 @@
+# Anticholinergika, Gruppe 1
+
+**Stufe:** 2  
+**Stand:** 01.07.2026  
+**Pack-level records:** 158  
+**Source PDF pages:** 90–95
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Aclidinium | 322 | 0,5 | 60 | INHP | 55,39 | 55,41 | -0,02 | BRETARIS GENUAIR 322UG60ED | 10167362 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 55,41 | 55,41 | 0,00 | EKLIRA GENUAIR 322UG 60ED | 02260389 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 55,41 | 55,41 | 0,00 | BRETARIS GENUAIR 322UG60ED | 09924102 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 57,43 | 55,41 | 2,02 | EKLIRA GENUAIR 322UG 60ED | 18777634 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 57,43 | 55,41 | 2,02 | BRETARIS GENUAIR 322UG1X60 | 17883110 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 57,43 | 55,41 | 2,02 | BRETARIS GENUAIR 322UG60ED | 19065893 | 90 |
+| Aclidinium | 322 | 0,5 | 60 | INHP | 57,47 | 55,41 | 2,06 | BRETARIS GENUAIR 322UG60ED | 18891732 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 128,83 | 138,68 | -9,85 | BRETARIS GENUAIR 322UG60ED | 17586458 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 128,91 | 138,68 | -9,77 | BRETARIS GENUAIR 322UG60ED | 17521022 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,82 | 138,68 | -8,86 | BRETARIS GENUAIR 322UG60ED | 19065901 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,82 | 138,68 | -8,86 | BRETARIS GENUAIR 322UG60ED | 16884685 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,82 | 138,68 | -8,86 | BRETARIS GENUAIR 322UG3X60 | 17883127 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,88 | 138,68 | -8,80 | BRETARIS GENUAIR 322UG60ED | 16923586 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,91 | 138,68 | -8,77 | EKLIRA GENUAIR 322UG 60ED | 18777640 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,94 | 138,68 | -8,74 | EKLIRA GENUAIR 322UG 3X60 | 16926403 | 90 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 129,94 | 138,68 | -8,74 | BRETARIS GENUAIR 322UG60ED | 10167379 | 91 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 138,68 | 138,68 | 0,00 | EKLIRA GENUAIR 322UG 60ED | 02290568 | 91 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 138,68 | 138,68 | 0,00 | BRETARIS GENUAIR 322UG60ED | 09924119 | 91 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 144,95 | 138,68 | 6,27 | EKLIRA GENUAIR 322UG 60ED | 18763299 | 91 |
+| Aclidinium | 322 | 0,5 | 180 | INHP | 144,97 | 138,68 | 6,29 | EKLIRA GENUAIR 322UG 60ED | 19224096 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 53,26 | 57,35 | -4,09 | SEEBRI BREEZHALER 44UG | 14331195 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 53,87 | 57,35 | -3,48 | GLYCOPYRRON AXIR44UG M INH | 20005815 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 53,93 | 57,35 | -3,42 | SEEBRI BREEZHALER 44MCG | 07130148 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 54,07 | 57,35 | -3,28 | SEEBRI BREEZHALER 44UG | 10216907 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 55,34 | 57,35 | -2,01 | TOVANOR BREEZHALER 44 UG | 11692403 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 56,98 | 57,35 | -0,37 | TOVANOR BREEZHALER 44UG | 10553467 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 57,33 | 57,35 | -0,02 | SEEBRI BREEZHALER 44UG | 10167445 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 57,63 | 57,35 | 0,28 | SEEBRI BREEZHALER 44UG | 10263083 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 57,77 | 57,35 | 0,42 | SEEBRI BREEZHALER 44UG | 10045179 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 57,81 | 57,35 | 0,46 | SEEBRI BREEZHALER 44UG | 06571488 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 57,87 | 57,35 | 0,52 | SEEBRI BREEZEHALER 44UG | 15561655 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 61,02 | 57,35 | 3,67 | SEEBRI BREEZHALER 44UG | 10262310 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 61,20 | 57,35 | 3,85 | SEEBRI BREEZHALER 44UG | 10965164 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 61,59 | 57,35 | 4,24 | SEEBRI BREEZHALER 44UG HKP | 10526074 | 91 |
+| Glycopyrronium | 44 | 1 | 30 | INHK | 65,78 | 57,35 | 8,43 | TOVANOR BREEZHALER 44UG | 14058411 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 133,46 | 144,34 | -10,88 | SEEBRI BREEZHALER 44UG | 10252300 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 134,22 | 144,34 | -10,12 | SEEBRI BREEZHALER 44UG HPI | 16939736 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 134,59 | 144,34 | -9,75 | SEEBRI BREEZHALER 44UG | 10762432 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 134,73 | 144,34 | -9,61 | GLYCOPYRRON AXIR44UG M INH | 20005821 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 135,35 | 144,34 | -8,99 | SEEBRI BREEZHALER 44UG HKP | 10526080 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 135,37 | 144,34 | -8,97 | SEEBRI BREEZHALER 44UG | 07605137 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 138,65 | 144,34 | -5,69 | SEEBRI BREEZHALER 44UG | 10842013 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 140,31 | 144,34 | -4,03 | TOVANOR BREEZHALER 44UG | 19797610 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 141,43 | 144,34 | -2,91 | TOVANOR BREEZHALER 44 UG | 11692432 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 141,43 | 144,34 | -2,91 | SEEBRI BREEZHALER 44UG | 10263108 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 141,80 | 144,34 | -2,54 | SEEBRI BREEZHALER 44UG | 10262304 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 142,30 | 144,34 | -2,04 | SEEBRI BREEZEHALER 44UG | 15561661 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 144,32 | 144,34 | -0,02 | SEEBRI BREEZHALER 44UG | 10167327 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 144,32 | 144,34 | -0,02 | TOVANOR BREEZHALER 44UG | 10553496 | 91 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 144,34 | 144,34 | 0,00 | SEEBRI BREEZHALER 44UG | 09632894 | 92 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 144,72 | 144,34 | 0,38 | SEEBRI BREEZHALER 44UG | 06571494 | 92 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 145,86 | 144,34 | 1,52 | SEEBRI BREEZHALER 44UG | 10113797 | 92 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 145,99 | 144,34 | 1,65 | SEEBRI BREEZHALER 44UG | 10045185 | 92 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 146,11 | 144,34 | 1,77 | TOVANOR BREEZHALER 44UG | 16810379 | 92 |
+| Glycopyrronium | 44 | 1 | 90 | INHK | 173,15 | 144,34 | 28,81 | TOVANOR BREEZHALER 44UG | 14058405 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 42,95 | 57,35 | -14,40 | BRALTUS 10UG HPI + ZONDA | 15246497 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 42,95 | 57,35 | -14,40 | TIOTROPIUM AAA 18UG HPI | 19403580 | 92 |
+| Tiotropium | 10 | 1 | 30 | PLVD | 42,96 | 57,35 | -14,39 | TIOTROPIUM ELPEN 10UG | 18441667 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 42,96 | 57,35 | -14,39 | TIOTROPIUM GLENM 18UG HPI | 16912849 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 42,96 | 57,35 | -14,39 | TIOTROPIUM AL 18UG HPI | 18121885 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 47,73 | 57,35 | -9,62 | BRALTUS 10UG+2ZONDA INHAL | 16687542 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 47,74 | 57,35 | -9,61 | BRALTUS 10UG HPI+ZONDA INH | 16616720 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 47,79 | 57,35 | -9,56 | TIOTROPIUM STADA 18UG HPI | 18075607 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 48,75 | 57,35 | -8,60 | SPIRIVA 18UG KAPSELN NACHF | 07091922 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 49,04 | 57,35 | -8,31 | BRALTUS 10UG HPI ZONDA INH | 17277289 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 49,10 | 57,35 | -8,25 | BRALTUS 10UG+ZONDA | 16679040 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 49,48 | 57,35 | -7,87 | BRALTUS 10UG+ZONDA INHAL | 14852563 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,28 | 57,35 | -6,07 | SPIRIVA 18UG HPI+HANDIHAL | 16870335 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,30 | 57,35 | -6,05 | SPIRIVA 18UG KAPS+HANDIHAL | 10947568 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,32 | 57,35 | -6,03 | SPIRIVA KAPSELN + HANDIHAL | 09480792 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,34 | 57,35 | -6,01 | SPIRIVA 18UG KAPS+HANDIHAL | 15246540 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,36 | 57,35 | -5,99 | SPIRIVA 18UG HARTK PLV INH | 18745338 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,36 | 57,35 | -5,99 | SPIRIVA 18UG KAPSELN+HANDI | 06453369 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,78 | 57,35 | -5,57 | SPIRIVA 18UG HKP NACHFUELL | 16008877 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 51,78 | 57,35 | -5,57 | SPIRIVA 18UG KAP NACHFUELL | 06920291 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 52,55 | 57,35 | -4,80 | SPIRIVA 18UG KAP +HANDIHAL | 07092330 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 54,23 | 57,35 | -3,12 | SPIRIVA 18UG KAPSELN NACHF | 10275577 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 57,32 | 57,35 | -0,03 | BRALTUS 10UG + ZONDA | 11298563 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 57,33 | 57,35 | -0,02 | SPIRIVA 18UG KAPSELN+HANDI | 03448244 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 57,35 | 57,35 | 0,00 | SPIRIVA 18UG KAPS+HANDIHAL | 02286532 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 57,75 | 57,35 | 0,40 | SPIRIVA 18UG KAP+HANDIHALE | 00539644 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 57,89 | 57,35 | 0,54 | SPIRIVA 18UG KAPSELN+HAN B | 06585697 | 92 |
+| Tiotropium | 10 | 1 | 30 | INHK | 62,05 | 57,35 | 4,70 | SPIRIVA 18UG KAPSELN NACHF | 10947574 | 92 |
+| Tiotropium | 10 | 1 | 60 | INHK | 73,79 | 101,11 | -27,32 | TIOTROPIUM GLENM 18UG HPI | 16912855 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 73,79 | 101,11 | -27,32 | TIOTROPIUM AL 18UG HPI | 18121891 | 93 |
+| Tiotropium | 10 | 1 | 60 | PLVD | 73,79 | 101,11 | -27,32 | TIOTROPIUM ELPEN 10UG | 18441696 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 73,79 | 101,11 | -27,32 | TIOTROPIUM AAA 18UG HPI | 19403597 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 83,69 | 101,11 | -17,42 | BRALTUS 10UG+2 ZONDA | 16679057 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 84,39 | 101,11 | -16,72 | BRALTUS 10UG + 2 ZONDA | 16736476 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 84,39 | 101,11 | -16,72 | TIOTROPIUM STADA 18UG+1HAL | 19342803 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 84,41 | 101,11 | -16,70 | BRALTUS 10UG HPI+2 ZONDA | 16616743 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 84,86 | 101,11 | -16,25 | BRALTUS 10UG HPI + 2 ZONDA | 15246505 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 85,05 | 101,11 | -16,06 | BRALTUS 10UG+2ZONDA INHAL | 14852586 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 94,39 | 101,11 | -6,72 | SPIRIVA 18UG KAPSELN NACHF | 16870341 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 94,40 | 101,11 | -6,71 | SPIRIVA 18UG NACHFUELL | 12388759 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 94,40 | 101,11 | -6,71 | SPIRIVA 18UG KAPSELN NACHF | 10947580 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 101,09 | 101,11 | -0,02 | BRALTUS 10UG + 2 ZONDA | 11689192 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 101,10 | 101,11 | -0,01 | SPIRIVA 18UG KAPSELN NACHF | 12892127 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 101,11 | 101,11 | 0,00 | SPIRIVA 18UG KAPSELN NACHF | 02286549 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 101,89 | 101,11 | 0,78 | SPIRIVA 18UG KAP NACHFUELL | 11663502 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 102,15 | 101,11 | 1,04 | SPIRIVA 18UG KAPSELN NACHF | 05040263 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 102,24 | 101,11 | 1,13 | SPIRIVA 18UG KAPSELN NACHF | 07092169 | 93 |
+| Tiotropium | 10 | 1 | 60 | INHK | 102,29 | 101,11 | 1,18 | SPIRIVA18UG KAPS+INHP NF B | 11562244 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 104,67 | 144,34 | -39,67 | TIOTROPIUM GLENM 18UG HPI | 16912884 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 104,67 | 144,34 | -39,67 | TIOTROPIUM AL 18UG HPI | 18121916 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 104,67 | 144,34 | -39,67 | TIOTROPIUM AAA 18UG HPI | 19403605 | 93 |
+| Tiotropium | 10 | 1 | 90 | PLVD | 104,67 | 144,34 | -39,67 | TIOTROPIUM ELPEN 10UG | 18441704 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 120,44 | 144,34 | -23,90 | BRALTUS 10UG + 3 ZONDA | 18789229 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 120,55 | 144,34 | -23,79 | TIOTROPIUM STADA 18UG+1HAL | 19342826 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 123,50 | 144,34 | -20,84 | SPIRIVA 18UG KAPSELN NACHF | 17448325 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 124,40 | 144,34 | -19,94 | SPIRIVA 18UG HPI NACHFUELL | 12457696 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 124,40 | 144,34 | -19,94 | SPIRIVA 18UG KAPSELN NACHF | 10947597 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 124,45 | 144,34 | -19,89 | SPIRIVA 18UG KAPS NF | 05468050 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 124,50 | 144,34 | -19,84 | SPIRIVA 18UG KAPSELN NACHF | 17185328 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 124,55 | 144,34 | -19,79 | SPIRIVA 18UG NACHFUELL | 12388742 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 125,43 | 144,34 | -18,91 | SPIRIVA 18UG HKP NACHFUELL | 16008883 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,25 | 144,34 | -17,09 | BRALTUS 10UG + 3 ZONDA | 16506440 | 93 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,26 | 144,34 | -17,08 | BRALTUS 10UG + 3 ZONDA | 20411076 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,27 | 144,34 | -17,07 | BRALTUS 10UG HPI 3 ZONDA I | 17277533 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,27 | 144,34 | -17,07 | BRALTUS 10UG + 3 ZONDA INH | 19075101 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,39 | 144,34 | -16,95 | BRALTUS 10UG HPI+3 ZONDA | 16616737 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,95 | 144,34 | -16,39 | BRALTUS 10UG HPI+ 3 ZONDA | 15246511 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 127,95 | 144,34 | -16,39 | TIOTROPIUM EURIMPHARM 18UG | 20399659 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 131,03 | 144,34 | -13,31 | SPIRIVA 18UG KAP NACHFUELL | 13839141 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 131,15 | 144,34 | -13,19 | SPIRIVA 18UG HARTK PUL INH | 16234131 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 131,15 | 144,34 | -13,19 | SPIRIVA 18UG KAPSELN NACHF | 10545427 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 131,70 | 144,34 | -12,64 | SPIRIVA 18UG KAPSELN NACHF | 07092181 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 142,19 | 144,34 | -2,15 | BRALTUS 10UG+3 ZONDA | 16679063 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 143,59 | 144,34 | -0,75 | BRALTUS 10UG+3ZONDA INHAL | 14852592 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 144,34 | 144,34 | 0,00 | BRALTUS 10UG + 3 ZONDA | 11298586 | 94 |
+| Tiotropium | 10 | 1 | 90 | INHK | 144,34 | 144,34 | 0,00 | SPIRIVA 18UG KAPSELN NACHF | 03649221 | 94 |
+| Tiotropium | 12 | 1,2 | 90 | INHK | 104,67 | 171,92 | -67,25 | ACOPAIR 18UG NEUMOHALER | 14211309 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 53,00 | 57,35 | -4,35 | INCRUSE ELLIPTA 55UG 30ED | 19668290 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 53,03 | 57,35 | -4,32 | INCRUSE ELLIPTA 55UG 30ED | 19849873 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 53,13 | 57,35 | -4,22 | INCRUSE ELLIPTA 55UG 30ED | 19854503 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,32 | 57,35 | -0,03 | INCRUSE ELLIPTA 55UG 30ED | 18771850 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,33 | 57,35 | -0,02 | INCRUSE ELLIPTA 55UG 30ED | 18726513 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,33 | 57,35 | -0,02 | ROLUFTA ELLIPTA 55UG | 19341465 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,35 | 57,35 | 0,00 | ROLUFTA ELLIPTA 55 | 12900364 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,35 | 57,35 | 0,00 | INCRUSE ELLIPTA 55UG 30ED | 14336241 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,36 | 57,35 | 0,01 | INCRUSE ELLIPTA 55UG 30ED | 18852778 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,36 | 57,35 | 0,01 | ROLUFTA ELLIPTA 55UG | 19501667 | 94 |
+| Umeclidinium | 55 | 1 | 30 | PLVD | 57,75 | 57,35 | 0,40 | INCRUSE ELLIPTA 55UG IHP | 19216004 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 128,34 | 144,34 | -16,00 | INCRUSE ELLIPTA 55UG 30ED | 18771867 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 128,39 | 144,34 | -15,95 | INCRUSE ELLIPTA 55UG 30ED | 19667965 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 128,48 | 144,34 | -15,86 | INCRUSE ELLIPTA 55UG 30ED | 19680374 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 128,50 | 144,34 | -15,84 | INCRUSE ELLIPTA 55UG 30ED | 18819901 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 128,52 | 144,34 | -15,82 | INCRUSE ELLIPTA 55UG 30ED | 19849896 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 129,29 | 144,34 | -15,05 | INCRUSE ELLIPTA 55UG 30ED | 19300325 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 129,56 | 144,34 | -14,78 | ROLUFTA ELLIPTA 55UG | 18891123 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 142,67 | 144,34 | -1,67 | INCRUSE ELLIPTA 55UG IHP | 19216033 | 94 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 142,69 | 144,34 | -1,65 | ROLUFTA ELLIPTA 55UG | 19501696 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 142,69 | 144,34 | -1,65 | INCRUSE ELLIPTA 55UG 30ED | 18852784 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 143,48 | 144,34 | -0,86 | ROLUFTA ELLIPTA 55UG 30 ED | 19485431 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 144,32 | 144,34 | -0,02 | ROLUFTA ELLIPTA 55UG | 19341471 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 144,32 | 144,34 | -0,02 | INCRUSE ELLIPTA 55UG 30ED | 18726507 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 144,34 | 144,34 | 0,00 | INCRUSE ELLIPTA 55UG 30ED | 14336258 | 95 |
+| Umeclidinium | 55 | 1 | 90 | PLVD | 144,34 | 144,34 | 0,00 | ROLUFTA ELLIPTA 55 | 12900370 | 95 |

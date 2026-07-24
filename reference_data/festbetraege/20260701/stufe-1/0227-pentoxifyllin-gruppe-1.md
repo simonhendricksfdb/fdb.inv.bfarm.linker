@@ -1,0 +1,27 @@
+# Pentoxifyllin, Gruppe 1
+
+**Stufe:** 1  
+**Stand:** 01.07.2026  
+**Pack-level records:** 18  
+**Source PDF pages:** 794–795
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+|  | 400 | 400 | 20 | TABR | 15,61 | 15,61 | 0,00 | PENTOXIFYLLIN RATIO 400MG | 03115471 | 794 |
+|  | 400 | 400 | 50 | TABR | 19,55 | 20,43 | -0,88 | PENTOXIFYLLIN RATIO 400MG | 03115488 | 794 |
+|  | 400 | 400 | 50 | TABR | 31,06 | 20,43 | 10,63 | TRENTAL 400MG | 00281068 | 794 |
+|  | 400 | 400 | 50 | TABR | 35,59 | 20,43 | 15,16 | TRENTAL 400MG | 01394455 | 794 |
+|  | 400 | 400 | 100 | TABR | 21,32 | 27,77 | -6,45 | PENTOXIFYLLIN RATIO 400MG | 03115494 | 794 |
+|  | 400 | 400 | 100 | TABR | 36,76 | 27,77 | 8,99 | TRENTAL 400 | 03528842 | 794 |
+|  | 400 | 400 | 100 | TABR | 36,97 | 27,77 | 9,20 | TRENTAL 400 | 02857207 | 794 |
+|  | 400 | 400 | 100 | TABR | 36,97 | 27,77 | 9,20 | TRENTAL 400MG RETARDTABL | 07515144 | 794 |
+|  | 600 | 600 | 20 | TABR | 14,72 | 16,54 | -1,82 | PENTOXIFYLLIN RAT600MG RET | 03814200 | 794 |
+|  | 600 | 600 | 20 | TABR | 26,88 | 16,54 | 10,34 | TRENTAL 600MG | 03046184 | 794 |
+|  | 600 | 600 | 30 | TABR | 16,55 | 18,53 | -1,98 | PENTOXIFYLLIN STA600MG RET | 00177253 | 794 |
+|  | 600 | 600 | 50 | TABR | 18,29 | 22,46 | -4,17 | PENTOXIFYLLIN RAT600MG RET | 03814217 | 794 |
+|  | 600 | 600 | 50 | TABR | 18,65 | 22,46 | -3,81 | PENTOXIFYLLIN STA600MG RET | 00177276 | 794 |
+|  | 600 | 600 | 50 | TABR | 19,55 | 22,46 | -2,91 | PENTOXIFYLLIN AL 600 RET | 00208083 | 794 |
+|  | 600 | 600 | 100 | TABR | 22,85 | 31,55 | -8,70 | PENTOXIFYLLIN AL 600 RET | 00208108 | 795 |
+|  | 600 | 600 | 100 | TABR | 23,56 | 31,55 | -7,99 | PENTOXIFYLLIN RAT600MG RET | 03814223 | 795 |
+|  | 600 | 600 | 100 | TABR | 25,05 | 31,55 | -6,50 | PENTOXIFYLLIN STA600MG RET | 00177282 | 795 |
+|  | 600 | 600 | 100 | TABR | 59,12 | 31,55 | 27,57 | TRENTAL 600MG | 03046209 | 795 |

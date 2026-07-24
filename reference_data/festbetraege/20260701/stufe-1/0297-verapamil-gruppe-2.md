@@ -1,0 +1,25 @@
+# Verapamil, Gruppe 2
+
+**Stufe:** 1  
+**Stand:** 01.07.2026  
+**Pack-level records:** 16  
+**Source PDF pages:** 1047
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+|  | 120 | 120 | 50 | TABR | 16,58 | 17,11 | -0,53 | VERAHEXAL KHK 120MG RETARD | 04897547 | 1047 |
+|  | 120 | 120 | 50 | TABR | 17,11 | 17,11 | 0,00 | ISOPTIN KHK RETARD 120MG | 03573825 | 1047 |
+|  | 120 | 120 | 100 | TABR | 20,36 | 21,43 | -1,07 | VERAPAMIL 120 RET 1A PHARM | 00353572 | 1047 |
+|  | 120 | 120 | 100 | TABR | 20,47 | 21,43 | -0,96 | VERAHEXAL KHK 120MG RETARD | 04897553 | 1047 |
+|  | 120 | 120 | 100 | TABR | 21,43 | 21,43 | 0,00 | ISOPTIN KHK RETARD 120MG | 03573831 | 1047 |
+|  | 240 | 240 | 30 | TABR | 17,36 | 17,95 | -0,59 | VERAPAMIL HENNIG 240MG RET | 05891216 | 1047 |
+|  | 240 | 240 | 30 | TABR | 17,36 | 17,95 | -0,59 | VERAHEXAL RR 240MG RETARD | 04829037 | 1047 |
+|  | 240 | 240 | 50 | TABR | 21,32 | 21,32 | 0,00 | VERAHEXAL RR 240MG RETARD | 04829043 | 1047 |
+|  | 240 | 240 | 50 | TABR | 21,32 | 21,32 | 0,00 | VERAPAMIL 240 RET 1A PHARM | 04129535 | 1047 |
+|  | 240 | 240 | 50 | TABR | 21,32 | 21,32 | 0,00 | ISOPTIN RR 240MG | 02791342 | 1047 |
+|  | 240 | 240 | 98 | TABR | 28,98 | 28,98 | 0,00 | ISOPTIN RR 240MG | 02459323 | 1047 |
+|  | 240 | 240 | 100 | TABR | 27,54 | 29,27 | -1,73 | VERAPAMIL HENNIG 240MG RET | 08532914 | 1047 |
+|  | 240 | 240 | 100 | TABR | 27,54 | 29,27 | -1,73 | VERAPAMIL RATIO 240MG RET | 00089738 | 1047 |
+|  | 240 | 240 | 100 | TABR | 27,54 | 29,27 | -1,73 | VERAPAMIL ABZ 240MG | 01017250 | 1047 |
+|  | 240 | 240 | 100 | TABR | 27,57 | 29,27 | -1,70 | VERAPAMIL 240 RET 1A PHARM | 04129541 | 1047 |
+|  | 240 | 240 | 100 | TABR | 27,61 | 29,27 | -1,66 | VERAHEXAL RR 240MG RETARD | 04829066 | 1047 |
