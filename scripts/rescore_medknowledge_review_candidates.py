@@ -1376,10 +1376,36 @@ def main() -> int:
 
     parser = argparse.ArgumentParser(
         description=(
-            "Rescore MedKnowledge review candidates."
+            "Rescore MedKnowledge candidates."
         )
     )
 
+    parser.add_argument(
+        "--source",
+        type=Path,
+        default=SOURCE,
+        help="Candidate JSONL file to rescore.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=OUTPUT.parent,
+        help="Directory for rescored outputs.",
+    )
+    parser.add_argument(
+        "--output-prefix",
+        default="medk_matching_review_sample_100",
+        help="Filename prefix for generated outputs.",
+    )
+    parser.add_argument(
+        "--expected-records",
+        type=int,
+        default=None,
+        help=(
+            "Optional expected candidate-record count. "
+            "The command fails if it differs."
+        ),
+    )
     parser.add_argument(
         "--pzn",
         help=(
@@ -1390,6 +1416,18 @@ def main() -> int:
 
     args = parser.parse_args()
 
+    directory = args.output_dir
+    SOURCE = args.source
+
+    OUTPUT = (
+        directory
+        / f"{args.output_prefix}_rescored.jsonl"
+    )
+    SUMMARY = (
+        directory
+        / f"{args.output_prefix}_rescored_summary.json"
+    )
+
     if args.pzn:
         safe_pzn = re.sub(
             r"[^0-9A-Za-z_-]+",
@@ -1397,14 +1435,8 @@ def main() -> int:
             args.pzn,
         )
 
-        directory = Path(
-            "output/medknowledge_mapping/"
-            "development/review_sample"
-        )
-
         base_name = (
-            "medk_matching_review_sample_"
-            f"{safe_pzn}"
+            f"{args.output_prefix}_{safe_pzn}"
         )
 
         SOURCE = (
@@ -1428,6 +1460,11 @@ def main() -> int:
             f"{SOURCE}"
         )
 
+    directory.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
     records = [
         json.loads(line)
         for line in SOURCE.read_text(
@@ -1435,6 +1472,17 @@ def main() -> int:
         ).splitlines()
         if line.strip()
     ]
+
+    if (
+        args.expected_records is not None
+        and len(records)
+        != args.expected_records
+    ):
+        raise SystemExit(
+            "Expected "
+            f"{args.expected_records:,} candidate records, "
+            f"found {len(records):,}."
+        )
 
     if args.pzn:
         records = [
@@ -1452,12 +1500,6 @@ def main() -> int:
                 f"for PZN {args.pzn}, "
                 f"found {len(records)}."
             )
-
-    elif len(records) != 100:
-        raise SystemExit(
-            f"Expected 100 source records, "
-            f"found {len(records):,}."
-        )
 
     output_records = []
     decision_counts = Counter()
@@ -2176,7 +2218,7 @@ def main() -> int:
     )
 
     print(
-        "=== MEDKNOWLEDGE REVIEW "
+        "=== MEDKNOWLEDGE "
         "CANDIDATE RESCORING ==="
     )
     print(

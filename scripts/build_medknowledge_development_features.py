@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -10,29 +11,16 @@ from typing import Any
 import pandas as pd
 
 
-SOURCE = Path(
+DEFAULT_SOURCE = Path(
     "output/development/"
     "medk_development_1400.jsonl"
 )
 
-OUTPUT_DIR = Path(
+DEFAULT_OUTPUT_DIR = Path(
     "output/medknowledge_mapping/development"
 )
 
-OUTPUT_JSONL = (
-    OUTPUT_DIR
-    / "medk_development_1161_source_features.jsonl"
-)
-
-OUTPUT_CSV = (
-    OUTPUT_DIR
-    / "medk_development_1161_source_features.csv"
-)
-
-SUMMARY_JSON = (
-    OUTPUT_DIR
-    / "medk_development_1161_source_features_summary.json"
-)
+DEFAULT_OUTPUT_PREFIX = "medk_development"
 
 
 MISSING_TEXT_VALUES = {
@@ -355,25 +343,87 @@ def extract_atc_codes(
     return codes
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Build MedKnowledge source features "
+            "from BfArM enrichment records."
+        )
+    )
+    parser.add_argument(
+        "--source",
+        type=Path,
+        default=DEFAULT_SOURCE,
+        help="Input BfArM enrichment JSONL.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=DEFAULT_OUTPUT_DIR,
+        help="Directory for generated outputs.",
+    )
+    parser.add_argument(
+        "--output-prefix",
+        default=DEFAULT_OUTPUT_PREFIX,
+        help="Prefix used for generated filenames.",
+    )
+    parser.add_argument(
+        "--expected-source-records",
+        type=int,
+        default=None,
+        help=(
+            "Optional expected number of source rows. "
+            "The command fails if it differs."
+        ),
+    )
+    parser.add_argument(
+        "--expected-eligible-records",
+        type=int,
+        default=None,
+        help=(
+            "Optional expected number of eligible rows. "
+            "The command fails if it differs."
+        ),
+    )
+    return parser.parse_args()
+
+
 def main() -> int:
-    if not SOURCE.exists():
+    args = parse_args()
+
+    source = args.source
+    output_dir = args.output_dir
+    output_prefix = args.output_prefix
+
+    if not source.exists():
         print(
-            f"Missing source file: {SOURCE}"
+            f"Missing source file: {source}"
         )
         return 1
 
-    OUTPUT_DIR.mkdir(
+    output_dir.mkdir(
         parents=True,
         exist_ok=True,
     )
 
     source_records = [
         json.loads(line)
-        for line in SOURCE.read_text(
+        for line in source.read_text(
             encoding="utf-8"
         ).splitlines()
         if line.strip()
     ]
+
+    if (
+        args.expected_source_records is not None
+        and len(source_records)
+        != args.expected_source_records
+    ):
+        raise SystemExit(
+            "Expected "
+            f"{args.expected_source_records:,} source records, "
+            f"found {len(source_records):,}."
+        )
 
     eligible = [
         record
@@ -384,11 +434,32 @@ def main() -> int:
         is True
     ]
 
-    if len(eligible) != 1161:
+    if (
+        args.expected_eligible_records is not None
+        and len(eligible)
+        != args.expected_eligible_records
+    ):
         raise SystemExit(
-            f"Expected 1,161 eligible records, "
+            "Expected "
+            f"{args.expected_eligible_records:,} "
+            "eligible records, "
             f"found {len(eligible):,}."
         )
+
+    output_stem = (
+        f"{output_prefix}_{len(eligible)}"
+        "_source_features"
+    )
+
+    output_jsonl = (
+        output_dir / f"{output_stem}.jsonl"
+    )
+    output_csv = (
+        output_dir / f"{output_stem}.csv"
+    )
+    summary_json = (
+        output_dir / f"{output_stem}_summary.json"
+    )
 
     features: list[dict[str, Any]] = []
 
@@ -568,7 +639,7 @@ def main() -> int:
             "Eligible PZNs are not unique."
         )
 
-    with OUTPUT_JSONL.open(
+    with output_jsonl.open(
         "w",
         encoding="utf-8",
     ) as handle:
@@ -647,7 +718,7 @@ def main() -> int:
     pd.DataFrame(
         flattened
     ).to_csv(
-        OUTPUT_CSV,
+        output_csv,
         index=False,
         encoding="utf-8",
     )
@@ -707,15 +778,16 @@ def main() -> int:
         "mapping_readiness_profile": dict(
             readiness_profile
         ),
+        "source_file": str(source),
         "output_jsonl": str(
-            OUTPUT_JSONL
+            output_jsonl
         ),
         "output_csv": str(
-            OUTPUT_CSV
+            output_csv
         ),
     }
 
-    SUMMARY_JSON.write_text(
+    summary_json.write_text(
         json.dumps(
             summary,
             indent=2,
@@ -726,8 +798,7 @@ def main() -> int:
     )
 
     print(
-        "=== MEDKNOWLEDGE DEVELOPMENT "
-        "SOURCE FEATURES ==="
+        "=== MEDKNOWLEDGE SOURCE FEATURES ==="
     )
     print(
         f"Eligible records:             "
@@ -766,9 +837,9 @@ def main() -> int:
         f"{summary['multi_ingredient_records']:,}"
     )
     print()
-    print(f"JSONL:   {OUTPUT_JSONL}")
-    print(f"CSV:     {OUTPUT_CSV}")
-    print(f"Summary: {SUMMARY_JSON}")
+    print(f"JSONL:   {output_jsonl}")
+    print(f"CSV:     {output_csv}")
+    print(f"Summary: {summary_json}")
 
     return 0
 

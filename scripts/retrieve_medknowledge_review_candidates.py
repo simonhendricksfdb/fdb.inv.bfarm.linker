@@ -579,16 +579,44 @@ def ingredient_set_score(
 
 
 def main() -> int:
+    global SOURCE_PATH
+    global OUTPUT_DIR
     global OUTPUT_JSONL
     global SUMMARY_JSON
 
     parser = argparse.ArgumentParser(
         description=(
             "Retrieve MedKnowledge candidates "
-            "for the review sample."
+            "for a source-feature dataset."
         )
     )
 
+    parser.add_argument(
+        "--source",
+        type=Path,
+        default=SOURCE_PATH,
+        help="Input source-feature JSONL file.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=OUTPUT_DIR,
+        help="Directory for candidate outputs.",
+    )
+    parser.add_argument(
+        "--output-prefix",
+        default="medk_matching_review_sample_100",
+        help="Filename prefix for generated outputs.",
+    )
+    parser.add_argument(
+        "--expected-records",
+        type=int,
+        default=None,
+        help=(
+            "Optional expected source-record count. "
+            "The command fails if it differs."
+        ),
+    )
     parser.add_argument(
         "--pzn",
         help=(
@@ -598,6 +626,18 @@ def main() -> int:
     )
 
     args = parser.parse_args()
+
+    SOURCE_PATH = args.source
+    OUTPUT_DIR = args.output_dir
+
+    OUTPUT_JSONL = (
+        OUTPUT_DIR
+        / f"{args.output_prefix}_candidates.jsonl"
+    )
+    SUMMARY_JSON = (
+        OUTPUT_DIR
+        / f"{args.output_prefix}_candidates_summary.json"
+    )
 
     if args.pzn:
         safe_pzn = re.sub(
@@ -609,7 +649,7 @@ def main() -> int:
         OUTPUT_JSONL = (
             OUTPUT_DIR
             / (
-                "medk_matching_review_sample_"
+                f"{args.output_prefix}_"
                 f"{safe_pzn}_candidates.jsonl"
             )
         )
@@ -617,14 +657,14 @@ def main() -> int:
         SUMMARY_JSON = (
             OUTPUT_DIR
             / (
-                "medk_matching_review_sample_"
+                f"{args.output_prefix}_"
                 f"{safe_pzn}_candidates_summary.json"
             )
         )
 
     if not SOURCE_PATH.exists():
         raise SystemExit(
-            f"Missing review sample: {SOURCE_PATH}"
+            f"Missing source features: {SOURCE_PATH}"
         )
 
     if not INDEX_PATH.exists():
@@ -644,6 +684,17 @@ def main() -> int:
         ).splitlines()
         if line.strip()
     ]
+
+    if (
+        args.expected_records is not None
+        and len(source_records)
+        != args.expected_records
+    ):
+        raise SystemExit(
+            "Expected "
+            f"{args.expected_records:,} source records, "
+            f"found {len(source_records):,}."
+        )
 
     if args.pzn:
         source_records = [
@@ -665,12 +716,6 @@ def main() -> int:
                 f"{len(source_records)} records; "
                 "expected exactly one."
             )
-
-    elif len(source_records) != 100:
-        raise SystemExit(
-            f"Expected 100 source records, "
-            f"found {len(source_records):,}."
-        )
 
     index_records: list[
         dict[str, Any]
@@ -1540,7 +1585,7 @@ def main() -> int:
     )
 
     print(
-        "=== MEDKNOWLEDGE REVIEW "
+        "=== MEDKNOWLEDGE "
         "CANDIDATE RETRIEVAL ==="
     )
     print(

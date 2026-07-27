@@ -260,6 +260,73 @@ The detailed guide explains the purpose and expected inputs and outputs of each 
 
 ---
 
+## Current assessment milestone
+
+The matching logic has now been run across an independent assessment set of **2,360 records** that were not used for direct rule tuning:
+
+- **1,061** records from the development holdout;
+- **1,299** records from the locked evaluation cohort;
+- the **100 records used during tuning were excluded**.
+
+The two cohorts were retained separately in the analysis so that differences in their formulation and product profiles remain visible.
+
+```mermaid
+flowchart LR
+    A[1,161 eligible development records] --> B[Exclude 100 tuning records]
+    B --> C[1,061 development holdout]
+    D[1,299 locked evaluation records] --> E[Combined assessment set]
+    C --> E
+    E --> F[2,360 records]
+    F --> G[Candidate retrieval]
+    G --> H[Evidence-based rescoring]
+    H --> I[Cohort and decision analysis]
+```
+
+### Assessment output
+
+Candidate retrieval returned ten MedKnowledge candidates for each of the 2,360 records. Evidence-based rescoring then produced the following leading classifications:
+
+| Classification | Records | Percentage |
+|---|---:|---:|
+| `HIGH_CONFIDENCE_CANDIDATE` | 837 | 35.47% |
+| `NO_PLAUSIBLE_MATCH` | 685 | 29.03% |
+| `LOW_PLAUSIBILITY` | 376 | 15.93% |
+| `REVIEW_REQUIRED` | 172 | 7.29% |
+| `REVIEW_MISSING_OR_PARTIAL_STRENGTH` | 150 | 6.36% |
+| `REVIEW_MULTIPART_FORMULATION` | 86 | 3.64% |
+| `REVIEW_COMPLEX_FORMULATION` | 54 | 2.29% |
+
+Rescoring changed the originally retrieved top candidate for **753 records (31.91%)**.
+
+The median top evidence score was **0.6125**. The median margin between the first and second rescored candidates was **0.0028**, showing that many records have closely ranked alternatives and should not be interpreted from the top score alone.
+
+These results describe **pipeline behaviour, candidate coverage and expected review burden**. They are not validated accuracy figures.
+
+### Cohort-level differences
+
+The two cohorts produced different distributions and should remain visible in reporting:
+
+- the development holdout produced **27.80%** high-confidence candidates and **32.99%** no plausible matches;
+- the locked evaluation cohort produced **41.72%** high-confidence candidates and **25.79%** no plausible matches;
+- rescoring changed the top candidate for **29.59%** of development-holdout records and **33.80%** of locked-evaluation records.
+
+These differences indicate that formulation and product-mix variation affects how the matching pipeline behaves.
+
+### Next phase
+
+The next phase is a blind LLM-assisted review. The LLM will receive the source medicine evidence and an unlabelled candidate set without being shown the pipeline's selected candidate or final classification.
+
+The LLM output will be used to:
+
+- compare independently selected candidates with the pipeline result;
+- identify disagreements and material representation issues;
+- prioritise records for later human adjudication;
+- support subsequent performance measurement and confidence calibration.
+
+The LLM is not treated as ground truth and does not replace human validation.
+
+---
+
 ## What the pipeline produces
 
 At the end of the complete pipeline, each source PZN can have:

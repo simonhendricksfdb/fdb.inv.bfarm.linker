@@ -524,10 +524,10 @@ No single file provides a sufficient target representation. The index is useful 
 |---|---|
 | `scripts/build_medknowledge_candidate_index.py` | Builds the evidence-rich MedKnowledge candidate representation from the six reference extracts. |
 | `scripts/build_medknowledge_retrieval_index.py` | Builds the retrieval-oriented index used to identify a manageable set of plausible candidates. |
-| `scripts/build_medknowledge_development_features.py` | Converts enriched source records into normalised matching features used for development and review. |
+| `scripts/build_medknowledge_development_features.py` | Converts enriched source records into normalised matching features. It now accepts explicit source, output directory, output prefix and expected-record-count arguments so the same methodology can be applied to development, evaluation and assessment cohorts. |
 | `scripts/build_medknowledge_matching_review_sample.py` | Produces a review-oriented sample or structured review set from source and candidate data. |
-| `scripts/retrieve_medknowledge_review_candidates.py` | Retrieves candidate concepts for all selected records or for a targeted PZN using `--pzn`. |
-| `scripts/rescore_medknowledge_review_candidates.py` | Applies the current evidence rules, compatibility gates, penalties and classifications to retrieved candidates. It also supports targeted `--pzn` processing. |
+| `scripts/retrieve_medknowledge_review_candidates.py` | Retrieves candidate concepts for an explicitly supplied source-feature dataset or for a targeted PZN using `--pzn`. It supports run-specific output directories, prefixes and expected-record validation. |
+| `scripts/rescore_medknowledge_review_candidates.py` | Applies the current evidence rules, compatibility gates, penalties and classifications to retrieved candidates. It supports explicit input/output paths, expected-record validation and targeted `--pzn` processing. |
 | `scripts/validate_medknowledge_reference.py` | Checks the reference extracts and their relationships before index construction. |
 
 The target-specific scripts are intentionally separate from the BfArM browser workflow. This allows index creation and candidate rescoring to be rerun without repeating AMIce traffic.
@@ -767,7 +767,257 @@ A future formal evaluation should use an independently reviewed reference set an
 
 ---
 
-## 20. End-to-end evidence model
+## 20. Full assessment cohort and completed run
+
+### 20.1 Assessment design
+
+The large assessment run was constructed to avoid including the 100 records used for direct rule tuning.
+
+The assessment population comprises:
+
+- **1,061 development-holdout records** from the 1,161 eligible development records after excluding the 100-record tuning sample;
+- **1,299 locked-evaluation records** reconstructed from the completed Stage 1 evaluation workflows;
+- **2,360 records in total**;
+- **2,360 unique PZNs**;
+- **zero PZN overlap** between the development and locked-evaluation cohorts.
+
+```mermaid
+flowchart LR
+    A[1,161 eligible development records] --> B[Exclude 100 tuning records]
+    B --> C[1,061 development holdout]
+    D[1,299 locked evaluation records] --> E[Combined assessment]
+    C --> E
+    E --> F[2,360 unique PZNs]
+```
+
+The two cohorts remain labelled as:
+
+```text
+DEVELOPMENT_HOLDOUT
+LOCKED_EVALUATION
+```
+
+This permits combined operational analysis while preserving cohort-level differences.
+
+### 20.2 Assessment source files
+
+The assessment source files are:
+
+```text
+output/medknowledge_mapping/assessment/
+├── medk_development_holdout_1061_source_features.jsonl
+├── medk_assessment_2360_source_features.jsonl
+└── medk_assessment_2360_source_features_summary.json
+```
+
+The source-feature summary records:
+
+- 1,161 development source records;
+- 100 tuning records excluded;
+- 1,061 development-holdout records;
+- 1,299 locked-evaluation records;
+- 2,360 combined records;
+- 2,360 unique PZNs;
+- zero development/evaluation overlap.
+
+### 20.3 Parameterised source-feature generation
+
+The source-feature builder now supports explicit inputs and run-specific outputs:
+
+```bash
+python scripts/build_medknowledge_development_features.py   --source <source-jsonl>   --output-dir <output-directory>   --output-prefix <output-prefix>   --expected-source-records <count>   --expected-eligible-records <count>
+```
+
+This allowed the same feature methodology used for the development cohort to be applied to the locked evaluation cohort without changing the extraction logic.
+
+### 20.4 Full candidate retrieval
+
+Candidate retrieval was run across all 2,360 assessment records:
+
+```bash
+python scripts/retrieve_medknowledge_review_candidates.py   --source output/medknowledge_mapping/assessment/medk_assessment_2360_source_features.jsonl   --output-dir output/medknowledge_mapping/assessment/full   --output-prefix medk_assessment_2360   --expected-records 2360
+```
+
+The run produced ten candidates for every assessment record:
+
+```text
+output/medknowledge_mapping/assessment/full/
+├── medk_assessment_2360_candidates.jsonl
+└── medk_assessment_2360_candidates_summary.json
+```
+
+Headline retrieval results:
+
+- source records: **2,360**;
+- records with name candidates: **2,360**;
+- records with ingredient candidates: **2,360**;
+- records with no candidates: **0**;
+- records with ten candidates: **2,360**;
+- mean top preliminary score: **0.9416**.
+
+The retrieval run took approximately **9 hours 33 minutes** on the development workstation.
+
+The output JSONL is written when the run completes rather than incrementally after each record. Progress is written to the configured log as records complete.
+
+### 20.5 Evidence-based rescoring
+
+The candidate file was then rescored:
+
+```bash
+python scripts/rescore_medknowledge_review_candidates.py   --source output/medknowledge_mapping/assessment/full/medk_assessment_2360_candidates.jsonl   --output-dir output/medknowledge_mapping/assessment/full   --output-prefix medk_assessment_2360   --expected-records 2360
+```
+
+This produced:
+
+```text
+output/medknowledge_mapping/assessment/full/
+├── medk_assessment_2360_rescored.jsonl
+└── medk_assessment_2360_rescored_summary.json
+```
+
+The rescoring stage changed the originally retrieved top candidate for **753 records (31.91%)**.
+
+### 20.6 Overall decision distribution
+
+| Classification | Records | Percentage |
+|---|---:|---:|
+| `HIGH_CONFIDENCE_CANDIDATE` | 837 | 35.47% |
+| `NO_PLAUSIBLE_MATCH` | 685 | 29.03% |
+| `LOW_PLAUSIBILITY` | 376 | 15.93% |
+| `REVIEW_REQUIRED` | 172 | 7.29% |
+| `REVIEW_MISSING_OR_PARTIAL_STRENGTH` | 150 | 6.36% |
+| `REVIEW_MULTIPART_FORMULATION` | 86 | 3.64% |
+| `REVIEW_COMPLEX_FORMULATION` | 54 | 2.29% |
+
+These figures describe pipeline behaviour and likely review burden. They are not independently validated accuracy measures.
+
+### 20.7 Cohort-level distribution
+
+The development holdout and locked evaluation cohorts produced materially different distributions.
+
+#### Development holdout — 1,061 records
+
+| Classification | Records | Percentage |
+|---|---:|---:|
+| `NO_PLAUSIBLE_MATCH` | 350 | 32.99% |
+| `HIGH_CONFIDENCE_CANDIDATE` | 295 | 27.80% |
+| `LOW_PLAUSIBILITY` | 194 | 18.28% |
+| `REVIEW_MULTIPART_FORMULATION` | 69 | 6.50% |
+| `REVIEW_MISSING_OR_PARTIAL_STRENGTH` | 55 | 5.18% |
+| `REVIEW_COMPLEX_FORMULATION` | 50 | 4.71% |
+| `REVIEW_REQUIRED` | 48 | 4.52% |
+
+The top candidate changed after rescoring for **314 records (29.59%)**.
+
+#### Locked evaluation — 1,299 records
+
+| Classification | Records | Percentage |
+|---|---:|---:|
+| `HIGH_CONFIDENCE_CANDIDATE` | 542 | 41.72% |
+| `NO_PLAUSIBLE_MATCH` | 335 | 25.79% |
+| `LOW_PLAUSIBILITY` | 182 | 14.01% |
+| `REVIEW_REQUIRED` | 124 | 9.55% |
+| `REVIEW_MISSING_OR_PARTIAL_STRENGTH` | 95 | 7.31% |
+| `REVIEW_MULTIPART_FORMULATION` | 17 | 1.31% |
+| `REVIEW_COMPLEX_FORMULATION` | 4 | 0.31% |
+
+The top candidate changed after rescoring for **439 records (33.80%)**.
+
+The cohort difference indicates that product and formulation mix affect matching behaviour. Combined extrapolation should therefore retain the cohort context and should not imply that one aggregate percentage is universally applicable to every formulary segment.
+
+### 20.8 Score and margin behaviour
+
+Across the 2,360 records:
+
+- median top evidence score: **0.6125**;
+- mean top evidence score: **0.5502**;
+- median margin between the first and second rescored candidates: **0.0028**;
+- mean margin: **0.0915**.
+
+The very small median margin shows that many records have closely ranked alternatives. A high preliminary lexical score or a first-place rank should therefore not be interpreted without the structured evidence and classification.
+
+### 20.9 Recorded representation limitations
+
+The leading candidate limitations recorded during the assessment include:
+
+| Limitation | Records |
+|---|---:|
+| `EXPLICIT_SOURCE_INGREDIENTS_VS_GROUPED_TARGET_COMPONENTS` | 54 |
+| `SOURCE_POWDER_VS_TARGET_RECONSTITUTED_SOLUTION` | 31 |
+| `STANDARDISED_EXTRACT_MAPPED_TO_MARKER_CONSTITUENT` | 2 |
+| `SPECIFIC_INGREDIENT_GRADE_INFERRED` | 1 |
+| `ADDITIONAL_QUANTIFIED_SOURCE_COMPONENT` | 1 |
+
+The analysis output with restored cohort labels is:
+
+```text
+output/medknowledge_mapping/assessment/analysis/
+├── medk_assessment_2360_rescored_with_cohort.jsonl
+└── medk_assessment_2360_analysis_summary.json
+```
+
+### 20.10 Interpretation and evidence boundary
+
+The completed run supports statements about:
+
+- candidate coverage;
+- decision and review distributions;
+- cohort-level differences;
+- candidate-rank changes;
+- common representation limitations;
+- likely operational review burden.
+
+It does not by itself establish:
+
+- top-1 accuracy;
+- top-N recall against a gold standard;
+- false-high-confidence rate;
+- calibrated probability of correctness.
+
+The evidence score remains a rule-derived evidence measure, not a probability.
+
+### 20.11 Indicative extrapolation
+
+Applying the combined decision proportions directly to the 108,854-record source population would give an indicative operational estimate of approximately:
+
+| Classification | Indicative records |
+|---|---:|
+| `HIGH_CONFIDENCE_CANDIDATE` | 38,611 |
+| `NO_PLAUSIBLE_MATCH` | 31,600 |
+| `LOW_PLAUSIBILITY` | 17,340 |
+| `REVIEW_REQUIRED` | 7,935 |
+| `REVIEW_MISSING_OR_PARTIAL_STRENGTH` | 6,923 |
+| `REVIEW_MULTIPART_FORMULATION` | 3,962 |
+| `REVIEW_COMPLEX_FORMULATION` | 2,493 |
+
+These are indicative extrapolations of pipeline behaviour, not validated population counts or accuracy estimates. The observed cohort differences should be considered when presenting them.
+
+### 20.12 Next phase — blind LLM review
+
+The next phase is a blind LLM-assisted review of the retrieved candidate sets.
+
+The first LLM pass should receive:
+
+- source BfArM/AMIce medicine evidence;
+- candidate identifiers and attributes;
+- ingredient, strength, form, route and release evidence;
+- explicit uncertainty rules.
+
+It should not receive:
+
+- the pipeline's selected winner;
+- `rescored_top_gcn`;
+- `top_decision`;
+- the pipeline's final overall score;
+- wording that implies one candidate is preferred.
+
+The LLM should return a structured candidate judgement, confidence band, issues and human-review requirement. Its judgement will be compared with the hidden pipeline result.
+
+The LLM is an independent reviewer and triage aid. It is not a gold standard and does not replace human adjudication.
+
+---
+
+## 21. End-to-end evidence model
 
 The complete pipeline retains two distinct layers of truth:
 
@@ -800,11 +1050,11 @@ The layers should not be collapsed into a single unqualified `matched` flag.
 
 ---
 
-## 21. Operating the complete pipeline
+## 22. Operating the complete pipeline
 
 Run commands from the repository root with the project virtual environment active.
 
-### 21.1 Prepare Stage 1 source references
+### 22.1 Prepare Stage 1 source references
 
 ```bash
 python scripts/build_bfarm_reference.py
@@ -813,19 +1063,19 @@ python scripts/build_festbetraege_reference.py
 
 Use each script's `--help` output to supply the current input files, snapshots and output paths.
 
-### 21.2 Export Orkes batches
+### 22.2 Export Orkes batches
 
 ```bash
 python scripts/export_orkes_batches.py
 ```
 
-### 21.3 Start the worker
+### 22.3 Start the worker
 
 ```bash
 python main.py
 ```
 
-### 21.4 Submit batches
+### 22.4 Submit batches
 
 ```bash
 python scripts/submit_orkes_batches.py \
@@ -837,7 +1087,7 @@ python scripts/submit_orkes_batches.py \
 
 The manifest is append-only and supports restart and audit.
 
-### 21.5 Validate MedKnowledge reference inputs
+### 22.5 Validate MedKnowledge reference inputs
 
 ```bash
 python scripts/validate_medknowledge_reference.py --help
@@ -845,7 +1095,7 @@ python scripts/validate_medknowledge_reference.py --help
 
 Run the command with the six CSV inputs under `data/medknowledge/reference/`.
 
-### 21.6 Build MedKnowledge indexes
+### 22.6 Build MedKnowledge indexes
 
 ```bash
 python scripts/build_medknowledge_candidate_index.py --help
@@ -854,15 +1104,15 @@ python scripts/build_medknowledge_retrieval_index.py --help
 
 The candidate index should be rebuilt whenever the MedKnowledge reference extracts change. The retrieval index should be kept aligned with the same snapshot.
 
-### 21.7 Build source features
+### 22.7 Build source features
 
 ```bash
-python scripts/build_medknowledge_development_features.py --help
+python scripts/build_medknowledge_development_features.py   --source <source-jsonl>   --output-dir <output-directory>   --output-prefix <output-prefix>   --expected-source-records <count>   --expected-eligible-records <count>
 ```
 
-The input should be the relevant enriched Stage 1 output or the agreed merged source representation.
+Use `--help` for the current defaults. Explicit counts provide a useful guard against processing the wrong cohort.
 
-### 21.8 Retrieve candidates
+### 22.8 Retrieve candidates
 
 ```bash
 python scripts/retrieve_medknowledge_review_candidates.py --help
@@ -876,7 +1126,7 @@ python scripts/retrieve_medknowledge_review_candidates.py \
   [required paths and options]
 ```
 
-### 21.9 Rescore and classify
+### 22.9 Rescore and classify
 
 ```bash
 python scripts/rescore_medknowledge_review_candidates.py --help
@@ -890,7 +1140,7 @@ python scripts/rescore_medknowledge_review_candidates.py \
   [required paths and options]
 ```
 
-### 21.10 Produce review material
+### 22.10 Produce review material
 
 ```bash
 python scripts/build_medknowledge_matching_review_sample.py --help
@@ -900,7 +1150,7 @@ Review outputs should preserve source evidence, the ranked candidate list, scori
 
 ---
 
-## 22. Testing and change control
+## 23. Testing and change control
 
 ### Stage 1
 
@@ -929,7 +1179,7 @@ The change record should capture:
 
 ---
 
-## 23. Data storage and Git
+## 24. Data storage and Git
 
 ### MedKnowledge CSVs
 
@@ -959,7 +1209,7 @@ Generated indexes, caches and run outputs should follow the repository's existin
 
 ---
 
-## 24. Main files and responsibilities
+## 25. Main files and responsibilities
 
 | File | Responsibility |
 |---|---|
@@ -983,7 +1233,7 @@ Generated indexes, caches and run outputs should follow the repository's existin
 
 ---
 
-## 25. What is complete
+## 26. What is complete
 
 ### Stage 1
 
@@ -1002,28 +1252,35 @@ Generated indexes, caches and run outputs should follow the repository's existin
 - validation of the six MedKnowledge reference extracts;
 - evidence-rich candidate-index construction;
 - retrieval-index construction;
-- source feature preparation;
+- parameterised source-feature preparation;
 - RapidFuzz-based candidate retrieval;
+- parameterised full-cohort retrieval and rescoring;
 - targeted PZN retrieval and rescoring;
 - ingredient, strength, form, route and release-profile comparison;
 - support for multi-ingredient and complex formulations;
 - explicit limitation flags for representation differences;
-- ranked candidate output and review-oriented classifications.
+- ranked candidate output and review-oriented classifications;
+- completed 2,360-record independent assessment run;
+- cohort-level decision, score-margin and limitation analysis;
+- indicative extrapolation of pipeline behaviour to the 108,854-record source population.
 
 ---
 
-## 26. Next development priorities
+## 27. Next development priorities
 
-The next work should focus on strengthening evidence and operational robustness rather than collapsing the review controls.
+The immediate next phase is the blind LLM review described in the validation plan.
 
 Recommended priorities are:
 
-- create an independently adjudicated evaluation set;
-- define formal top-1, top-N and false-high-confidence measures;
-- improve retrieval efficiency and resumability for larger runs;
-- version MedKnowledge reference snapshots and generated indexes together;
-- expand regression tests around aliases, component alignment and complex formulations;
-- produce a stable human-review output format;
-- decide which classifications, if any, may support controlled automatic mapping after formal validation.
+- generate a blind-review JSONL that hides the pipeline-selected winner and final classification;
+- record model name, model version, prompt version and execution date;
+- run structured LLM review across the candidate sets;
+- compare pipeline and LLM candidate choices;
+- prioritise disagreement, low-margin, complex and no-match records for human review;
+- create a smaller human-adjudicated reference sample;
+- calculate top-1, top-N, retrieval, review-routing and false-high-confidence measures;
+- calibrate evidence-score bands only after human review;
+- improve retrieval efficiency and resumability for future larger runs;
+- version MedKnowledge reference snapshots and generated indexes together.
 
-The pipeline should continue to expose uncertainty explicitly. A lower review rate is not an improvement if it is achieved by weakening evidence gates.
+The current matching logic should remain frozen during the blind-review and assessment phase. The pipeline should continue to expose uncertainty explicitly. A lower review rate is not an improvement if it is achieved by weakening evidence gates.
