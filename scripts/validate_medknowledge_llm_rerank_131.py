@@ -52,7 +52,6 @@ FORBIDDEN_FIELDS = {
     "hybrid_rescored_top_gcn",
 }
 
-REVIEW_ID_PATTERN = re.compile(r"^MEDK-\d{6}$")
 CANDIDATE_ID_PATTERN = re.compile(r"^CANDIDATE_\d{2}$")
 
 
@@ -90,6 +89,14 @@ def parse_args() -> argparse.Namespace:
         "--maximum-candidates",
         type=int,
         default=20,
+    )
+    parser.add_argument(
+        "--review-id-prefix",
+        default="MEDK",
+        help=(
+            "Expected neutral review ID prefix. "
+            "For example, MEDK-U accepts MEDK-U-000001."
+        ),
     )
     return parser.parse_args()
 
@@ -188,8 +195,12 @@ def main() -> int:
     leaked_fields: list[str] = []
     candidate_counts: list[int] = []
 
+    review_id_pattern = re.compile(
+        rf"^{re.escape(args.review_id_prefix)}-\d{{6}}$"
+    )
+
     for review_id, blind in blind_by_id.items():
-        if not REVIEW_ID_PATTERN.fullmatch(review_id):
+        if not review_id_pattern.fullmatch(review_id):
             errors.append(
                 f"Invalid neutral review ID: {review_id!r}"
             )

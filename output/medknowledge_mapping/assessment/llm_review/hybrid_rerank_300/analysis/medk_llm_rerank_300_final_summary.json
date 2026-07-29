@@ -1,0 +1,79 @@
+{
+  "record_count": 300,
+  "cohort_design": {
+    "changed_hybrid_top": 131,
+    "unchanged_hybrid_top": 169
+  },
+  "changed_cohort": {
+    "record_count": 131,
+    "automatic_selections": 62,
+    "substantively_correct": 54,
+    "unresolved": 8,
+    "confirmed_incorrect": 0,
+    "review_or_abstention": 69,
+    "confirmed_correct_rate_percent": 87.1
+  },
+  "unchanged_cohort": {
+    "record_count": 169,
+    "judgements": {
+      "NO_SUITABLE_CANDIDATE": 42,
+      "HUMAN_REVIEW_REQUIRED": 35,
+      "SELECT_CANDIDATE": 68,
+      "MULTIPLE_PLAUSIBLE_CANDIDATES": 24
+    },
+    "confidence": {
+      "HIGH": 110,
+      "LOW": 23,
+      "MODERATE": 36
+    },
+    "automatic_selections": 68,
+    "automatic_agreeing_shared_top": 42,
+    "automatic_differing_shared_top": 26,
+    "review_or_abstention": 101,
+    "shared_selection_review": {
+      "reviewed": 42,
+      "conclusions": {
+        "CONFIRMED_CORRECT_SHARED_SELECTION": 15,
+        "CORRECT_PRODUCT_REVIEW_STRENGTH": 17,
+        "CORRECT_PRODUCT_REVIEW_PRESENTATION": 10
+      },
+      "substantively_correct": 42,
+      "unresolved": 0,
+      "confirmed_incorrect": 0
+    },
+    "differing_selection_review": {
+      "reviewed": 26,
+      "conclusions": {
+        "HUMAN_REVIEW_REQUIRED": 3,
+        "CONFIRMED_CORRECT_RECOVERY": 15,
+        "CORRECT_INGREDIENT_REVIEW_PRESENTATION": 3,
+        "CORRECT_PRODUCT_REVIEW_PRESENTATION": 1,
+        "CORRECT_PRODUCT_REVIEW_STRENGTH": 3,
+        "INCORRECT_LLM_CANDIDATE": 1
+      },
+      "substantively_correct": 22,
+      "unresolved": 3,
+      "confirmed_incorrect": 1
+    },
+    "automatic_selection_adjudication": {
+      "substantively_correct": 64,
+      "unresolved": 3,
+      "confirmed_incorrect": 1,
+      "confirmed_correct_rate_percent": 94.1
+    }
+  },
+  "combined_headline": {
+    "automatic_selections": 130,
+    "substantively_correct": 118,
+    "unresolved": 11,
+    "confirmed_incorrect": 1,
+    "review_or_abstention": 170,
+    "confirmed_correct_rate_percent": 90.8,
+    "new_confirmed_correct_recoveries_from_unchanged_cohort": 15
+  },
+  "interpretation_limits": [
+    "Confirmed-correct rate describes manually adjudicated automatic selections in this frozen difficult-medicine cohort.",
+    "It is not an estimate of accuracy across the complete German medicine population.",
+    "Adjudication was targeted candidate-level review rather than independent external blinded clinical validation."
+  ]
+}

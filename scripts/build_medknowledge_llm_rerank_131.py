@@ -83,6 +83,14 @@ def parse_args() -> argparse.Namespace:
         "--seed",
         default="medknowledge-hybrid-rerank-131-v1",
     )
+    parser.add_argument(
+        "--review-id-prefix",
+        default="MEDK",
+        help=(
+            "Prefix used for neutral review IDs. "
+            "For example, MEDK-U produces MEDK-U-000001."
+        ),
+    )
     return parser.parse_args()
 
 
@@ -360,7 +368,9 @@ def main() -> int:
                 }
             )
 
-        review_id = f"MEDK-{review_number:06d}"
+        review_id = (
+            f"{args.review_id_prefix}-{review_number:06d}"
+        )
 
         blind_rows.append(
             {
@@ -461,6 +471,7 @@ def main() -> int:
         ),
         "candidate_count_total": sum(candidate_counts),
         "shuffle_seed": args.seed,
+        "review_id_prefix": args.review_id_prefix,
         "blind_input": str(blind_path),
         "hidden_comparison_key": str(hidden_path),
         "visible_candidate_fields": [

@@ -39,25 +39,41 @@ Headline pipeline classifications were:
 
 These are pipeline-behaviour results rather than independently validated accuracy measures.
 
-### Current next phase
+### Completed constrained LLM evaluation
 
-The next phase is **blind LLM review**.
+The constrained LLM reranking experiment has now been completed across the
+full frozen cohort of **300 difficult conventional medicines**.
 
-The matching logic should remain frozen while the LLM review is prepared and executed.
+The cohort was analysed in two strata:
 
-The implemented pipeline already provides:
+- **131 records** where hybrid retrieval changed the top GCN;
+- **169 records** where deterministic and hybrid retrieval retained the same
+  top GCN.
 
-- BfArM/AMIce enrichment;
-- MedKnowledge candidate retrieval;
-- evidence-based rescoring;
-- top-ranked GCN and MEDID candidates;
-- candidate score breakdowns;
-- decision classifications;
-- review limitations;
-- targeted `--pzn` execution for individual records;
-- full pipeline documentation and source-reference data in Git.
+The LLM reviewed a bounded shortlist formed from the deterministic top 10 and
+vector top 10 candidates, after deduplication and shuffling. It was blind to
+candidate ranks, scores, the pipeline winner, GCN identifiers and existing
+manual-review outcomes.
 
-The full assessment run and distribution analysis are complete. The next step is to prepare and run the blind LLM review against the frozen candidate outputs.
+Across all 300 records:
+
+- 130 received an automatic `SELECT_CANDIDATE` outcome;
+- 170 received an abstention or review-routing outcome;
+- all 130 automatic selections were manually adjudicated;
+- 118 were judged substantively correct;
+- 11 remained unresolved after review;
+- 1 was confirmed incorrect.
+
+This gives a **90.8% confirmed-correct rate among automatic selections** in
+this frozen difficult-medicine cohort.
+
+This is not an estimate of accuracy across the complete German medicines
+population. The review was targeted candidate-level adjudication rather than
+independent external blinded clinical validation.
+
+The matching logic should remain frozen while the remaining 170 non-automatic
+outcomes are assessed for review-routing quality, resolvability and source-data
+limitations.
 
 ---
 
@@ -583,56 +599,93 @@ output/medknowledge/assessment/
 
 ### Step 1 — Complete
 
-Run the pipeline across the full assessment set and produce complete JSONL and summary outputs.
+Run the pipeline across the full independent assessment set and retain complete
+candidate, evidence and classification outputs.
 
 ### Step 2 — Complete
 
-Inspect score, margin, decision and limitation distributions.
+Evaluate hybrid vector retrieval across the frozen 300-record difficult-medicine
+cohort.
 
 ### Step 3 — Complete
 
-Implement blind LLM review using structured JSON output.
-
-The completed implementation used:
+Implement constrained blind LLM reranking using:
 
 - Gemini 2.5 Pro through Orkes;
-- a bounded shortlist formed from deterministic and vector candidates;
-- shuffled neutral candidate IDs;
-- structured JSON responses;
+- deterministic top 10 plus vector top 10 candidates;
+- deduplicated and shuffled candidate sets;
+- neutral candidate identifiers;
+- structured JSON output;
 - explicit selection, abstention and human-review outcomes;
-- a hidden comparison key linking candidate IDs back to MedKnowledge GCNs.
+- a hidden key linking selected candidates back to MedKnowledge GCNs.
 
 ### Step 4 — Complete
 
-Compare pipeline and LLM candidate choices.
+Run the LLM reranker across both frozen strata:
 
-The v2 evaluation covered all 131 records whose top GCN changed during the hybrid vector-retrieval experiment.
+- 131 records where hybrid retrieval changed the top GCN;
+- 169 records where deterministic and hybrid retrieval retained the same top
+  GCN.
 
-### Step 5 — Complete for automatic selections
+All 300 records returned valid structured responses.
 
-Complete candidate-level human validation for every automatic LLM selection that differed from the manually reviewed hybrid-top GCN.
+### Step 5 — Complete
 
-All 34 non-hybrid automatic selections received fresh candidate-level review.
+Manually adjudicate every automatic LLM selection.
+
+Across 130 automatic selections:
+
+- 118 were substantively correct;
+- 11 remained unresolved;
+- 1 was confirmed incorrect;
+- the confirmed-correct rate was 90.8%.
 
 ### Step 6 — Next
 
-Review the 69 LLM abstention and human-review outcomes to measure review-routing quality and identify cases that could be resolved through richer source evidence.
+Adjudicate the 170 abstention and review-routing outcomes:
+
+- 69 from the changed 131-record stratum;
+- 101 from the unchanged 169-record stratum.
+
+The review should determine whether each outcome:
+
+1. correctly identifies genuine ambiguity;
+2. could be resolved from the existing candidate evidence;
+3. requires richer BfArM, SmPC or pack information;
+4. contains a suitable candidate the LLM failed to select;
+5. represents a candidate-retrieval failure rather than a reranking failure.
 
 ### Step 7
 
-Investigate source-data omissions revealed by the LLM review, including pack volume, container quantity, component strengths and presentation detail.
+Measure review-routing quality, including:
+
+- appropriate abstention rate;
+- resolvable review rate;
+- missed suitable-candidate rate;
+- no-suitable-target rate;
+- source-evidence insufficiency rate.
 
 ### Step 8
 
-Calculate broader review-routing, coverage and error metrics after the 69 non-automatic outcomes have been adjudicated.
+Investigate source-data omissions revealed by the review, including:
+
+- pack and container volume;
+- component quantity;
+- multipart formulation structure;
+- missing strength denominators;
+- base, salt and active-moiety representation;
+- nominal versus delivered inhaler dose;
+- powder, concentrate and prepared-solution distinctions.
 
 ### Step 9
 
-Calibrate deterministic score bands and LLM decision policies against observed correctness.
+Calculate full-cohort coverage and selection metrics after the 170
+non-automatic outcomes have been adjudicated.
 
 ### Step 10
 
-Refine retrieval, evidence extraction and matching rules only after reviewing the measured failure modes.
+Refine retrieval, evidence extraction, deterministic rules and LLM decision
+policy only after the frozen-cohort failure modes have been documented.
 
 ---
 
@@ -687,19 +740,34 @@ The scope and sample size should always be stated.
 
 ## 17. Completed LLM reranking evaluation
 
-The blind LLM reranking evaluation is now complete for the 131 records whose top GCN changed during hybrid vector retrieval.
+The constrained LLM reranking evaluation is complete across the full frozen
+300-record difficult-medicine cohort.
 
 ### Experimental configuration
 
 - Model: `gemini-2.5-pro`
 - Orchestration: Orkes workflow version 2
 - Prompt: `medknowledge-blind-candidate-review-orkes-v2`
-- Candidate set: deterministic top 10 plus vector top 10, deduplicated and shuffled
-- Input records: 131
-- Valid structured responses: 131
-- Export failures: 0
+- Candidate set: deterministic top 10 plus vector top 10, deduplicated and
+  shuffled
+- Input records: 300
+- Valid structured responses: 300
+- Export failures after schema validation: 0
 
-### LLM outcomes
+The LLM did not search the full MedKnowledge database. It acted only on the
+bounded candidate shortlist supplied for each source medicine.
+
+### Cohort structure
+
+| Stratum | Records | Description |
+|---|---:|---|
+| Changed hybrid top | 131 | Hybrid retrieval changed the top GCN |
+| Unchanged shared top | 169 | Deterministic and hybrid retrieval retained the same top GCN |
+| **Total** | **300** | Frozen difficult-medicine cohort |
+
+### Changed 131-record stratum
+
+The LLM produced:
 
 | Judgement | Records |
 |---|---:|
@@ -710,35 +778,143 @@ The blind LLM reranking evaluation is now complete for the 131 records whose top
 | `INSUFFICIENT_SOURCE_EVIDENCE` | 1 |
 | **Total** | **131** |
 
-### Validation of automatic selections
+All 62 automatic selections were adjudicated:
 
-Of the 62 automatic selections:
+- 54 were substantively correct;
+- 8 remained unresolved;
+- 0 were confirmed incorrect;
+- confirmed-correct rate: 87.1%.
 
-- 28 selected the same hybrid-top GCN already confirmed correct by human review;
-- 34 selected a different GCN and received fresh candidate-level review;
-- 26 of those 34 were confirmed correct recoveries;
-- 8 remained presentation, strength or broader human-review cases;
-- 0 were confirmed incorrect automatic selections.
+The LLM recovered 26 confirmed correct candidates from elsewhere in the
+shortlist rather than selecting the hybrid-top GCN.
 
-This gives:
+### Unchanged 169-record stratum
 
-- 54 confirmed correct automatic selections from 62;
-- an 87.1% confirmed-correct rate among automatic selections;
-- 26 confirmed correct candidates recovered from elsewhere in the shortlist;
-- no automatic selection of a hybrid GCN that had already been judged incorrect, incomplete or non-equivalent.
+The LLM produced:
 
-### Operational execution
+| Judgement | Records |
+|---|---:|
+| `SELECT_CANDIDATE` | 68 |
+| `NO_SUITABLE_CANDIDATE` | 42 |
+| `HUMAN_REVIEW_REQUIRED` | 35 |
+| `MULTIPLE_PLAUSIBLE_CANDIDATES` | 24 |
+| **Total** | **169** |
 
-The initial 131 workflows produced 121 completions and 10 stalled executions. The 10 stalled records were terminated, retried successfully and substituted into a canonical 131-record manifest.
+Of the 68 automatic selections:
 
-Total workflow executions started: 141.
+- 42 agreed with the shared deterministic/hybrid top;
+- 26 selected a different GCN.
+
+Every automatic selection was manually adjudicated.
+
+#### Shared-top selections
+
+All 42 shared-top selections were substantively correct:
+
+| Conclusion | Records |
+|---|---:|
+| Confirmed correct shared selection | 15 |
+| Correct product; strength representation review | 17 |
+| Correct product; presentation representation review | 10 |
+| **Total** | **42** |
+
+#### Selections differing from the shared top
+
+The 26 differing selections produced:
+
+| Conclusion | Records |
+|---|---:|
+| Confirmed correct recovery | 15 |
+| Correct ingredient; presentation review | 3 |
+| Correct product; strength review | 3 |
+| Correct product; presentation review | 1 |
+| Human review required | 3 |
+| Incorrect LLM candidate | 1 |
+| **Total** | **26** |
+
+The one confirmed incorrect selection was a Flixabi source record for which the
+LLM selected the more specific `infliximab-abda` concept instead of the
+better-supported generic infliximab 100 mg intravenous concept.
+
+Across all 68 automatic selections in the unchanged stratum:
+
+- 64 were substantively correct;
+- 3 remained unresolved;
+- 1 was confirmed incorrect;
+- confirmed-correct rate: 94.1%.
+
+### Combined automatic-selection results
+
+| Outcome | Records |
+|---|---:|
+| Substantively correct | 118 |
+| Unresolved after review | 11 |
+| Confirmed incorrect | 1 |
+| **Automatic selections** | **130** |
+
+This gives a **90.8% confirmed-correct rate among automatic selections**.
+
+The remaining 170 records were routed to abstention or review outcomes:
+
+- 69 in the changed stratum;
+- 101 in the unchanged stratum.
+
+### Incremental evidence from the unchanged stratum
+
+Running the LLM against the 169 records where deterministic and hybrid retrieval
+had agreed was important because agreement between retrieval approaches did not
+prove correctness.
+
+The LLM challenged the shared top in 26 records:
+
+- 22 selections were judged substantively correct;
+- 3 remained unresolved;
+- 1 was confirmed incorrect.
+
+Fifteen were confirmed correct recoveries, including exact or substantially
+better matches for:
+
+- salicylic acid 3% scalp ointment;
+- infliximab 100 mg intravenous products;
+- idarubicin 1 mg/mL intravenous product;
+- Priorix measles, mumps and rubella vaccine;
+- dalteparin 18,000 anti-Xa unit syringe;
+- insulin lispro U-200 pre-filled pen;
+- Bemfola pre-filled pens;
+- ascorbic acid 100 mg/mL intravenous ampoules;
+- Bondronat 6 mg/6 mL intravenous product;
+- potassium aminobenzoate 3 g oral powder;
+- Aclasta 5 mg/100 mL intravenous product;
+- valerian root 500 mg tablets.
+
+### Interpretation
+
+The results support the use of the LLM as a bounded candidate reranker and
+review-routing component.
+
+The findings demonstrate that:
+
+1. deterministic and vector retrieval together provide candidate recall;
+2. the LLM can interpret strength, salt, form, route and presentation evidence
+   across the bounded shortlist;
+3. the LLM can recover correct candidates missed by the existing top-ranking
+   logic;
+4. agreement between deterministic and vector retrieval is useful evidence but
+   is not sufficient proof of correctness;
+5. explicit abstention remains necessary;
+6. highly confident LLM output can still be wrong.
 
 ### Immediate next step
 
-The next phase is to adjudicate the 69 non-automatic outcomes and determine:
+The next phase is to adjudicate the 170 non-automatic outcomes and measure:
 
-1. whether the LLM routed genuinely ambiguous cases appropriately;
-2. which review cases could be resolved by exposing richer source or pack information;
-3. whether any abstentions contain a suitable candidate that the LLM failed to select;
-4. the resulting review-routing quality and overall mapping coverage;
-5. which deterministic rules, source-extraction fields or candidate representations should be improved.
+- review-routing quality;
+- proportion of genuinely ambiguous cases;
+- proportion resolvable from existing evidence;
+- proportion requiring richer source or pack information;
+- suitable candidates missed by the LLM;
+- suitable candidates absent from the retrieved shortlist.
+
+The 90.8% confirmed-correct rate applies only to manually adjudicated automatic
+selections in this frozen difficult-medicine cohort. It should not be presented
+as accuracy across the complete German medicine population.

@@ -233,3 +233,152 @@ The results support a three-part architecture:
 3. explicit abstention and human-review outcomes remain necessary where product-level equivalence is not established.
 
 The LLM should therefore be used as a bounded candidate reranker and review-routing component, not as an unconstrained medicine-matching system.
+
+---
+
+## Extension to the full 300-record constrained LLM evaluation
+
+The initial constrained LLM experiment covered the 131 records whose hybrid
+top GCN differed from the deterministic baseline. The same frozen method was
+subsequently applied to the remaining 169 records where deterministic and
+hybrid retrieval had retained the same top GCN.
+
+The original 131 results were not rerun. They remained frozen and were combined
+with a separate 169-record execution.
+
+### Unchanged 169-record stratum
+
+The LLM outcomes were:
+
+| Judgement | Records |
+|---|---:|
+| Selected one candidate automatically | 68 |
+| No suitable candidate | 42 |
+| Human review required | 35 |
+| Multiple plausible candidates | 24 |
+| **Total** | **169** |
+
+Among the 68 automatic selections:
+
+- 42 selected the shared deterministic/hybrid top;
+- 26 selected a different GCN;
+- all 68 were manually adjudicated.
+
+### Validation of shared-top selections
+
+All 42 automatic selections that agreed with the shared top were judged
+substantively correct.
+
+| Conclusion | Records |
+|---|---:|
+| Confirmed correct shared selection | 15 |
+| Correct product; strength representation review | 17 |
+| Correct product; presentation representation review | 10 |
+| **Total** | **42** |
+
+The strength-review cases were mainly valid representation differences such as:
+
+- nominal versus delivered inhaler dose;
+- base versus salt-labelled strength;
+- active moiety versus salt quantity;
+- international units versus mass or concentration.
+
+The presentation-review cases mainly reflected:
+
+- powder or concentrate versus prepared solution;
+- container-oriented MedKnowledge forms;
+- multipart or reconstituted products;
+- biologic naming suffixes.
+
+### Validation of selections differing from the shared top
+
+The LLM selected a different GCN in 26 cases.
+
+| Conclusion | Records |
+|---|---:|
+| Confirmed correct recovery | 15 |
+| Correct ingredient; presentation review | 3 |
+| Correct product; strength review | 3 |
+| Correct product; presentation review | 1 |
+| Human review required | 3 |
+| Incorrect LLM candidate | 1 |
+| **Total** | **26** |
+
+Therefore:
+
+- 22 of 26 were substantively correct;
+- 3 remained unresolved;
+- 1 was confirmed incorrect.
+
+The single confirmed incorrect selection occurred for Flixabi. The LLM selected
+the specific `infliximab-abda` concept even though the source supported generic
+infliximab 100 mg intravenous product-level mapping.
+
+### Combined 300-record result
+
+Across both frozen strata:
+
+| Measure | Records |
+|---|---:|
+| Automatic selections | 130 |
+| Substantively correct | 118 |
+| Unresolved after review | 11 |
+| Confirmed incorrect | 1 |
+| Review or abstention outcomes | 170 |
+
+The confirmed-correct rate among the 130 manually adjudicated automatic
+selections was **90.8%**.
+
+By stratum:
+
+| Stratum | Correct | Automatic | Confirmed-correct rate |
+|---|---:|---:|---:|
+| Changed hybrid top | 54 | 62 | 87.1% |
+| Unchanged shared top | 64 | 68 | 94.1% |
+| **Combined** | **118** | **130** | **90.8%** |
+
+### Additional value identified
+
+The unchanged stratum demonstrated that deterministic and hybrid agreement was
+not sufficient evidence of correctness.
+
+The LLM found 15 additional confirmed correct recoveries among records that had
+previously appeared settled because both retrieval methods selected the same
+top candidate.
+
+These included:
+
+- exact ingredient and strength recoveries;
+- correction of unrelated shared-top concepts;
+- correct device or container presentations;
+- correct inhalation, injection and infusion variants;
+- correct biologic and vaccine product concepts;
+- exact strength variants within the same product family.
+
+### Safety interpretation
+
+The results support automatic selection only within a controlled architecture
+that retains:
+
+- bounded candidate input;
+- explicit ingredient, strength, form and route evidence;
+- structured abstention;
+- human review for unresolved cases;
+- auditability of candidate and model evidence.
+
+The one confirmed incorrect selection shows that high LLM confidence alone must
+not be treated as proof of equivalence.
+
+The 90.8% figure is a confirmed-correct rate among manually adjudicated automatic
+selections in a deliberately difficult frozen cohort. It is not an estimate of
+accuracy across the complete German medicine population.
+
+### Next evaluation step
+
+The 170 non-automatic outcomes should now be reviewed to determine:
+
+1. whether review routing was appropriate;
+2. whether a suitable candidate existed in the bounded shortlist;
+3. whether richer source evidence would resolve the case;
+4. whether candidate retrieval failed;
+5. whether the LLM was appropriately conservative.
