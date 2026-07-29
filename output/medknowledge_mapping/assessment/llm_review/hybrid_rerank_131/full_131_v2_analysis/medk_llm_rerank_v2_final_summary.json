@@ -1,0 +1,66 @@
+{
+  "experiment": "medknowledge-hybrid-rerank-131",
+  "workflow_version": 2,
+  "prompt": "medknowledge-blind-candidate-review-orkes-v2",
+  "model": "gemini-2.5-pro",
+  "records": 131,
+  "valid_responses": 131,
+  "failed_exports": 0,
+  "judgements": {
+    "HUMAN_REVIEW_REQUIRED": 25,
+    "INSUFFICIENT_SOURCE_EVIDENCE": 1,
+    "MULTIPLE_PLAUSIBLE_CANDIDATES": 30,
+    "NO_SUITABLE_CANDIDATE": 13,
+    "SELECT_CANDIDATE": 62
+  },
+  "confidence": {
+    "HIGH": 78,
+    "LOW": 20,
+    "MODERATE": 33
+  },
+  "manual_hybrid_conclusions": {
+    "BETTER_BUT_INCOMPLETE_COMBINATION": 8,
+    "CONFIRMED_CORRECT_IMPROVEMENT": 46,
+    "CORRECT_INGREDIENT_REVIEW_PRESENTATION": 21,
+    "INCORRECT_VECTOR_CANDIDATE": 8,
+    "INSUFFICIENT_INFORMATION": 2,
+    "RELATED_NOT_EQUIVALENT": 46
+  },
+  "automatic_selections": 62,
+  "review_or_abstention_outcomes": 69,
+  "automatic_agreeing_with_hybrid_top": 28,
+  "automatic_agreeing_with_baseline_top": 16,
+  "automatic_differing_from_hybrid_top": 34,
+  "automatic_differing_from_both_tops": 18,
+  "confirmed_same_hybrid": 28,
+  "non_hybrid_selections_reviewed": 34,
+  "non_hybrid_review_conclusions": {
+    "CONFIRMED_CORRECT_RECOVERY": 26,
+    "CORRECT_INGREDIENT_REVIEW_PRESENTATION": 1,
+    "CORRECT_INGREDIENT_REVIEW_STRENGTH": 1,
+    "CORRECT_PRODUCT_REVIEW_STRENGTH": 2,
+    "HUMAN_REVIEW_REQUIRED": 4
+  },
+  "confirmed_correct_non_hybrid_recoveries": 26,
+  "non_hybrid_selections_requiring_further_review": 8,
+  "confirmed_correct_automatic_selections": 54,
+  "confirmed_incorrect_automatic_selections": 0,
+  "confirmed_correct_rate": 0.871,
+  "confirmed_correct_rate_percent": 87.1,
+  "total_prompt_tokens": 623692,
+  "total_completion_tokens": 47196,
+  "total_tokens": 670888,
+  "workflow_executions": {
+    "initial_submissions": 131,
+    "stalled_initial_executions": 10,
+    "successful_retry_executions": 10,
+    "canonical_successful_executions": 131,
+    "total_executions_started": 141
+  },
+  "files": {
+    "results": "output/medknowledge_mapping/assessment/llm_review/hybrid_rerank_131/full_131_v2_results/medk_hybrid_rerank_orkes_results.jsonl",
+    "confirmed_same_hybrid": "output/medknowledge_mapping/assessment/llm_review/hybrid_rerank_131/full_131_v2_analysis/confirmed_same_hybrid.csv",
+    "reviewed_non_hybrid_selections": "output/medknowledge_mapping/assessment/llm_review/hybrid_rerank_131/full_131_v2_analysis/new_non_hybrid_selection.csv",
+    "canonical_manifest": "output/medknowledge_mapping/assessment/llm_review/hybrid_rerank_131/medk_hybrid_rerank_131_v2_canonical_manifest.jsonl"
+  }
+}

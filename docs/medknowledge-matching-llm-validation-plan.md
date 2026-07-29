@@ -589,37 +589,50 @@ Run the pipeline across the full assessment set and produce complete JSONL and s
 
 Inspect score, margin, decision and limitation distributions.
 
-### Step 3 — Next
+### Step 3 — Complete
 
 Implement blind LLM review using structured JSON output.
 
-### Step 4
+The completed implementation used:
+
+- Gemini 2.5 Pro through Orkes;
+- a bounded shortlist formed from deterministic and vector candidates;
+- shuffled neutral candidate IDs;
+- structured JSON responses;
+- explicit selection, abstention and human-review outcomes;
+- a hidden comparison key linking candidate IDs back to MedKnowledge GCNs.
+
+### Step 4 — Complete
 
 Compare pipeline and LLM candidate choices.
 
-### Step 5
+The v2 evaluation covered all 131 records whose top GCN changed during the hybrid vector-retrieval experiment.
 
-Add the challenge pass for disagreements and high-risk cases.
+### Step 5 — Complete for automatic selections
 
-### Step 6
+Complete candidate-level human validation for every automatic LLM selection that differed from the manually reviewed hybrid-top GCN.
 
-Generate a stratified human-review sample automatically.
+All 34 non-hybrid automatic selections received fresh candidate-level review.
+
+### Step 6 — Next
+
+Review the 69 LLM abstention and human-review outcomes to measure review-routing quality and identify cases that could be resolved through richer source evidence.
 
 ### Step 7
 
-Complete human adjudication.
+Investigate source-data omissions revealed by the LLM review, including pack volume, container quantity, component strengths and presentation detail.
 
 ### Step 8
 
-Calculate top-1, top-N, retrieval, review-routing and false-high-confidence metrics.
+Calculate broader review-routing, coverage and error metrics after the 69 non-automatic outcomes have been adjudicated.
 
 ### Step 9
 
-Calibrate score bands against observed correctness.
+Calibrate deterministic score bands and LLM decision policies against observed correctness.
 
 ### Step 10
 
-Refine thresholds and matching rules only after reviewing measured failure modes.
+Refine retrieval, evidence extraction and matching rules only after reviewing the measured failure modes.
 
 ---
 
@@ -672,14 +685,60 @@ The scope and sample size should always be stated.
 
 ---
 
-## 17. Recommended immediate next step
+## 17. Completed LLM reranking evaluation
 
-The next concrete action is:
+The blind LLM reranking evaluation is now complete for the 131 records whose top GCN changed during hybrid vector retrieval.
 
-1. identify the complete Stage 1 output set eligible for Stage 2;
-2. confirm the command and input files required for a full retrieval run;
-3. execute the full matching pipeline;
-4. produce the full-results CSV, JSONL and summary;
-5. review the resulting decision and score distributions before implementing the LLM reviewer.
+### Experimental configuration
 
-This sequence ensures that the LLM review design is informed by the actual full-population output rather than by a small development sample.
+- Model: `gemini-2.5-pro`
+- Orchestration: Orkes workflow version 2
+- Prompt: `medknowledge-blind-candidate-review-orkes-v2`
+- Candidate set: deterministic top 10 plus vector top 10, deduplicated and shuffled
+- Input records: 131
+- Valid structured responses: 131
+- Export failures: 0
+
+### LLM outcomes
+
+| Judgement | Records |
+|---|---:|
+| `SELECT_CANDIDATE` | 62 |
+| `MULTIPLE_PLAUSIBLE_CANDIDATES` | 30 |
+| `HUMAN_REVIEW_REQUIRED` | 25 |
+| `NO_SUITABLE_CANDIDATE` | 13 |
+| `INSUFFICIENT_SOURCE_EVIDENCE` | 1 |
+| **Total** | **131** |
+
+### Validation of automatic selections
+
+Of the 62 automatic selections:
+
+- 28 selected the same hybrid-top GCN already confirmed correct by human review;
+- 34 selected a different GCN and received fresh candidate-level review;
+- 26 of those 34 were confirmed correct recoveries;
+- 8 remained presentation, strength or broader human-review cases;
+- 0 were confirmed incorrect automatic selections.
+
+This gives:
+
+- 54 confirmed correct automatic selections from 62;
+- an 87.1% confirmed-correct rate among automatic selections;
+- 26 confirmed correct candidates recovered from elsewhere in the shortlist;
+- no automatic selection of a hybrid GCN that had already been judged incorrect, incomplete or non-equivalent.
+
+### Operational execution
+
+The initial 131 workflows produced 121 completions and 10 stalled executions. The 10 stalled records were terminated, retried successfully and substituted into a canonical 131-record manifest.
+
+Total workflow executions started: 141.
+
+### Immediate next step
+
+The next phase is to adjudicate the 69 non-automatic outcomes and determine:
+
+1. whether the LLM routed genuinely ambiguous cases appropriately;
+2. which review cases could be resolved by exposing richer source or pack information;
+3. whether any abstentions contain a suitable candidate that the LLM failed to select;
+4. the resulting review-routing quality and overall mapping coverage;
+5. which deterministic rules, source-extraction fields or candidate representations should be improved.

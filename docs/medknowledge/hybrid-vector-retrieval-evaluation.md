@@ -130,3 +130,106 @@ For the 300 difficult conventional medicines:
 6. Add biologic, vaccine, herbal and strain-specific matching rules.
 7. Correct or alias known terminology issues such as `tilidate` versus `tilidine`.
 8. Re-run the frozen 300-record cohort after these changes to measure improvement against the current validated baseline.
+
+## Follow-on constrained LLM reranking evaluation
+
+The 131 records whose top GCN changed were subsequently used as a frozen cohort for a constrained LLM reranking experiment.
+
+The LLM did not search the complete MedKnowledge dataset. It reviewed only a bounded, shuffled shortlist comprising the deterministic top 10 and vector top 10 candidates, after deduplication.
+
+The reviewer was blind to:
+
+- the baseline winner;
+- the hybrid winner;
+- deterministic and vector ranks;
+- candidate scores;
+- the original manual-review conclusion;
+- the underlying GCN identifiers.
+
+The v2 experiment used Gemini 2.5 Pro through an Orkes `LLM_TEXT_COMPLETE` workflow with structured JSON output.
+
+### LLM outcomes
+
+| Judgement | Records |
+|---|---:|
+| Selected one candidate automatically | 62 |
+| Multiple plausible candidates | 30 |
+| Human review required | 25 |
+| No suitable candidate | 13 |
+| Insufficient source evidence | 1 |
+| **Total** | **131** |
+
+### Candidate-level validation
+
+The 62 automatic selections separated into:
+
+- 28 selections of the same hybrid-top GCN already confirmed correct;
+- 34 selections of a different candidate.
+
+All 34 non-hybrid selections received fresh candidate-level review.
+
+| Non-hybrid review conclusion | Records |
+|---|---:|
+| Confirmed correct recovery | 26 |
+| Correct ingredient; presentation review needed | 1 |
+| Correct ingredient; strength review needed | 1 |
+| Correct product; strength review needed | 2 |
+| Human review required | 4 |
+| **Total** | **34** |
+
+Across all automatic selections:
+
+- 54 of 62 were confirmed correct;
+- the confirmed-correct rate was 87.1%;
+- 8 remained unresolved review cases;
+- 0 were confirmed incorrect automatic selections.
+
+No automatic selection chose the same hybrid candidate where the existing human review had judged that candidate incorrect, incomplete or merely related.
+
+### Incremental value of the LLM reranker
+
+The LLM recovered 26 correct candidates that were not the hybrid-top GCN.
+
+These included cases where:
+
+- the deterministic pipeline had retrieved the correct candidate but rejected it because of an overly rigid form conflict;
+- vector retrieval had promoted a semantically related but clinically different presentation;
+- the correct candidate was elsewhere in the combined shortlist;
+- base, salt, hydrate, concentration or percentage representations required interpretation;
+- the MedKnowledge presentation used a container-oriented term such as vial or ampoule while the German source used a pharmaceutical-form description.
+
+Representative recoveries included:
+
+- Pulmicort 1 mg/2 mL nebuliser suspension;
+- Advagraf prolonged-release tacrolimus capsules;
+- fosfomycin 8 g intravenous powder;
+- Caelyx pegylated liposomal doxorubicin;
+- azithromycin 200 mg/5 mL oral suspension;
+- natalizumab 300 mg/15 mL intravenous concentrate;
+- mesalazine gastro-resistant prolonged-release granules;
+- potassium aminobenzoate 500 mg capsules.
+
+### Source-data limitations exposed
+
+The experiment also showed that some apparent matching uncertainty came from the source evidence supplied to the matcher rather than candidate retrieval alone.
+
+Examples included:
+
+- missing vial or container volume;
+- absent pack quantity;
+- incomplete multipart formulation strengths;
+- strength values expressed only as international units;
+- missing denominators for concentration or per-actuation strengths;
+- source-review records that exposed less information than the enriched BfArM record.
+
+For example, the RoActemra source record contained tocilizumab 20 mg/mL, intravenous infusion route and concentrate-for-infusion form, but no vial volume. The LLM correctly identified multiple concentration-equivalent vial presentations and declined to force a pack-specific match.
+
+### Revised conclusion
+
+The results support a three-part architecture:
+
+1. deterministic and vector retrieval maximise candidate recall;
+2. a constrained LLM reranker interprets the bounded candidate evidence and can recover candidates missed by the existing ranking logic;
+3. explicit abstention and human-review outcomes remain necessary where product-level equivalence is not established.
+
+The LLM should therefore be used as a bounded candidate reranker and review-routing component, not as an unconstrained medicine-matching system.

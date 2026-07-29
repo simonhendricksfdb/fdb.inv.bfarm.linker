@@ -1,0 +1,64 @@
+{
+  "name": "medknowledge_llm_rerank_single",
+  "description": "Blind LLM review of one German source medicine against a shuffled MedKnowledge candidate shortlist",
+  "version": 2,
+  "tasks": [
+    {
+      "name": "llm_text_complete",
+      "taskReferenceName": "review_candidate_set",
+      "inputParameters": {
+        "llmProvider": "fdb-inv-orkes-vertex-prd",
+        "model": "gemini-2.5-pro",
+        "promptName": "medknowledge-blind-candidate-review-orkes-v2",
+        "promptVariables": {
+          "review_record": "${workflow.input.review_record}",
+          "response_schema": "${workflow.input.response_schema}"
+        },
+        "temperature": 0,
+        "maxTokens": 16384
+      },
+      "type": "LLM_TEXT_COMPLETE",
+      "decisionCases": {},
+      "defaultCase": [],
+      "forkTasks": [],
+      "startDelay": 0,
+      "joinOn": [],
+      "optional": false,
+      "defaultExclusiveJoinTask": [],
+      "asyncComplete": false,
+      "loopOver": [],
+      "onStateChange": {},
+      "permissive": false
+    }
+  ],
+  "inputParameters": [
+    "review_record",
+    "response_schema"
+  ],
+  "outputParameters": {
+    "review_id": "${workflow.input.review_record.review_id}",
+    "review_result": "${review_candidate_set.output.result}",
+    "finish_reason": "${review_candidate_set.output.finishReason}",
+    "token_used": "${review_candidate_set.output.tokenUsed}",
+    "prompt_tokens": "${review_candidate_set.output.promptTokens}",
+    "completion_tokens": "${review_candidate_set.output.completionTokens}"
+  },
+  "failureWorkflow": "",
+  "schemaVersion": 2,
+  "restartable": true,
+  "workflowStatusListenerEnabled": false,
+  "ownerEmail": "simon.hendricks@fdbhealth.com",
+  "timeoutPolicy": "ALERT_ONLY",
+  "timeoutSeconds": 0,
+  "variables": {},
+  "inputTemplate": {},
+  "enforceSchema": true,
+  "metadata": {
+    "experiment": "medknowledge-hybrid-rerank-131",
+    "prompt": "medknowledge-blind-candidate-review-orkes-v2",
+    "prompt_version": "v2",
+    "model": "gemini-2.5-pro",
+    "task_type": "LLM_TEXT_COMPLETE"
+  },
+  "maskedFields": []
+}
