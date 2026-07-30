@@ -34,6 +34,7 @@ DEFAULT_TOP_K = 50
 DEFAULT_BATCH_SIZE = 16
 DEFAULT_DIMENSIONS = 1536
 DEFAULT_EXPECTED_QUERIES = 300
+DEFAULT_OUTPUT_PREFIX = "medk_conventional_300"
 
 
 def parse_args() -> argparse.Namespace:
@@ -47,6 +48,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--chroma-path", default=DEFAULT_CHROMA_PATH)
     parser.add_argument("--collection", default=DEFAULT_COLLECTION)
     parser.add_argument("--output-dir", default=DEFAULT_OUTPUT_DIR)
+    parser.add_argument(
+        "--output-prefix",
+        default=DEFAULT_OUTPUT_PREFIX,
+        help="Filename prefix for candidate and summary outputs.",
+    )
     parser.add_argument("--top-k", type=int, default=DEFAULT_TOP_K)
     parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
     parser.add_argument("--dimensions", type=int, default=DEFAULT_DIMENSIONS)
@@ -240,11 +246,11 @@ def main() -> int:
 
     output_jsonl = (
         output_dir
-        / f"medk_conventional_300_top{args.top_k}_candidates.jsonl"
+        / f"{args.output_prefix}_top{args.top_k}_candidates.jsonl"
     )
     summary_json = (
         output_dir
-        / f"medk_conventional_300_top{args.top_k}_summary.json"
+        / f"{args.output_prefix}_top{args.top_k}_summary.json"
     )
 
     output_records: list[dict[str, Any]] = []

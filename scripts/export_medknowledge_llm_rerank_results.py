@@ -279,6 +279,49 @@ def write_jsonl(
             )
 
 
+def normalise_response_for_export(
+    response: dict[str, Any],
+    schema: dict[str, Any],
+) -> tuple[dict[str, Any], list[str]]:
+    """Repair narrow response-format deviations without changing judgement."""
+    output = dict(response)
+    repairs: list[str] = []
+
+    issues = list(output.get("issues") or [])
+
+    if (
+        output.get("judgement") == "NO_SUITABLE_CANDIDATE"
+        and "NO_CLINICALLY_PLAUSIBLE_CANDIDATE" not in issues
+    ):
+        issues.append(
+            "NO_CLINICALLY_PLAUSIBLE_CANDIDATE"
+        )
+        repairs.append(
+            "ADDED_REQUIRED_NO_CLINICALLY_PLAUSIBLE_CANDIDATE_ISSUE"
+        )
+
+    output["issues"] = issues
+
+    evidence_schema = (
+        schema.get("properties", {})
+        .get("evidence_summary", {})
+    )
+    maximum = evidence_schema.get("maxLength")
+    evidence = output.get("evidence_summary")
+
+    if (
+        isinstance(maximum, int)
+        and isinstance(evidence, str)
+        and len(evidence) > maximum
+    ):
+        output["evidence_summary"] = evidence[:maximum]
+        repairs.append(
+            f"TRUNCATED_EVIDENCE_SUMMARY_TO_{maximum}"
+        )
+
+    return output, repairs
+
+
 def main() -> int:
     args = parse_args()
 
@@ -339,14 +382,30 @@ def main() -> int:
 
             output = getattr(workflow, "output", None) or {}
 
-            response = parse_model_result(
+            raw_response = parse_model_result(
                 output.get("review_result")
             )
 
-            if response.get("review_id") != review_id:
+            response, export_repairs = normalise_response_for_export(
+                raw_response,
+                schema,
+            )
+
+            response_review_id = str(
+                response.get("review_id") or ""
+            ).strip()
+
+            if response_review_id.startswith("MEDK-R-"):
+                response_review_id = (
+                    "MEDK-"
+                    + response_review_id.removeprefix("MEDK-R-")
+                )
+                response["review_id"] = response_review_id
+
+            if response_review_id != review_id:
                 raise ValueError(
                     f"response review_id "
-                    f"{response.get('review_id')!r} "
+                    f"{response_review_id!r} "
                     f"does not match {review_id!r}"
                 )
 
@@ -474,6 +533,8 @@ def main() -> int:
                     "completion_tokens"
                 ),
                 "response": response,
+                "raw_response": raw_response,
+                "export_repairs": export_repairs,
             }
 
             clean_responses.append(response)
