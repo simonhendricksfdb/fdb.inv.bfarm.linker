@@ -13,6 +13,18 @@ This assessment shows that the strongest operating model is a **layered matching
 - At full-population scale, the approach is projected to increase confirmed automatic links from around **33,400 to 47,900** and reduce products requiring review from around **27,500 to 16,100**.
 
 
+## TL;DR
+
+- **Objective:** Determine whether Germany’s national formulary of approximately **108,900 marketable medicines** can be linked safely and efficiently to FDB Med Knowledge concepts.
+- **Source preparation:** Start with the BfArM DSV formulary, enrich it using AMIce regulatory product information, and create a structured English medicine artefact covering ingredients, pharmaceutical forms, routes, strengths and units. The normalisation approach draws on recognised terminology sources including **WHO INN, EDQM Standard Terms, UCUM, WHO ATC and UMLS**.
+- **Scope:** Approximately **34%** of products—mainly homoeopathic and other non-conventional medicines—should be identified and excluded before conventional Med Knowledge mapping because equivalent Med Knowledge concepts and associated drug decision-support coverage are limited.
+- **Matching approach:** Use deterministic rules to retrieve and score candidates by ingredient set, strength, form, route, release characteristics, presentation and normalised product text. Add vector retrieval where terminology or representation differs, then use deterministic compatibility checks and a constrained LLM only where no clear winner remains, followed by a safety gate. The deterministic baseline incorporates findings from earlier GenAI-assisted investigation as explicit, reproducible rules.
+- **Viability and benefit:** Across the estimated **71,800 conventional medicines**, the final approach routes **70.77%** to automatic linking (**94.21% precision; 89.97% F1**), **6.76%** to confident no-link decisions (**100% observed correct in the validated no-link set**) and **22.47%** to graded human review. Compared with the deterministic baseline, confirmed automatic links rise from approximately **33,400 to 47,900**, while review falls from approximately **27,500 to 16,100**.
+- **Cost and operating model:** A full single-pass run is estimated at approximately **$262 in model costs**, excluding infrastructure, orchestration and human review. Additional AI evaluation or second-pass checking could increase model usage by around **2–3 times or more**; this is a planning assumption, not a measured result. In production, each fortnightly DSV release should normally be **delta-processed**, with only new or changed products re-enriched and re-matched. The next step is a controlled production-scale run to confirm change detection, operational reliability, review effort and true end-to-end cost.
+
+> **Interpretation note:** The 100% no-link result is based on a relatively small validated no-link set and should not be treated as proof of perfect production performance.
+
+
 ---
 
 ## Purpose
