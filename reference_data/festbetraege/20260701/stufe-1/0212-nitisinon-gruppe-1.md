@@ -1,0 +1,30 @@
+# Nitisinon, Gruppe 1
+
+**Stufe:** 1  
+**Stand:** 01.07.2026  
+**Pack-level records:** 21  
+**Source PDF pages:** 755
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+|  | 2 | 2 | 60 | KAPS | 1.005,78 | 1.052,21 | -46,43 | NITISINONE DIPHARMA 2MG | 16831341 | 755 |
+|  | 2 | 2 | 60 | KAPS | 1.052,21 | 1.052,21 | 0,00 | ORFADIN 2MG | 03841875 | 755 |
+|  | 5 | 5 | 60 | KAPS | 2.272,33 | 2.393,10 | -120,77 | NITISINONE DIPHARMA 5MG | 14399425 | 755 |
+|  | 5 | 5 | 60 | KAPS | 2.393,09 | 2.393,10 | -0,01 | ORFADIN 5MG | 12552791 | 755 |
+|  | 5 | 5 | 60 | KAPS | 2.393,10 | 2.393,10 | 0,00 | ORFADIN 5MG | 03842136 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.075,71 | 4.464,40 | -388,69 | ORFADIN 10MG HARTKAPSELN | 16652265 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.075,85 | 4.464,40 | -388,55 | NITISINONE DIPHARMA 10MG | 14399431 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.104,23 | 4.464,40 | -360,17 | ORFADIN 10MG HARTKAPSELN | 17523050 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.104,33 | 4.464,40 | -360,07 | ORFADIN 10MG KAPSELN | 06115856 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.104,33 | 4.464,40 | -360,07 | ORFADIN 10MG HKP | 14438987 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.104,92 | 4.464,40 | -359,48 | ORFADIN 10MG HARTKAPSELN | 19747500 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.464,39 | 4.464,40 | -0,01 | ORFADIN 10MG | 12552816 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.464,39 | 4.464,40 | -0,01 | ORFADIN 10MG | 11188774 | 755 |
+|  | 10 | 10 | 60 | KAPS | 4.464,40 | 4.464,40 | 0,00 | ORFADIN 10MG | 03845063 | 755 |
+|  | 20 | 20 | 60 | KAPS | 7.692,35 | 8.373,34 | -680,99 | ORFADIN 20MG HKP | 16023782 | 755 |
+|  | 20 | 20 | 60 | KAPS | 7.694,35 | 8.373,34 | -678,99 | ORFADIN 20MG HARTKAPSELN | 17526539 | 755 |
+|  | 20 | 20 | 60 | KAPS | 7.694,41 | 8.373,34 | -678,93 | ORFADIN 20MG HARTKAPSELN | 17997486 | 755 |
+|  | 20 | 20 | 60 | KAPS | 7.694,94 | 8.373,34 | -678,40 | ORFADIN 20MG HKP | 19747492 | 755 |
+|  | 20 | 20 | 60 | KAPS | 8.069,53 | 8.373,34 | -303,81 | NITISINONE DIPHARMA 20MG | 16831358 | 755 |
+|  | 20 | 20 | 60 | KAPS | 8.373,33 | 8.373,34 | -0,01 | ORFADIN 20MG HARTKAPSELN | 19132678 | 755 |
+|  | 20 | 20 | 60 | KAPS | 8.373,34 | 8.373,34 | 0,00 | ORFADIN 20MG HKP | 11193930 | 755 |

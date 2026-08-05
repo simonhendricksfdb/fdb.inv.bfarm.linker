@@ -18,6 +18,7 @@ STRENGTH_PATTERN = re.compile(
         (?:(?P<denominator_amount>\d+(?:[.,]\d+)?)\s*)?
         (?P<denominator_unit>ML|G)
     )?
+    (?![A-Z])
     """,
     flags=re.IGNORECASE | re.VERBOSE,
 )
@@ -147,15 +148,18 @@ def extract_strengths(value: Any) -> set[str]:
 def strength_compatible(
     source_name: str,
     result_name: str,
-) -> tuple[bool, dict[str, list[str]]]:
+) -> tuple[bool | None, dict[str, list[str]]]:
     source_strengths = extract_strengths(source_name)
     result_strengths = extract_strengths(result_name)
 
-    compatible = bool(
-        source_strengths
-        and result_strengths
-        and source_strengths.intersection(result_strengths)
-    )
+    if not source_strengths or not result_strengths:
+        compatible = None
+    else:
+        compatible = bool(
+            source_strengths.intersection(
+                result_strengths
+            )
+        )
 
     return compatible, {
         "source": sorted(source_strengths),
@@ -166,9 +170,12 @@ def strength_compatible(
 def form_compatible(
     source_form: str,
     result_form: str,
-) -> bool:
+) -> bool | None:
     source = normalise_text(source_form)
     result = normalise_text(result_form)
+
+    if not source or not result:
+        return None
 
     accepted_forms = FORM_EQUIVALENTS.get(source)
 
@@ -204,7 +211,7 @@ def _name_core(value: str) -> str:
 def name_compatible(
     source_name: str,
     result_name: str,
-) -> tuple[bool, float]:
+) -> tuple[bool | None, float]:
     """
     Check for obvious name conflicts.
 
@@ -216,7 +223,7 @@ def name_compatible(
     result_core = _name_core(result_name)
 
     if not source_core or not result_core:
-        return False, 0.0
+        return None, 0.0
 
     similarity = SequenceMatcher(
         None,
@@ -236,22 +243,27 @@ def name_compatible(
 def explicit_pack_compatible(
     source_pack_size: Any,
     result_name: str,
-) -> tuple[bool, int | None]:
+) -> tuple[bool | None, int | None]:
     """
-    Compare pack size only when BfArM explicitly includes an OP size.
+    Compare pack size only when both records provide a value.
     """
 
     match = EXPLICIT_PACK_PATTERN.search(result_name)
 
     if match is None:
-        return True, None
+        return None, None
 
     result_pack_size = int(match.group(1))
 
+    if source_pack_size in {None, ""}:
+        return None, result_pack_size
+
     try:
-        source_pack_size_integer = int(source_pack_size)
+        source_pack_size_integer = int(
+            source_pack_size
+        )
     except (TypeError, ValueError):
-        return False, result_pack_size
+        return None, result_pack_size
 
     return (
         source_pack_size_integer == result_pack_size,
@@ -335,26 +347,49 @@ def classify_lookup(
         "explicit_result_pack_size": explicit_result_pack_size,
     }
 
-    if not all((name_ok, strength_ok, form_ok, pack_ok)):
-        return {
-            "source_row": source_row,
-            "pzn": pzn,
-            **record,
-            "status": "CONFLICTING_PZN_RESULT",
-            "match_notes": (
-                "Exact PZN search returned one record, but one or more "
-                "deterministic validation checks failed."
-            ),
-            "validation": validation,
-        }
+    checks = {
+        "name": name_ok,
+        "strength": strength_ok,
+        "form": form_ok,
+        "pack": pack_ok,
+    }
+
+    conflicting_fields = [
+        field
+        for field, value in checks.items()
+        if value is False
+    ]
+
+    non_comparable_fields = [
+        field
+        for field, value in checks.items()
+        if value is None
+    ]
+
+    if conflicting_fields:
+        match_notes = (
+            "Exact PZN search returned one record. "
+            "Secondary source checks found potential conflicts; "
+            "the structured product document must be checked."
+        )
+    else:
+        match_notes = (
+            "Exact PZN search returned one record. "
+            "The structured product document must be checked "
+            "before final verification."
+        )
 
     return {
         "source_row": source_row,
         "pzn": pzn,
         **record,
-        "status": "VERIFIED_PZN_MATCH",
-        "match_notes": (
-            "Exact PZN search returned one compatible record."
-        ),
+        "status": "EXACT_PZN_RESULT",
+        "match_notes": match_notes,
         "validation": validation,
+        "pre_document_conflicting_fields": (
+            conflicting_fields
+        ),
+        "pre_document_non_comparable_fields": (
+            non_comparable_fields
+        ),
     }

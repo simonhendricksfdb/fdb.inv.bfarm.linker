@@ -1,0 +1,246 @@
+BfArM Dienstsitz Köln Home
+Datenschutz
+Kontakt
+Suche
+Modulauswahl
+Nutzereinstellungen
+Abmelden
+Suche
+Suchergebnis
+Dokumentausgabe
+Änderungen
+Zusatzdokumente
+Zusatzdokumentanzeige
+ 
+Allgemeine Angaben
+BfArM: AMIce-ÖFF/ Arzneimittel © BfArM
+Eingangsnummer	2202372
+Arzneimittelbezeichnung	Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen
+Anzahl der Wirkstoffe im AM	1
+Berechnete Stärke	-
+Darreichungsform	Suspension zum Einnehmen
+Zielgruppe (Domain)	Mensch
+
+Status der Version	CURRENT
+Hauptversionsnummer	19.0.2
+Regulatorische Aktivität	Änderung Typ IAIN
+Datensatz zuletzt aktualisiert am	18.06.2026
+Die patientenverständlichen Begriffe gemäß § 31b SGB V (Referenzdaten für Fertigarzneimittel) befinden sich weiter unten im Dokument hinter dem Abschnitt „Zusammensetzung“.
+Anwendungsgebiete
+Anwendungsgebiete	Dieses Arzneimittel wird angewendet als:
+- Monotherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung, bei Erwachsenen mit neu diagnostizierter Epilepsie (siehe Abschnitt 5.1);
+- Zusatztherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung bei Erwachsenen, Jugendlichen und Kindern ab 6 Jahren.
+(Stand: 10.09.2019)
+Indikation/ATC
+Indikation/ATC-Code	N03AX15
+Indikation/ATC-Bedeutung	Zonisamid
+Indikation/ATC-Hierarchie	NERVENSYSTEM
+   =» ANTIEPILEPTIKA
+      =» ANTIEPILEPTIKA
+         =» Andere Antiepileptika
+            =» Zonisamid
+Administrative Daten
+Verkehrsfähigkeit, Zuständigkeit
+Verkehrsfähigkeit	Ja
+Zuständigkeit	BfArM
+Zulassungsinformationen
+Zulassungsnummer/ Registrierungsnummer	2202372.00.00
+Datum der Zulassung/Registrierung (Wirksamkeitsdatum)	13.09.2019
+Verfahrenstyp	DCP - europäisches dezentrales Verfahren
+Antragsart	Zulassung (DCP) mit Bezugnahme und weiteren Unterlagen (hybrid) gem. §25b (3) AMG i.V.m. Art. 10(3) RL 2001/83
+Arzneimitteltyp	-
+Status	verlängert
+Datum der Verlängerung (Wirksamkeitsdatum)	10.10.2023
+Ergänzende Zulassungsinformationen
+Stammnummer zur Eingangsnummer	2202372
+Bescheide
+Zulassung
+Bescheidart	Bescheid-
+datum	Dauer
+der
+Gültig-
+keit	Datum
+der
+Post-
+zustell-
+urkunde	Bundes-
+anzeiger-
+datum	Bundes-
+anzeiger-
+nummer	Regulatorische
+Aktivität
+Zulassung	10.09.2019	5 Jahre	13.09.2019	08.09.2020	486	-
+Verlängerung	10.10.2023	Unbefristet	10.10.2023	-	-	-
+Letzte Änderungsanzeige/Variation
+Bescheidart	Bescheiddatum/
+Abschlussdatum	Datum der
+Postzustell-
+urkunde	Bundes-
+anzeiger-
+datum	Bundes-
+anzeiger-
+nummer	Regulatorische
+Aktivität
+Kenntnisnahme (bei Änderungen)	03.06.2026	-	-	-	Änderung Typ IAIN
+EU-Informationen
+EU-Verfahrensnummer	DE/H/5669/001/DC
+EU-Staat	EU-Funktion	EU-Arzneimittelbezeichnung	EU-Zulassungsnummer	EU-Zulassungsdatum
+Deutschland	RMS	-	-	-
+Pharmazeutische Unternehmer
+Zulassungsinhaber*
+PU-Nummer	3000816
+Name	Desitin Arzneimittel GmbH
+Straße Hausnummer	Weg beim Jäger 214
+PLZ Ort	22335 Hamburg
+Regierungsbezirk	-
+Bundesland	Hamburg
+Land	Deutschland
+Hersteller Endfreigabe
+PU-Nummer	3000816
+Name	Desitin Arzneimittel GmbH
+Straße Hausnummer	Weg beim Jäger 214
+PLZ Ort	22335 Hamburg
+Regierungsbezirk	-
+Bundesland	Hamburg
+Land	Deutschland
+Wirkstoffherstellung
+PU-Nummer	8102792
+Name	Hetero Labs Limited (BS 1)
+Straße Hausnummer	Unit-I, Survey No. 10, I.D.A. -
+PLZ Ort	502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA
+Land	Indien
+* Unter Zulassungsinhaber sind auch Inhaber einer Registrierung und Parallelvertreiber von zentralen Zulassungen (ggf. noch weitere) subsumiert.
+Zusammensetzung
+Anzahl der Teile (Pharmazeutische Produkte, PPT)	1
+Teil 1 - Suspension zum Einnehmen
+Laufende Nummer des PPT	1
+Reihenfolge des PPT	1
+Name	-
+Darreichungsform des PPT	Suspension zum Einnehmen
+Anwendungsart	zum Einnehmen
+Mengenangabe Bezugsmenge	1 Milliliter
+Anzahl der Wirkstoffe im PPT	1
+Wirkstoffe
+ASK-Nr.	Stoffname	Potenz	Mengen-
+operator	Stoffmenge	Stoffmenge
+maximal	Maßeinheit	Bemerkung	Nr.
+23052	Zonisamid	-	n/a	20	-	Milligramm	-	1
+Hilfsstoffe
+ASK-Nr.	Stoffname	Potenz	Mengen-
+operator	Stoffmenge	Stoffmenge
+maximal	Maßeinheit	Bemerkung	Nr.
+01730	Natriummethyl-4-hydroxybenzoat (Ph.Eur.)	-	n/a	-	-	n/a	-	2
+01420	Natriumpropyl-4-hydroxybenzoat (Ph.Eur.)	-	n/a	-	-	n/a	-	3
+30526	Sucralose	-	n/a	-	-	n/a	-	4
+02585	Docusat-Natrium	-	n/a	-	-	n/a	-	5
+10877	Xanthangummi	-	n/a	-	-	n/a	-	6
+00213	Natriumdihydrogenphosphat-Dihydrat	-	n/a	-	-	n/a	-	7
+01878	Kaliummonohydrogenphosphat (Ph.Eur.)	-	n/a	-	-	n/a	-	8
+32341	Erdbeer-Aroma, natürlich, Pulver, SC 611929, International Flavors & Fragrances (IFF)	-	n/a	-	-	n/a	-	9
+12836	Phosphorsäure 85%	-	n/a	-	-	n/a	-	10
+00341	Gereinigtes Wasser	-	n/a	-	-	n/a	-	11
+30102	Aroma zur Maskierung, natürlich, Pulver, SC 202039, International Flavors & Fragrances (IFF)	-	n/a	-	-	n/a	-	12
+32701	Süßeverfeinerungs-Aroma, Pulver, natürlich, SN 968713, International Flavors & Fragrances (IFF)	-	n/a	-	-	n/a	-	13
+
+Patientenverständliche Begriffe gemäß § 31b SGB V (Referenzdaten für Fertigarzneimittel)
+Darreichungsform	Schüttellösung
+Darreichungsform, verkürzt	Mixtur
+Wirkstoffbezeichnung	Wirkstärke
+Zonisamid	20 mg/ml
+Pharmazentralnummern
+Pharmazentralnummern (PZN)	15785805, 19844539, 15432171
+Packungsgrößen-Gruppe/Verkaufsabgrenzung
+Packungsgrößen-ID	2202372_1
+Packungsgröße	Originalpackung 250 ml
+Äußere Behältnisse	1 x Faltschachtel
+Innere Behältnisse	1 x 250 Milliliter, Flasche, Braunglas
+Verschluss	-
+Beigefügtes Medizinprodukt	-
+Verkaufsabgrenzung	verschreibungspflichtig
+Rechtsgrundlage für Vertrieb	verschreibungspflichtig gemäß § 48(1),(2)2 AMG
+Dauer der Haltbarkeit der Packung	3 Jahr(e)
+Art der Dauer der Haltbarkeit	Originalverschlossene Packung
+Lagerungs- bzw. Transportbedingungen	Lagerung: In Originalverpackung aufbewahren
+Besonderheiten	-
+Packungsgrößen-ID	2202372_2
+Packungsgröße	Originalpackung 500 ml
+Äußere Behältnisse	1 x Faltschachtel
+Innere Behältnisse	2 x 250 Milliliter, Flasche, Braunglas
+Verschluss	-
+Beigefügtes Medizinprodukt	-
+Verkaufsabgrenzung	verschreibungspflichtig
+Rechtsgrundlage für Vertrieb	verschreibungspflichtig gemäß § 48(1),(2)2 AMG
+Dauer der Haltbarkeit der Packung	3 Jahr(e)
+Art der Dauer der Haltbarkeit	Originalverschlossene Packung
+Lagerungs- bzw. Transportbedingungen	Lagerung: In Originalverpackung aufbewahren
+Besonderheiten	-
+Arzneimittel-Klassifikationen
+SiMerk--Rx-J: Sicherheitsmerkmal Pflicht - Verschreibungspflichtiges Arzneimittel (Rx), das die Sicherheitsmerkmale nach Artikel 54 Buchstabe o der Richtlinie 2001/83/EG und der Delegierten VO (EU) 2016/161 tragen muss
+Risikoverfahren/Pharmakovigilanz
+Pharmakovigilanzverfahren
+Stufenplannummer oder PSUR-Datenbank-Nummer (national)	EMEA-H-C-PSUSA-00003152-202003
+Bezeichnung des Risikoverfahrens	AM mit Wirkstoff Zonisamid
+Art des Risikoverfahrens	PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)
+(Europäische) PhVig-Verfahrensnummer	EMEA-H-C-PSUSA-00003152-202003
+Risikobeschreibung	-
+Abschließendes Ergebnis	-
+Abschlussdatum	-
+
+Entscheidung(en)
+Datum des Beschlusses der Maßnahme	07.02.2021
+Laufende Nummer	2
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+Datum des Beschlusses der Maßnahme	04.02.2021
+Laufende Nummer	1
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+
+
+Maßnahme(n)
+Laufende Nummer	2
+Start der Maßnahme	07.02.2021
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Laufende Nummer	1
+Start der Maßnahme	04.02.2021
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Pharmakovigilanzverfahren
+Stufenplannummer oder PSUR-Datenbank-Nummer (national)	EMEA-H-C-PSUSA-00003152-202203
+Bezeichnung des Risikoverfahrens	AM mit Wirkstoff Zonisamid
+Art des Risikoverfahrens	PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)
+(Europäische) PhVig-Verfahrensnummer	EMEA-H-C-PSUSA-00003152-202203
+Risikobeschreibung	-
+Abschließendes Ergebnis	-
+Abschlussdatum	-
+
+Entscheidung(en)
+Datum des Beschlusses der Maßnahme	21.03.2023
+Laufende Nummer	2
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+Datum des Beschlusses der Maßnahme	23.02.2023
+Laufende Nummer	1
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+
+
+Maßnahme(n)
+Laufende Nummer	1
+Start der Maßnahme	23.02.2023
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Laufende Nummer	2
+Start der Maßnahme	21.03.2023
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Arzneimittelbezeichnung historisch
+Historische Arzneimittelbezeichnung	Gültig ab
+Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen	27.03.2025
+Suche
+Suchergebnis
+Dokumentausgabe
+Änderungen
+Zusatzdokumente
+Zusatzdokumentanzeige

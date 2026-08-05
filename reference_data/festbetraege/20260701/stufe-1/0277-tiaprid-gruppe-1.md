@@ -1,0 +1,29 @@
+# Tiaprid, Gruppe 1
+
+**Stufe:** 1  
+**Stand:** 01.07.2026  
+**Pack-level records:** 20  
+**Source PDF pages:** 980
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+|  | 100 | 100 | 20 | TABL | 18,60 | 20,50 | -1,90 | TIAPRID NIO 100MG TAB | 19729583 | 980 |
+|  | 100 | 100 | 20 | TABL | 18,60 | 20,50 | -1,90 | TIAPRID STADA 100MG | 04240089 | 980 |
+|  | 100 | 100 | 20 | TABL | 18,60 | 20,50 | -1,90 | TIAPRID AL 100MG TABLETTEN | 04408465 | 980 |
+|  | 100 | 100 | 50 | TABL | 28,91 | 34,06 | -5,15 | TIAPRIDAL | 00673124 | 980 |
+|  | 100 | 100 | 50 | TABL | 29,65 | 34,06 | -4,41 | TIAPRID AL 100MG TABLETTEN | 04408471 | 980 |
+|  | 100 | 100 | 50 | TABL | 34,06 | 34,06 | 0,00 | TIAPRID NIO 100MG TAB | 19729608 | 980 |
+|  | 100 | 100 | 50 | TABL | 34,06 | 34,06 | 0,00 | TIAPRID STADA 100MG TAB | 17849001 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,70 | 57,31 | -9,61 | TIAPRIDAL | 00673130 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,74 | 57,31 | -9,57 | TIAPRIDAL | 00356843 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,95 | 57,31 | -9,36 | TIAPRID AL 100MG TABLETTEN | 04408488 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,95 | 57,31 | -9,36 | TIAPRID STADA 100MG | 04240221 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,95 | 57,31 | -9,36 | TIAPRID BIOMO 100MG TABL | 01874787 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,95 | 57,31 | -9,36 | TIAPRID 100 1A PHARMA | 04049894 | 980 |
+|  | 100 | 100 | 100 | TABL | 47,95 | 57,31 | -9,36 | TIAPRID NIO 100MG TAB | 19729614 | 980 |
+|  | 200 | 200 | 20 | TABL | 28,67 | 31,38 | -2,71 | TIAPRID AL 200MG TABLETTEN | 00800769 | 980 |
+|  | 200 | 200 | 50 | TABL | 55,45 | 62,08 | -6,63 | TIAPRID NIO 200MG TAB | 19729637 | 980 |
+|  | 200 | 200 | 50 | TABL | 55,45 | 62,08 | -6,63 | TIAPRID AL 200MG TABLETTEN | 00800781 | 980 |
+|  | 200 | 200 | 100 | TABL | 91,11 | 114,00 | -22,89 | TIAPRID BIOMO 200MG TABL | 01875025 | 980 |
+|  | 200 | 200 | 100 | TABL | 94,70 | 114,00 | -19,30 | TIAPRID AL 200MG TABLETTEN | 00800798 | 980 |
+|  | 200 | 200 | 100 | TABL | 94,70 | 114,00 | -19,30 | TIAPRID NIO 200MG TAB | 19729643 | 980 |

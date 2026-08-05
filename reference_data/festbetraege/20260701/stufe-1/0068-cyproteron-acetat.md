@@ -1,0 +1,39 @@
+# Cyproteron-Acetat
+
+**Stufe:** 1  
+**Stand:** 01.07.2026  
+**Pack-level records:** 30  
+**Source PDF pages:** 251–252
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+|  | 10 | 10 | 15 | TABL | 21,29 | 17,97 | 3,32 | ANDROCUR 10 B | 04690160 | 251 |
+|  | 10 | 10 | 15 | TABL | 21,30 | 17,97 | 3,33 | ANDROCUR 10 | 07663583 | 251 |
+|  | 10 | 10 | 45 | TABL | 39,60 | 29,61 | 9,99 | ANDROCUR 10 | 07432180 | 251 |
+|  | 10 | 10 | 45 | TABL | 39,71 | 29,61 | 10,10 | ANDROCUR 10 B | 04690177 | 251 |
+|  | 10 | 10 | 45 | TABL | 48,75 | 29,61 | 19,14 | ANDROCUR 10 | 12725381 | 251 |
+|  | 50 | 50 | 20 | TABL | 27,17 | 27,42 | -0,25 | ANDROCUR 50MG | 03967760 | 251 |
+|  | 50 | 50 | 20 | TABL | 27,17 | 27,42 | -0,25 | ANDROCUR | 08853245 | 251 |
+|  | 50 | 50 | 20 | TABL | 27,18 | 27,42 | -0,24 | CYPROTERONACETAT BETA 50MG | 06715786 | 251 |
+|  | 50 | 50 | 50 | TABL | 48,31 | 49,14 | -0,83 | ANDROCUR 50MG | 03415902 | 251 |
+|  | 50 | 50 | 50 | TABL | 48,48 | 49,14 | -0,66 | CYPROTERON TAD 50MG TABL | 01743743 | 251 |
+|  | 50 | 50 | 50 | TABL | 48,48 | 49,14 | -0,66 | CYPROTERONACETAT BETA 50MG | 06715792 | 251 |
+|  | 50 | 50 | 50 | TABL | 49,02 | 49,14 | -0,12 | ANDROCUR 50MG B | 03293416 | 251 |
+|  | 50 | 50 | 50 | TABL | 49,02 | 49,14 | -0,12 | ANDROCUR | 04954765 | 251 |
+|  | 50 | 50 | 50 | TABL | 49,14 | 49,14 | 0,00 | ANDROCUR 50MG | 18266721 | 251 |
+|  | 50 | 50 | 50 | TABL | 54,91 | 49,14 | 5,77 | ANDROCUR | 01551015 | 251 |
+|  | 50 | 50 | 100 | TABL | 77,52 | 83,85 | -6,33 | ANDROCUR 50MG TAB | 16749533 | 251 |
+|  | 50 | 50 | 100 | TABL | 77,65 | 83,85 | -6,20 | ANDROCUR 50MG | 04456139 | 251 |
+|  | 50 | 50 | 100 | TABL | 77,71 | 83,85 | -6,14 | ANDROCUR 50MG TABLETTEN | 17856277 | 251 |
+|  | 50 | 50 | 100 | TABL | 77,73 | 83,85 | -6,12 | ANDROCUR | 04954771 | 251 |
+|  | 50 | 50 | 100 | TABL | 81,15 | 83,85 | -2,70 | ANDROCUR 50MG B | 04419345 | 251 |
+|  | 50 | 50 | 100 | TABL | 81,79 | 83,85 | -2,06 | ANDROCUR 50MG | 18266738 | 251 |
+|  | 50 | 50 | 100 | TABL | 82,38 | 83,85 | -1,47 | CYPROTERON TAD 50MG TABL | 01743766 | 251 |
+|  | 50 | 50 | 100 | TABL | 82,38 | 83,85 | -1,47 | CYPROTERONACETAT BETA 50MG | 06715800 | 251 |
+|  | 50 | 50 | 100 | TABL | 83,85 | 83,85 | 0,00 | CYPROTERONACETAT-GRY 50MG | 01520612 | 251 |
+|  | 50 | 50 | 100 | TABL | 88,77 | 83,85 | 4,92 | ANDROCUR 50MG TAB | 10546591 | 251 |
+|  | 50 | 50 | 100 | TABL | 88,80 | 83,85 | 4,95 | ANDROCUR | 03903317 | 251 |
+|  | 100 | 100 | 50 | TABL | 60,89 | 60,90 | -0,01 | CYPROTERON TAD 100MG TABL | 01743772 | 252 |
+|  | 100 | 100 | 50 | TABL | 60,90 | 60,90 | 0,00 | CYPROTERONACETAT BETA100MG | 06715817 | 252 |
+|  | 100 | 100 | 100 | TABL | 106,59 | 106,61 | -0,02 | CYPROTERON TAD 100MG TABL | 01743789 | 252 |
+|  | 100 | 100 | 100 | TABL | 106,59 | 106,61 | -0,02 | CYPROTERONACETAT BETA100MG | 06715823 | 252 |

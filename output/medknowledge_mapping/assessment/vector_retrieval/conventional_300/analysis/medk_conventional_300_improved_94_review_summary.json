@@ -1,0 +1,23 @@
+{
+  "records_reviewed": 94,
+  "unique_pzns": 94,
+  "source_counts": {
+    "HIGH_CONFIDENCE": 12,
+    "REVIEW_REQUIRED": 38,
+    "REVIEW_MISSING_OR_PARTIAL_STRENGTH": 13,
+    "NO_MATCH_TO_LOW": 31
+  },
+  "conclusion_counts": {
+    "CORRECT_INGREDIENT_REVIEW_PRESENTATION": 15,
+    "CONFIRMED_CORRECT_IMPROVEMENT": 32,
+    "RELATED_NOT_EQUIVALENT": 37,
+    "BETTER_BUT_INCOMPLETE_COMBINATION": 4,
+    "INCORRECT_VECTOR_CANDIDATE": 4,
+    "INSUFFICIENT_INFORMATION": 2
+  },
+  "confirmed_correct": 32,
+  "useful_candidate_recoveries": 51,
+  "useful_candidate_recovery_rate": 0.5426,
+  "confirmed_correct_rate": 0.3404,
+  "output": "output/medknowledge_mapping/assessment/vector_retrieval/conventional_300/analysis/medk_conventional_300_improved_94_reviewed.csv"
+}

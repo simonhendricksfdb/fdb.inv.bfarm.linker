@@ -1,0 +1,25 @@
+{
+  "full_conventional_cohort_records": 300,
+  "changed_top_candidate_records": 131,
+  "unchanged_records": 169,
+  "source_counts": {
+    "DECISION_IMPROVED": 94,
+    "SAME_DECISION_NEW_GCN": 37
+  },
+  "conclusion_counts": {
+    "CORRECT_INGREDIENT_REVIEW_PRESENTATION": 21,
+    "CONFIRMED_CORRECT_IMPROVEMENT": 46,
+    "RELATED_NOT_EQUIVALENT": 46,
+    "BETTER_BUT_INCOMPLETE_COMBINATION": 8,
+    "INCORRECT_VECTOR_CANDIDATE": 8,
+    "INSUFFICIENT_INFORMATION": 2
+  },
+  "confirmed_correct_matches": 46,
+  "useful_candidate_recoveries": 75,
+  "changed_candidate_rate": 0.4367,
+  "confirmed_correct_rate_within_changed": 0.3511,
+  "useful_recovery_rate_within_changed": 0.5725,
+  "confirmed_correct_rate_full_cohort": 0.1533,
+  "useful_recovery_rate_full_cohort": 0.25,
+  "output": "output/medknowledge_mapping/assessment/vector_retrieval/conventional_300/analysis/medk_conventional_300_changed_131_reviewed.csv"
+}

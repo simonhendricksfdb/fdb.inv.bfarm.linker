@@ -1,0 +1,164 @@
+# Calcium-Antagonisten, Gruppe 1
+
+**Stufe:** 2  
+**Stand:** 01.07.2026  
+**Pack-level records:** 155  
+**Source PDF pages:** 194–199
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,76 | 12,86 | -0,10 | AMLODIPIN RATIO 5MG N | 02634097 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,76 | 12,86 | -0,10 | AMLODIPIN BESIL DEXCEL 5MG | 08454456 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,86 | 12,86 | 0,00 | AMLODIPIN FAIR-MED 5MG | 10420499 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,86 | 12,86 | 0,00 | AMLODIPIN 1A PHARMA 5MG N | 05881985 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,86 | 12,86 | 0,00 | AMLODIPIN WINTHROP 5MG TAB | 02145228 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 12,86 | 12,86 | 0,00 | AMLODIPIN HEXAL 5MG TABL | 07018581 | 194 |
+| Amlodipin | 5 | 0,7 | 20 | TABL | 29,10 | 12,86 | 16,24 | NORVASC 5MG | 04220709 | 195 |
+| Amlodipin | 5 | 0,7 | 30 | TABL | 23,47 | 13,19 | 10,28 | NORVASC 5MG TABLETTEN B | 07763267 | 195 |
+| Amlodipin | 5 | 0,7 | 30 | TABL | 29,12 | 13,19 | 15,93 | NORVASC 5MG | 00011162 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,14 | 13,76 | -0,62 | AMLODIPIN BESILAT ABZ 5MG | 04342967 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,14 | 13,76 | -0,62 | AMLODIPIN BESIL DEXCEL 5MG | 08454479 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,14 | 13,76 | -0,62 | AMLODIPIN HEC PHARM 5MG | 11882612 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,14 | 13,76 | -0,62 | AMLODIPIN BESIL STADA 5MG | 11105587 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,76 | 13,76 | 0,00 | AMLODIPIN 1A PHARMA 5MG N | 00889887 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,76 | 13,76 | 0,00 | AMLODIPIN FAIR-MED 5MG | 10420507 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,76 | 13,76 | 0,00 | AMLODIPIN WINTHROP 5MG TAB | 02145518 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,76 | 13,76 | 0,00 | AMLODIPIN RATIO 5MG N | 02634105 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 13,76 | 13,76 | 0,00 | AMLODIPIN HEXAL 5MG TABL | 07018598 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 28,45 | 13,76 | 14,69 | NORVASC 5MG | 10167267 | 195 |
+| Amlodipin | 5 | 0,7 | 50 | TABL | 31,63 | 13,76 | 17,87 | NORVASC 5MG | 04220715 | 195 |
+| Amlodipin | 5 | 0,7 | 60 | TABL | 28,37 | 14,05 | 14,32 | NORVASC 5MG TABLETTEN B | 07763273 | 195 |
+| Amlodipin | 5 | 0,7 | 60 | TABL | 43,95 | 14,05 | 29,90 | NORVASC 5MG | 05500718 | 195 |
+| Amlodipin | 5 | 0,7 | 98 | TABL | 14,85 | 15,04 | -0,19 | AMLODIPIN RATIO 5MG N | 03457272 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 13,33 | 15,10 | -1,77 | AMLODIPIN HEC PHARM 5MG | 11882629 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 13,33 | 15,10 | -1,77 | AMLODIPIN BESILAT ABZ 5MG | 04382642 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 13,33 | 15,10 | -1,77 | AMLODIPIN BESIL DEXCEL 5MG | 08454491 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 14,85 | 15,10 | -0,25 | AMLODIPIN VITABALANS 5MG | 11728354 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN HEXAL 5MG DOSE | 17420551 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN 1A PHARMA 5MG N | 00889893 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN(BESILAT) AL 5MG | 11130272 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN - CT 5MG N TABL | 07280936 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN AAA 5MG TABL | 02157326 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN BESIL STADA 5MG | 11105593 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN WINTHROP 5MG TAB | 02145553 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN FAIR-MED 5MG | 10420513 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN HEXAL 5MG TABL | 07018606 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN RATIO 5MG N | 02634223 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,10 | 15,10 | 0,00 | AMLODIPIN PUREN 5MG TABL | 17257499 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 15,20 | 15,10 | 0,10 | AMLODIPIN RATIO 5MG N DOSE | 19535689 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 16,92 | 15,10 | 1,82 | AMLO TAD BESILAT 5MG | 06970142 | 195 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 32,83 | 15,10 | 17,73 | NORVASC 5MG | 01951097 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 32,86 | 15,10 | 17,76 | NORVASC 5MG TABLETTEN | 17585594 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 32,88 | 15,10 | 17,78 | NORVASC 5MG | 02038923 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 32,95 | 15,10 | 17,85 | NORVASC 5MG | 11279979 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 35,59 | 15,10 | 20,49 | NORVASC 5MG | 06344309 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 36,40 | 15,10 | 21,30 | NORVASC 5MG TAB | 11331059 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 36,45 | 15,10 | 21,35 | NORVASC 5MG TABLETTEN | 19180720 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 36,52 | 15,10 | 21,42 | NORVASC 5MG | 03573908 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 39,22 | 15,10 | 24,12 | NORVASC 5 MG | 12368797 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 39,71 | 15,10 | 24,61 | NORVASC 5MG TABLETTEN B | 07701326 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 41,16 | 15,10 | 26,06 | NORVASC 5MG TABLETTEN | 03553805 | 196 |
+| Amlodipin | 5 | 0,7 | 100 | TABL | 60,36 | 15,10 | 45,26 | NORVASC 5MG | 08646687 | 196 |
+| Amlodipin | 7,5 | 1,1 | 20 | TABL | 13,02 | 13,02 | 0,00 | AMLODIPIN HEXAL 7.5MG TABL | 07018724 | 196 |
+| Amlodipin | 7,5 | 1,1 | 20 | TABL | 13,02 | 13,02 | 0,00 | AMLODIPIN 1A PHARMA7.5MG N | 00889918 | 196 |
+| Amlodipin | 7,5 | 1,1 | 50 | TABL | 14,13 | 14,13 | 0,00 | AMLODIPIN HEXAL 7.5MG TABL | 07018730 | 196 |
+| Amlodipin | 7,5 | 1,1 | 50 | TABL | 14,13 | 14,13 | 0,00 | AMLODIPIN 1A PHARMA7.5MG N | 00889924 | 196 |
+| Amlodipin | 7,5 | 1,1 | 100 | TABL | 15,74 | 15,74 | 0,00 | AMLODIPIN HEXAL 7.5MG TABL | 07018747 | 196 |
+| Amlodipin | 7,5 | 1,1 | 100 | TABL | 15,74 | 15,74 | 0,00 | AMLODIPIN 1A PHARMA7.5MG N | 00889930 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 12,59 | 13,17 | -0,58 | AMLODIPIN BESILAT ABZ 10MG | 04390742 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 12,73 | 13,17 | -0,44 | AMLODIPIN BESIL DEXCEL10MG | 08454516 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 13,05 | 13,17 | -0,12 | AMLODIPIN RATIO 10MG N | 02634536 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 13,08 | 13,17 | -0,09 | AMLODIPIN 1A PHARMA 10MG N | 00889947 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 13,17 | 13,17 | 0,00 | AMLODIPIN WINTHROP 10MG TA | 02146558 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 13,17 | 13,17 | 0,00 | AMLODIPIN FAIR-MED 10MG | 10420536 | 196 |
+| Amlodipin | 10 | 1,5 | 20 | TABL | 13,17 | 13,17 | 0,00 | AMLODIPIN HEXAL 10MG TABL | 07018902 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 13,04 | 14,42 | -1,38 | AMLODIPIN BESILAT ABZ 10MG | 04400245 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 13,04 | 14,42 | -1,38 | AMLODIPIN BESIL DEXCEL10MG | 08454539 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 13,16 | 14,42 | -1,26 | AMLODIPIN HEC PHARM 10MG | 11882641 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 13,93 | 14,42 | -0,49 | AMLODIPIN BESIL STADA 10MG | 11105601 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 14,29 | 14,42 | -0,13 | AMLODIPIN WINTHROP 10MG TA | 02146564 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 14,39 | 14,42 | -0,03 | AMLODIPIN 1A PHARMA 10MG N | 00889976 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 14,42 | 14,42 | 0,00 | AMLODIPIN FAIR-MED 10MG | 10420542 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 14,42 | 14,42 | 0,00 | AMLODIPIN RATIO 10MG N | 02716599 | 196 |
+| Amlodipin | 10 | 1,5 | 50 | TABL | 14,42 | 14,42 | 0,00 | AMLODIPIN HEXAL 10MG TABL | 07018977 | 196 |
+| Amlodipin | 10 | 1,5 | 98 | TABL | 16,20 | 16,20 | 0,00 | AMLODIPIN RATIO 10MG N | 03457349 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 13,58 | 16,27 | -2,69 | AMLODIPIN BESILAT ABZ 10MG | 04400251 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 13,59 | 16,27 | -2,68 | AMLODIPIN BESIL DEXCEL10MG | 08454551 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 13,59 | 16,27 | -2,68 | AMLODIPIN HEC PHARM 10MG | 11882658 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 15,84 | 16,27 | -0,43 | AMLODIPIN VITABALANS 10MG | 11728360 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN HEXAL 10MG TABL | 07018983 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN PUREN 10MG TABL | 17257507 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN BESIL STADA 10MG | 11105618 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN 1A PHARMA 10MG N | 00923360 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN HEXAL 10MG DOSE | 17420545 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN FAIR-MED 10MG | 10420559 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN WINTHROP 10MG TA | 02146587 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN RATIO 10MG N | 02716613 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN(BESILAT) AL 10MG | 11130295 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN AAA 10MG TABL | 02157361 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,27 | 16,27 | 0,00 | AMLODIPIN - CT 10MG N TAB | 07280965 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 16,40 | 16,27 | 0,13 | AMLODIPIN RATIO 10MG N DOS | 19535672 | 197 |
+| Amlodipin | 10 | 1,5 | 100 | TABL | 18,91 | 16,27 | 2,64 | AMLO TAD BESILAT 10MG TABL | 03740306 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 28 | FTBL | 13,13 | 13,13 | 0,00 | LERCANIDIPIN OMNIAPH 10MG | 10042181 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 28 | FTBL | 13,34 | 13,13 | 0,21 | LERCANIDIPIN HCL STADA10MG | 06120685 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 28 | FTBL | 19,65 | 13,13 | 6,52 | CORIFEO | 01316797 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 28 | FTBL | 24,51 | 13,13 | 11,38 | CARMEN 10MG | 01339806 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 30 | FTBL | 13,19 | 13,19 | 0,00 | LERCANIDIPIN ARX 10MG FTA | 18767883 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 30 | FTBL | 23,26 | 13,19 | 10,07 | LERCANIDIPIN PUREN 10MG | 15305828 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 30 | FTBL | 23,26 | 13,19 | 10,07 | LERCANIDIPIN HEUMANN 10MG | 14005892 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 13,76 | 13,76 | 0,00 | LERCANIDIPIN ARX 10MG FTA | 18767908 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 13,76 | 13,76 | 0,00 | LERCANIDIPIN OMNIAPH 10MG | 10042198 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 17,26 | 13,76 | 3,50 | LERCANIDIPIN PUREN 10MG | 11355580 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 17,98 | 13,76 | 4,22 | LERCANIDIPIN HEUMANN 10MG | 05526445 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 17,98 | 13,76 | 4,22 | LERCANIDIPIN-HCL AL 10MG | 01343156 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 17,98 | 13,76 | 4,22 | LERCANIDIPIN HCL STADA10MG | 06120691 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 21,25 | 13,76 | 7,49 | CARMEN 10MG | 01339812 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 50 | FTBL | 22,15 | 13,76 | 8,39 | CORIFEO | 01316805 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 15,10 | 15,10 | 0,00 | LERCANIDIPIN ARX 10MG FTA | 18767914 | 197 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 15,10 | 15,10 | 0,00 | LERCANIDIPIN OMNIAPH 10MG | 10042212 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 15,10 | 15,10 | 0,00 | LERCANIDIPIN-HCL AL 10MG | 01344859 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 18,09 | 15,10 | 2,99 | LERCANIDIPIN HCL STADA10MG | 06120716 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 19,27 | 15,10 | 4,17 | LERCANIDIPIN PUREN 10MG | 11355597 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 21,77 | 15,10 | 6,67 | LERCANIDIPIN HEUMANN 10MG | 05526451 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 30,08 | 15,10 | 14,98 | CARMEN 10MG | 01339835 | 198 |
+| Lercanidipin | 9,44 | 0,7 | 100 | FTBL | 32,00 | 15,10 | 16,90 | CORIFEO | 01316828 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 28 | FTBL | 14,72 | 13,42 | 1,30 | LERCANIDIPIN OMNIAPH 20MG | 10042229 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 28 | FTBL | 15,42 | 13,42 | 2,00 | LERCANIDIPIN HCL STADA20MG | 06120722 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 28 | FTBL | 24,31 | 13,42 | 10,89 | CORIFEO 20MG | 04116981 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 28 | FTBL | 28,76 | 13,42 | 15,34 | CARMEN 20MG | 00544378 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 30 | FTBL | 13,52 | 13,52 | 0,00 | LERCANIDIPIN ARX 20MG FTA | 18767920 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 30 | FTBL | 27,08 | 13,52 | 13,56 | LERCANIDIPIN HEUMANN 20MG | 14005900 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 30 | FTBL | 27,08 | 13,52 | 13,56 | LERCANIDIPIN PUREN 20MG | 15305834 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 50 | FTBL | 14,28 | 14,28 | 0,00 | LERCANIDIPIN ARX 20MG FTA | 18767937 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 50 | FTBL | 17,67 | 14,28 | 3,39 | LERCANIDIPIN OMNIAPH 20MG | 10042235 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 50 | FTBL | 20,81 | 14,28 | 6,53 | LERCANIDIPIN HEUMANN 20MG | 05526474 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 50 | FTBL | 20,83 | 14,28 | 6,55 | LERCANIDIPIN HCL STADA20MG | 06120739 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 50 | FTBL | 22,11 | 14,28 | 7,83 | CARMEN 20MG | 00544438 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 16,03 | 16,03 | 0,00 | LERCANIDIPIN ARX 20MG FTA | 18767943 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 19,67 | 16,03 | 3,64 | LERCANIDIPIN OMNIAPH 20MG | 10042241 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 20,53 | 16,03 | 4,50 | LERCANIDIPIN PUREN 20MG | 11355628 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 24,24 | 16,03 | 8,21 | LERCANIDIPIN HEUMANN 20MG | 05526480 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 24,24 | 16,03 | 8,21 | LERCANIDIPIN-HCL AL 20MG | 01347390 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 24,24 | 16,03 | 8,21 | LERCANIDIPIN HCL STADA20MG | 06120745 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 31,04 | 16,03 | 15,01 | CARMEN 20MG | 00546845 | 198 |
+| Lercanidipin | 18,88 | 1,3 | 100 | FTBL | 38,56 | 16,03 | 22,53 | CORIFEO 20MG | 04117006 | 198 |
+| Nitrendipin | 10 | 0,6 | 20 | FTBL | 12,82 | 12,82 | 0,00 | NITRENDIPIN AL 10 | 00227784 | 198 |
+| Nitrendipin | 10 | 0,6 | 20 | FTBL | 15,32 | 12,82 | 2,50 | NITRENDIPIN ARISTO 10MG | 00366936 | 198 |
+| Nitrendipin | 10 | 0,6 | 30 | TABL | 13,11 | 13,11 | 0,00 | NITRENDIPIN RATIO 10MG TAB | 08699235 | 198 |
+| Nitrendipin | 10 | 0,6 | 50 | TABL | 13,66 | 13,66 | 0,00 | NITRENDIPIN RATIO 10MG TAB | 08699241 | 198 |
+| Nitrendipin | 10 | 0,6 | 50 | FTBL | 13,66 | 13,66 | 0,00 | NITRENDIPIN AL 10 | 00227790 | 198 |
+| Nitrendipin | 10 | 0,6 | 50 | FTBL | 16,16 | 13,66 | 2,50 | NITRENDIPIN ARISTO 10MG | 00366942 | 198 |
+| Nitrendipin | 10 | 0,6 | 100 | TABL | 14,91 | 14,91 | 0,00 | NITRENDIPIN RATIO 10MG TAB | 08699258 | 198 |
+| Nitrendipin | 10 | 0,6 | 100 | FTBL | 14,91 | 14,91 | 0,00 | NITRENDIPIN AL 10 | 00227809 | 199 |
+| Nitrendipin | 10 | 0,6 | 100 | TABL | 14,91 | 14,91 | 0,00 | NITRENDIPIN ABZ 10MG | 01016635 | 199 |
+| Nitrendipin | 10 | 0,6 | 100 | FTBL | 17,41 | 14,91 | 2,50 | NITRENDIPIN ARISTO 10MG | 00366959 | 199 |
+| Nitrendipin | 20 | 1,2 | 20 | FTBL | 13,07 | 13,07 | 0,00 | NITRENDIPIN AL 20 | 00227815 | 199 |
+| Nitrendipin | 20 | 1,2 | 20 | FTBL | 15,57 | 13,07 | 2,50 | NITRENDIPIN ARISTO 20MG | 00366965 | 199 |
+| Nitrendipin | 20 | 1,2 | 30 | TABL | 13,47 | 13,47 | 0,00 | NITRENDIPIN RATIO 20MG TAB | 08699264 | 199 |
+| Nitrendipin | 20 | 1,2 | 50 | TABL | 14,20 | 14,20 | 0,00 | NITRENDIPIN RATIO 20MG TAB | 08699270 | 199 |
+| Nitrendipin | 20 | 1,2 | 50 | FTBL | 14,20 | 14,20 | 0,00 | NITRENDIPIN AL 20 | 00227821 | 199 |
+| Nitrendipin | 20 | 1,2 | 50 | FTBL | 16,70 | 14,20 | 2,50 | NITRENDIPIN ARISTO 20MG | 00366971 | 199 |
+| Nitrendipin | 20 | 1,2 | 100 | TABL | 15,87 | 15,87 | 0,00 | NITRENDIPIN ABZ 20MG | 01016658 | 199 |
+| Nitrendipin | 20 | 1,2 | 100 | FTBL | 15,87 | 15,87 | 0,00 | NITRENDIPIN AL 20 | 00227838 | 199 |
+| Nitrendipin | 20 | 1,2 | 100 | TABL | 15,87 | 15,87 | 0,00 | NITRENDIPIN RATIO 20MG TAB | 08699287 | 199 |
+| Nitrendipin | 20 | 1,2 | 100 | FTBL | 18,37 | 15,87 | 2,50 | NITRENDIPIN ARISTO 20MG | 00366988 | 199 |

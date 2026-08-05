@@ -1,0 +1,272 @@
+[
+  {
+    "index": 0,
+    "text": "BfArM Dienstsitz Köln Home",
+    "href_attribute": "https://www.bfarm.de/DE/Home/_node.html",
+    "resolved_href": "https://www.bfarm.de/DE/Home/_node.html",
+    "title": "Öffnet die BfArM Dienstsitz Köln-Homepage",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 1,
+    "text": "Datenschutz",
+    "href_attribute": "https://www.bfarm.de/DE/Service/Datenschutz/_node.html",
+    "resolved_href": "https://www.bfarm.de/DE/Service/Datenschutz/_node.html",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 2,
+    "text": "Kontakt",
+    "href_attribute": "https://www.bfarm.de/DE/Service/Kontakt/Seite_1/kontakt_node.html",
+    "resolved_href": "https://www.bfarm.de/DE/Service/Kontakt/Seite_1/kontakt_node.html",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 3,
+    "text": "Suche",
+    "href_attribute": "/amguifree/am/search.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/search.xhtml",
+    "title": "Suchoberfläche mit mehreren Optionen und Suchhistorie",
+    "onclick": null,
+    "id": null,
+    "class_name": "selected"
+  },
+  {
+    "index": 4,
+    "text": "Modulauswahl",
+    "href_attribute": "/amguifree/moduleselection.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/moduleselection.xhtml",
+    "title": "Wählen sie eine Arzneimitteldatenbank.",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 5,
+    "text": "Nutzereinstellungen",
+    "href_attribute": "/amguifree/usersettings.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/usersettings.xhtml",
+    "title": "Ändern Sie die Nutzereinstellungen für Sitzungstimeout, Anzahl angezeigter Dokumente etc.",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 6,
+    "text": "Abmelden",
+    "href_attribute": "/amguifree/logout.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/logout.xhtml",
+    "title": "Beenden Sie Ihre Sitzung.",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 7,
+    "text": "Suche",
+    "href_attribute": "/amguifree/am/search.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/search.xhtml",
+    "title": "Suchanfragen erstellen",
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 8,
+    "text": "",
+    "href_attribute": "https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Arzneimittel-recherchieren/AMIce/_node.html#suchergebnis",
+    "resolved_href": "https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Arzneimittel-recherchieren/AMIce/_node.html#suchergebnis",
+    "title": "Öffnet die Hilfeseite in einem neuen Browserfenster",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 9,
+    "text": "",
+    "href_attribute": "javascript:void(window.print())",
+    "resolved_href": "javascript:void(window.print())",
+    "title": "Seite drucken",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 10,
+    "text": "",
+    "href_attribute": "#",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml#",
+    "title": "Trefferzahl im Modul Arzneimittel ausblenden",
+    "onclick": null,
+    "id": null,
+    "class_name": "hide_show"
+  },
+  {
+    "index": 11,
+    "text": "öffnen",
+    "href_attribute": "https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Arzneimittel-recherchieren/AMIce/Datenbankinformation-AMIce-Arzneimittel/_node.html",
+    "resolved_href": "https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Arzneimittel-recherchieren/AMIce/Datenbankinformation-AMIce-Arzneimittel/_node.html",
+    "title": "Datenbank-Informationen, Seite öffnet in neuem Browserfenster.",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 12,
+    "text": "Suchergebnis sortieren",
+    "href_attribute": "/amguifree/am/sortsearchresult.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/sortsearchresult.xhtml",
+    "title": "Suchergebnis sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "button button_result_actions use_busy_box busy_box_search"
+  },
+  {
+    "index": 13,
+    "text": "Arzneimittelbezeichnung",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_NAME_ALL",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_NAME_ALL",
+    "title": "Nach Arzneimittelbezeichnung aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 14,
+    "text": "Darreichungsform",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_PFM.PFM_TERM_NAME_DE",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_PFM.PFM_TERM_NAME_DE",
+    "title": "Nach Darreichungsform aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 15,
+    "text": "Zulassungsinhaber*",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=APPL.PU_NAME",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=APPL.PU_NAME",
+    "title": "Nach Zulassungsinhaber* aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 16,
+    "text": "Eingangsnummer",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_IDENTIFIER",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_IDENTIFIER",
+    "title": "Nach Eingangsnummer aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 17,
+    "text": "Zul.-Nr./Reg.-Nr. (AMG 1976)",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=ZNR",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=ZNR",
+    "title": "Nach Zul.-Nr./Reg.-Nr. (AMG 1976) aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 18,
+    "text": "Version",
+    "href_attribute": "/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_VERSION",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml?sortFieldKey=MPD_VERSION",
+    "title": "Nach Version aufsteigend sortieren",
+    "onclick": null,
+    "id": null,
+    "class_name": "sort_icon use_busy_box busy_box_search"
+  },
+  {
+    "index": 19,
+    "text": "Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 20,
+    "text": "Suspension zum Einnehmen",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 21,
+    "text": "Desitin Arzneimittel GmbH",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 22,
+    "text": "2202372",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 23,
+    "text": "2202372.00.00",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 24,
+    "text": "19.0.2",
+    "href_attribute": "/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/docoutput/jpadocdisplay.xhtml?globalDocId=07E4D235C2C74FF4B3BBEF48EB241969&directdisplay=true&docid=1",
+    "title": null,
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  },
+  {
+    "index": 25,
+    "text": "",
+    "href_attribute": "#main",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/searchresult.xhtml#main",
+    "title": "Zum Seitenanfang",
+    "onclick": null,
+    "id": null,
+    "class_name": null
+  },
+  {
+    "index": 26,
+    "text": "Suche",
+    "href_attribute": "/amguifree/am/search.xhtml",
+    "resolved_href": "https://portal.bfarm.de/amguifree/am/search.xhtml",
+    "title": "Suchanfragen erstellen",
+    "onclick": null,
+    "id": null,
+    "class_name": "use_busy_box busy_box_search"
+  }
+]

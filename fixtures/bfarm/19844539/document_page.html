@@ -1,0 +1,1186 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="de" lang="de" dir="ltr"><head>
+<title>Arzneimittel-Informationssystem</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link href="//portal.dimdi.de/resources/css/set_smartsearch.css" rel="stylesheet" type="text/css" media="all">
+<link href="//portal.dimdi.de/resources/css/set_smartsearch.print.css" rel="stylesheet" type="text/css" media="print">
+<link href="//portal.dimdi.de/resources/css/amgui.css" rel="stylesheet" type="text/css" media="all">
+<link rel="icon" href="//portal.dimdi.de/resources/images/smartsearch_favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="//portal.dimdi.de/resources/images/smartsearch_favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="/amguifree/jslib/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="/amguifree/jslib/jquery.cookie-1.4.1.min.js"></script>
+<script type="text/javascript" src="/amguifree/jslib/base.min.js"></script>
+<script type="text/javascript" src="/amguifree/jslib/jsf.min.js"></script>
+<script type="text/javascript">
+	D.CookiePath='\/amguifree\/';
+	D.Language='de';
+	D.ResourcesUrl='\/\/portal.dimdi.de\/resources';
+	D.Timeout.TimeoutSeconds=570;
+	D.JSF.ContextPath='\/amguifree';
+</script>
+</head>
+
+<body>
+	<div id="header">
+		<div id="header_links">
+	<ul>
+		<li><a href="https://www.bfarm.de/DE/Home/_node.html" title="Öffnet die BfArM Dienstsitz Köln-Homepage" target="_blank"><abbr>BfArM</abbr> Dienstsitz Köln Home</a></li>
+		<li><a href="https://www.bfarm.de/DE/Service/Datenschutz/_node.html" target="_blank">Datenschutz</a></li>
+		<li><a href="https://www.bfarm.de/DE/Service/Kontakt/Seite_1/kontakt_node.html" target="_blank">Kontakt</a></li>
+	</ul>
+		</div>
+	</div>
+
+	<div id="navigation">
+	<ul>
+			<li class="space"><a href="/amguifree/am/search.xhtml" class="selected" title="Suchoberfläche mit mehreren Optionen und Suchhistorie">Suche</a></li>
+			<li class="space"><a href="/amguifree/moduleselection.xhtml" title="Wählen sie eine Arzneimitteldatenbank.">Modulauswahl</a></li>
+			<li></li>
+			<li></li>
+			<li class="space"><a href="/amguifree/usersettings.xhtml" title="Ändern Sie die Nutzereinstellungen für Sitzungstimeout, Anzahl angezeigter Dokumente etc.">Nutzereinstellungen</a></li>
+			<li><a href="/amguifree/logout.xhtml" title="Beenden Sie Ihre Sitzung.">Abmelden</a></li>
+	</ul>
+	</div>
+
+	<div id="main">
+		<div id="shoppingcart">
+		</div>
+		<div id="tabs_top">
+	<ul>
+						<li class="active"><a href="/amguifree/am/search.xhtml" class="use_busy_box busy_box_search" title="Suchanfragen erstellen">Suche</a></li>
+						<li class="active"><a href="/amguifree/am/searchresult.xhtml" class="use_busy_box busy_box_search" title="Ergebnisse einer Suche anzeigen">Suchergebnis</a></li>
+						<li class="selected"><span title="Gefundene Dokumente anzeigen">Dokumentausgabe</span></li>
+						<li class="active"><a href="/amguifree/am/docoutput/changenotifications.xhtml?mpdidentifier=2202372" class="use_busy_box busy_box_search" title="Änderungsanzeigen mit jeweils allen Änderungstatbeständen">Änderungen</a></li>
+						<li class="active"><a href="/amguifree/am/docoutput/additionaldocs.xhtml?mpdidentifier=2202372" class="use_busy_box busy_box_search" title="Zusatzdokumente zu einem Dokument anzeigen">Zusatzdokumente</a></li>
+						<li class="disabled"><span title="Ein Zusatzdokument anzeigen">Zusatzdokumentanzeige</span></li>
+	</ul>
+		</div>
+
+		<div id="frame">
+			<div id="headline">
+				<h2>
+				</h2>
+			</div>
+
+			<div id="button_top">
+	<a href="https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Arzneimittel-recherchieren/AMIce/_node.html#dokumentausgabe" title="Öffnet die Hilfeseite in einem neuen Browserfenster" target="_blank"><img src="//portal.dimdi.de/resources/images/fragezeichen.gif" alt="Öffnet die Hilfeseite in einem neuen Browserfenster"></a>
+	<a href="javascript:void(window.print())" target="_self" title="Seite drucken"><img src="//portal.dimdi.de/resources/images/drucker.gif" alt="Seite drucken"></a>
+			</div>
+
+			<div id="content">
+	<div class="browse">
+	</div>
+
+	<style type="text/css">
+		.subhead {
+			float: right;
+			font-size: 75%;
+			color: black;
+		}
+	</style>
+
+	<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
+	<!-- Link zur EMA bei zentralen Verfahren                                            -->
+	<!-- +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
+
+	<!-- ############################################################################### -->
+	<!-- Dokumentausgabe f&uuml;r die Sichten (Rollen) BLD, MDS und OFF (Gesamte Information) -->
+	<!-- ############################################################################### -->
+
+	<h3>
+		Allgemeine Angaben
+		<span class="subhead">BfArM: AMIce-ÖFF/ Arzneimittel © BfArM</span>
+	</h3>
+	<!-- Start ccJpaGeneralData.xhtml-->
+
+	<table class="document" width="100%" border="1">
+		<tbody>
+			<tr>
+				<th scope="row">Eingangsnummer</th>
+				<td id="Eingangsnummer">2202372</td>
+			</tr>
+			<tr>
+				<th scope="row">Arzneimittelbezeichnung</th>
+				<td id="Arzneimittelname">Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen</td>
+			</tr>
+			<tr>
+				<th scope="row">Anzahl der Wirkstoffe im AM</th>
+				<td>1</td>
+			</tr>
+			<tr>
+				<th scope="row">Berechnete Stärke</th>
+				<td>-</td>
+			</tr>
+			<tr>
+				<th scope="row">Darreichungsform</th>
+				<td>Suspension zum Einnehmen</td>
+			</tr>
+			<tr>
+				<th scope="row">Zielgruppe (Domain)</th>
+				<td>Mensch</td>
+			</tr>
+			<tr>
+			</tr>
+			<tr>
+				<th scope="row">Status der Version</th>
+				<td>CURRENT</td>
+			</tr>
+			<tr>
+				<th scope="row">Hauptversionsnummer</th>
+				<td>19.0.2</td>
+			</tr>
+			<tr>
+				<th scope="row">Regulatorische Aktivität</th>
+				<td>Änderung Typ IAIN</td>
+			</tr>
+			<tr>
+				<th scope="row">Datensatz zuletzt aktualisiert am</th>
+				<td>18.06.2026</td>
+			</tr>
+		</tbody>
+	</table>
+	<!-- Ende ccJpaGeneralData.xhtml-->
+		<a href="#referenceDataPar31bSGBV">Die patientenverständlichen Begriffe gemäß § 31b SGB V (Referenzdaten für Fertigarzneimittel) befinden sich weiter unten im Dokument hinter dem Abschnitt „Zusammensetzung“.</a>
+
+	<!-- Anwendungsgebiete und Indikation/ATC -->
+	<!-- Start ccJpaAreaOfApplication.xhtml-->
+
+	<h3>Anwendungsgebiete</h3>
+	<table class="document" width="100%" border="1">
+		<tbody>
+			<tr>
+				<th scope="row">Anwendungsgebiete</th>
+				<!-- style-tag ist wichtig damit die new lines aus dem field value im html als newlines interpretiert werden -->
+				<td style="white-space: pre-wrap">Dieses Arzneimittel wird angewendet als:
+- Monotherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung, bei Erwachsenen mit neu diagnostizierter Epilepsie (siehe Abschnitt 5.1);
+- Zusatztherapie für die Behandlung von fokalen Anfällen mit oder ohne sekundäre Generalisierung bei Erwachsenen, Jugendlichen und Kindern ab 6 Jahren.
+(Stand: 10.09.2019)</td>
+			</tr>
+		</tbody>
+	</table>
+		<h4>Indikation/ATC</h4>
+			<table class="document" width="100%" border="1">
+				<tbody>
+				<tr>
+					<th scope="row">Indikation/ATC-Code</th>
+					<td>N03AX15</td>
+				</tr>
+				<tr>
+					<th scope="row">Indikation/ATC-Bedeutung</th>
+					<td>Zonisamid</td>
+				</tr>
+				<tr>
+					<th scope="row">Indikation/ATC-Hierarchie</th>
+					<td>NERVENSYSTEM<br>&nbsp;&nbsp;&nbsp;=» ANTIEPILEPTIKA<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=» ANTIEPILEPTIKA<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=» Andere Antiepileptika<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=» Zonisamid
+					</td>
+				</tr>
+				</tbody>
+			</table>
+	<!-- Ende ccJpaAreaOfApplication-->
+
+	<h3>Administrative Daten</h3>
+	<!-- beinhaltet:
+		Verkehrsf&auml;higkeit/Zust&auml;ndigkeit
+		Zulassungsinformationen
+		Chargenpr&uuml;fung im PEIs
+	 -->
+	<!-- Start ccJpaAdministrativeData.xhtml-->
+
+	<h4>Verkehrsfähigkeit, Zuständigkeit</h4>
+	<table class="document" width="100%" border="1">
+		<tbody>
+			<tr>
+				<th scope="row">Verkehrsfähigkeit</th>
+				<td>Ja</td>
+			</tr>
+			<tr>
+				<th scope="row">Zuständigkeit</th>
+				<td>BfArM</td>
+			</tr>
+		</tbody>
+	</table>
+
+	<h4>Zulassungsinformationen</h4>
+	<table class="document" width="100%" border="1">
+		<tbody>
+			<tr>
+				<th scope="row">Zulassungsnummer/ Registrierungsnummer</th>
+				<td>2202372.00.00</td>
+			</tr>
+			<tr>
+				<th scope="row">Datum der Zulassung/Registrierung (Wirksamkeitsdatum)</th>
+				<td>13.09.2019</td>
+			</tr>
+			<tr>
+				<th scope="row">Verfahrenstyp</th>
+				<td>DCP - europäisches dezentrales Verfahren</td>
+			</tr>
+			<tr>
+				<th scope="row">Antragsart</th>
+				<td>Zulassung (DCP) mit Bezugnahme und weiteren Unterlagen (hybrid) gem. §25b (3) AMG i.V.m. Art. 10(3) RL 2001/83</td>
+			</tr>
+			<tr>
+				<th scope="row">Arzneimitteltyp</th>
+				<td>-</td>
+			</tr>
+			<tr>
+				<th scope="row">Status</th>
+				<td>verlängert</td>
+			</tr>
+				<tr>
+					<th scope="row">Datum der Verlängerung (Wirksamkeitsdatum)</th>
+					<td>10.10.2023</td>
+				</tr>
+		</tbody>
+	</table>
+
+	<!-- End ccJpaAdministrativeData.xhtml-->
+        <h4>Ergänzende Zulassungsinformationen</h4>
+            <table class="document" width="100%" border="1">
+                <tbody><tr>
+                    <th scope="row">Stammnummer zur Eingangsnummer</th>
+                    <td>2202372</td>
+                </tr>
+            </tbody></table>
+
+	<h3>Bescheide</h3>
+	<!-- Zulassung -->
+	<!-- Start ccJpaDecisionGroup-->
+	<h4>Zulassung</h4>
+
+	<table class="default" width="100%" border="1">
+		<thead>
+			<tr>
+				<th>Bescheidart</th>
+				<th>Bescheid-<br>datum</th>
+				<th>Dauer<br>der<br>Gültig-<br>keit</th>
+				<th>Datum<br>der<br>Post-<br>zustell-<br>urkunde</th>
+				<th>Bundes-<br>anzeiger-<br>datum</th>
+				<th>Bundes-<br>anzeiger-<br>nummer</th>
+				<th>Regulatorische<br>Aktivität</th>
+			</tr>
+		</thead>
+		<tbody>
+				<tr>
+					<td>Zulassung</td>
+					<td>10.09.2019</td>
+						<td>5 Jahre</td>
+					<td>13.09.2019</td>
+					<td>08.09.2020</td>
+					<td>486</td>
+					<td>-</td>
+				</tr>
+				<tr>
+					<td>Verlängerung</td>
+					<td>10.10.2023</td>
+						<td>Unbefristet</td>
+					<td>10.10.2023</td>
+					<td>-</td>
+					<td>-</td>
+					<td>-</td>
+				</tr>
+		</tbody>
+	</table>
+
+<!-- end ccJpaDecisionGroup-->
+
+	<!-- Begr&uuml;ndung zur letzten Bescheidart -->
+
+	<!-- Bescheidbemerkung -->
+<!-- start ccJpaDecisionGroupNote.xhtml -->
+<!-- end ccJpaDecisionGroupNote.xhtml -->
+
+	<!-- Letzte &Auml;nderungsanzeige/Variation -->
+
+<h4>Letzte Änderungsanzeige/Variation</h4>
+	<table class="default" width="100%" border="1">
+		<thead>
+			<tr>
+				<th>Bescheidart</th>
+				<th>Bescheiddatum/<br>Abschlussdatum</th>
+				<th>Datum der<br>Postzustell-<br>urkunde</th>
+				<th>Bundes-<br>anzeiger-<br>datum</th>
+				<th>Bundes-<br>anzeiger-<br>nummer</th>
+				<th>Regulatorische<br>Aktivität</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Kenntnisnahme (bei Änderungen)</td>
+				<td>03.06.2026</td>
+				<td>-</td>
+				<td>-</td>
+				<td>-</td>
+				<td>Änderung Typ IAIN</td>
+			</tr>
+		</tbody>
+	</table>
+
+    <style type="text/css">
+        .tg {
+            border-collapse: collapse;
+            border-spacing: 0;
+            border-color: #ccc;
+        }
+
+        .tg td {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            padding: 10px 5px;
+            border-style: solid;
+            border-width: 1px;
+            overflow: hidden;
+            word-break: normal;
+            border-color: #ccc;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .tg th {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            font-weight: normal;
+            padding: 10px 5px;
+            border-style: solid;
+            border-width: 1px;
+            overflow: hidden;
+            word-break: normal;
+            border-color: #ccc;
+            color: #333;
+            background-color: #f0f0f0;
+        }
+
+        .tg .tg-0pky {
+            border-color: inherit;
+            text-align: left;
+            vertical-align: top
+        }
+    </style>
+
+    <style type="text/css">
+        .tg {
+            border-collapse: collapse;
+            border-spacing: 0;
+            border-color: #ccc;
+        }
+
+        .tg td {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            padding: 10px 5px;
+            border-style: solid;
+            border-width: 1px;
+            overflow: hidden;
+            word-break: normal;
+            border-color: #ccc;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .tg th {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            font-weight: normal;
+            padding: 10px 5px;
+            border-style: solid;
+            border-width: 1px;
+            overflow: hidden;
+            word-break: normal;
+            border-color: #ccc;
+            color: #333;
+            background-color: #f0f0f0;
+        }
+
+        .tg .tg-0pky {
+            border-color: inherit;
+            text-align: left;
+            vertical-align: top
+        }
+    </style>
+<!-- Start /am/docoutput/jpadocdisplay.xhtml-->
+	<h3>EU-Informationen</h3>
+	
+		<table class="document" width="100%" border="1">
+			<tbody>
+				<tr>
+					<th scope="row">EU-Verfahrensnummer</th>
+					<td>DE/H/5669/001/DC</td>
+				</tr>
+			</tbody>
+		</table>
+
+		<table class="default" width="100%" border="1">
+			<tbody>
+				<tr>
+					<th>EU-Staat</th>
+					<th>EU-Funktion</th>
+					<th>EU-Arzneimittelbezeichnung</th>
+					<th>EU-Zulassungsnummer</th>
+					<th>EU-Zulassungsdatum</th>
+				</tr>
+					<tr>
+						<td>Deutschland</td>
+						<td>RMS</td>
+						<td>-</td>
+						<td>-</td>
+						<td>-</td>
+					</tr>
+			</tbody>
+		</table>
+   <!-- End /am/docoutput/jpadocdisplay.xhtml-->
+
+	<!-- Pharmazeutische Unternehmer -->
+<!--start ccJpaManufactureInformation.xhtml-->
+        <h3>Pharmazeutische Unternehmer</h3>
+            <h4>Zulassungsinhaber*</h4>
+<!--start ccJpaManufactureInformationAddress.xhtml-->
+            <table class="document" width="100%" border="1">
+                <tbody><tr>
+                    <th>PU-Nummer</th>
+                    <td>3000816</td>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <td>Desitin Arzneimittel GmbH</td>
+                </tr>
+                <tr>
+                    <th>Straße Hausnummer</th>
+                    <td>Weg beim Jäger 214</td>
+                </tr>
+                <tr>
+                    <th>PLZ Ort</th>
+                    <td>22335 Hamburg</td>
+                </tr>
+                    <tr>
+                        <th>Regierungsbezirk</th>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <th>Bundesland</th>
+                        <td>Hamburg</td>
+                    </tr>
+                <tr>
+                    <th>Land</th>
+                    <td>Deutschland</td>
+                </tr>
+            </tbody></table>
+
+<!--end ccJpaManufactureInformationAddress.xhtml-->
+            <h4>Hersteller Endfreigabe</h4>
+<!--start ccJpaManufactureInformationAddress.xhtml-->
+            <table class="document" width="100%" border="1">
+                <tbody><tr>
+                    <th>PU-Nummer</th>
+                    <td>3000816</td>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <td>Desitin Arzneimittel GmbH</td>
+                </tr>
+                <tr>
+                    <th>Straße Hausnummer</th>
+                    <td>Weg beim Jäger 214</td>
+                </tr>
+                <tr>
+                    <th>PLZ Ort</th>
+                    <td>22335 Hamburg</td>
+                </tr>
+                    <tr>
+                        <th>Regierungsbezirk</th>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <th>Bundesland</th>
+                        <td>Hamburg</td>
+                    </tr>
+                <tr>
+                    <th>Land</th>
+                    <td>Deutschland</td>
+                </tr>
+            </tbody></table>
+
+<!--end ccJpaManufactureInformationAddress.xhtml-->
+            <h4>Wirkstoffherstellung</h4>
+<!--start ccJpaManufactureInformationAddress.xhtml-->
+            <table class="document" width="100%" border="1">
+                <tbody><tr>
+                    <th>PU-Nummer</th>
+                    <td>8102792</td>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <td>Hetero Labs Limited (BS 1)</td>
+                </tr>
+                <tr>
+                    <th>Straße Hausnummer</th>
+                    <td>Unit-I, Survey No. 10, I.D.A. -</td>
+                </tr>
+                <tr>
+                    <th>PLZ Ort</th>
+                    <td>502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA</td>
+                </tr>
+                <tr>
+                    <th>Land</th>
+                    <td>Indien</td>
+                </tr>
+            </tbody></table>
+
+<!--end ccJpaManufactureInformationAddress.xhtml-->* Unter Zulassungsinhaber sind auch Inhaber einer Registrierung und Parallelvertreiber von zentralen Zulassungen (ggf. noch weitere) subsumiert.
+
+<!--end ccJpaManufactureInformation.xhtml-->
+
+	<!-- Zusammensetzung -->
+    <h3>Zusammensetzung</h3>
+        <table class="document" width="100%" border="1">
+            <tbody><tr>
+                <th scope="row">Anzahl der Teile (Pharmazeutische Produkte, PPT)</th>
+                <td>1</td>
+            </tr>
+        </tbody></table>
+        <table class="pharmaceuticalProductTable document" width="100%" border="1">
+            <caption class="firstheader">Teil 1 - Suspension zum Einnehmen</caption>
+            <tbody><tr>
+                <th scope="row">Laufende Nummer des PPT</th>
+                <td>1</td>
+            </tr>
+            <tr>
+                <th scope="row">Reihenfolge des PPT</th>
+                <td>1</td>
+            </tr>
+            <tr>
+                <th scope="row">Name</th>
+                <td>-</td>
+            </tr>
+            <tr>
+                <th scope="row">Darreichungsform des PPT</th>
+                <td>Suspension zum Einnehmen</td>
+            </tr>
+                <tr>
+                    <th scope="row">Anwendungsart</th>
+                    <td>zum Einnehmen</td>
+                </tr>
+
+            <tr>
+                <th scope="row" class="unitOfMeasure">Mengenangabe Bezugsmenge</th>
+                <td>1 Milliliter</td>
+            </tr>
+            <tr>
+                <th scope="row">Anzahl der Wirkstoffe im PPT
+                </th>
+                <td>1</td>
+            </tr>
+        </tbody></table>
+
+        <span style="font-weight:bold">Wirkstoffe</span>
+        <table class="ingredientTable default" border="1" width="100%">
+<thead>
+<tr>
+<th scope="col">ASK-Nr.</th>
+<th scope="col">Stoffname</th>
+<th scope="col">Potenz</th>
+<th scope="col">Mengen-<br>operator</th>
+<th scope="col">Stoffmenge</th>
+<th scope="col">Stoffmenge<br>maximal</th>
+<th scope="col">Maßeinheit</th>
+<th scope="col">Bemerkung</th>
+<th scope="col">Nr.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>23052</td>
+<td>Zonisamid</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>20</td>
+<td>-</td>
+<td>Milligramm</td>
+<td>-</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+
+
+        <span style="font-weight:bold">Hilfsstoffe</span>
+        <table class="ingredientTable default" border="1" width="100%">
+<thead>
+<tr>
+<th scope="col">ASK-Nr.</th>
+<th scope="col">Stoffname</th>
+<th scope="col">Potenz</th>
+<th scope="col">Mengen-<br>operator</th>
+<th scope="col">Stoffmenge</th>
+<th scope="col">Stoffmenge<br>maximal</th>
+<th scope="col">Maßeinheit</th>
+<th scope="col">Bemerkung</th>
+<th scope="col">Nr.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01730</td>
+<td>Natriummethyl-4-hydroxybenzoat (Ph.Eur.)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>2</td>
+</tr>
+<tr>
+<td>01420</td>
+<td>Natriumpropyl-4-hydroxybenzoat (Ph.Eur.)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>3</td>
+</tr>
+<tr>
+<td>30526</td>
+<td>Sucralose</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>4</td>
+</tr>
+<tr>
+<td>02585</td>
+<td>Docusat-Natrium</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>5</td>
+</tr>
+<tr>
+<td>10877</td>
+<td>Xanthangummi</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>6</td>
+</tr>
+<tr>
+<td>00213</td>
+<td>Natriumdihydrogenphosphat-Dihydrat</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>7</td>
+</tr>
+<tr>
+<td>01878</td>
+<td>Kaliummonohydrogenphosphat (Ph.Eur.)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>8</td>
+</tr>
+<tr>
+<td>32341</td>
+<td>Erdbeer-Aroma, natürlich, Pulver, SC 611929, International Flavors &amp; Fragrances (IFF)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>9</td>
+</tr>
+<tr>
+<td>12836</td>
+<td>Phosphorsäure 85%</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>10</td>
+</tr>
+<tr>
+<td>00341</td>
+<td>Gereinigtes Wasser</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>11</td>
+</tr>
+<tr>
+<td>30102</td>
+<td>Aroma zur Maskierung, natürlich, Pulver, SC 202039, International Flavors &amp; Fragrances (IFF)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>12</td>
+</tr>
+<tr>
+<td>32701</td>
+<td>Süßeverfeinerungs-Aroma, Pulver, natürlich, SN 968713, International Flavors &amp; Fragrances (IFF)</td>
+<td>-</td>
+<td><span class="quantityOperator">n/a</span></td>
+<td>-</td>
+<td>-</td>
+<td>n/a</td>
+<td>-</td>
+<td>13</td>
+</tr>
+</tbody>
+</table>
+
+
+	<!-- Referenzdaten -->
+
+	<p id="referenceDataPar31bSGBV"></p>
+		<h3>Patientenverständliche Begriffe gemäß § 31b SGB V (Referenzdaten für Fertigarzneimittel)</h3>
+			<table class="pharmaceuticalProductTable document" width="100%" border="1">
+				<tbody><tr>
+					<th scope="row">Darreichungsform</th>
+					<td>Schüttellösung</td>
+				</tr>
+				<tr>
+					<th scope="row">Darreichungsform, verkürzt</th>
+					<td>Mixtur</td>
+				</tr>
+			</tbody></table>
+
+        <span style="font-weight:bold"></span>
+        <table class="ingredientTable default" border="1" width="100%">
+<thead>
+<tr>
+<th scope="col">Wirkstoffbezeichnung</th>
+<th scope="col">Wirkstärke</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zonisamid</td>
+<td>20 mg/ml</td>
+</tr>
+</tbody>
+</table>
+
+		<h3>Pharmazentralnummern</h3>
+		<table class="document" width="100%" border="1">
+			<tbody><tr>
+				<th scope="row">Pharmazentralnummern (PZN)</th>
+	            <td>15785805, 19844539, 15432171</td>
+			</tr>
+		</tbody></table>
+    <!--start ccJpaPackages.xhtml-->
+		<h3>Packungsgrößen-Gruppe/Verkaufsabgrenzung</h3>
+			<table class="document" width="100%" border="1">
+				<tbody><tr>
+					<th><b>Packungsgrößen-ID</b></th>
+					<td><b>2202372_1</b></td>
+				</tr>
+				<tr>
+					<th>Packungsgröße</th>
+					<td>Originalpackung 250 ml</td>
+				</tr>
+				<tr>
+					<th>Äußere Behältnisse</th>
+					<td>1 x Faltschachtel</td>
+				</tr>
+				<tr>
+					<th>Innere Behältnisse</th>
+					<td>1 x 250 Milliliter,  Flasche, Braunglas</td>
+				</tr>
+				<tr>
+					<th>Verschluss</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th>Beigefügtes Medizinprodukt</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th>Verkaufsabgrenzung</th>
+					<td>verschreibungspflichtig</td>
+				</tr>
+				<tr>
+					<th>Rechtsgrundlage für Vertrieb</th>
+					<td>verschreibungspflichtig gemäß § 48(1),(2)2 AMG</td>
+				</tr>
+				<tr>
+					<th>Dauer der Haltbarkeit der Packung</th>
+					<td>3 Jahr(e)</td>
+				</tr>
+				<tr>
+					<th>Art der Dauer der Haltbarkeit</th>
+					<td>Originalverschlossene Packung</td>
+				</tr>
+				<tr>
+					<th>Lagerungs- bzw. Transportbedingungen</th>
+					<td>Lagerung: In Originalverpackung aufbewahren</td>
+				</tr>
+				<tr>
+					<th>Besonderheiten</th>
+					<td>-</td>
+				</tr>
+			</tbody></table>
+			<table class="document" width="100%" border="1">
+				<tbody><tr>
+					<th><b>Packungsgrößen-ID</b></th>
+					<td><b>2202372_2</b></td>
+				</tr>
+				<tr>
+					<th>Packungsgröße</th>
+					<td>Originalpackung 500 ml</td>
+				</tr>
+				<tr>
+					<th>Äußere Behältnisse</th>
+					<td>1 x Faltschachtel</td>
+				</tr>
+				<tr>
+					<th>Innere Behältnisse</th>
+					<td>2 x 250 Milliliter,  Flasche, Braunglas</td>
+				</tr>
+				<tr>
+					<th>Verschluss</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th>Beigefügtes Medizinprodukt</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th>Verkaufsabgrenzung</th>
+					<td>verschreibungspflichtig</td>
+				</tr>
+				<tr>
+					<th>Rechtsgrundlage für Vertrieb</th>
+					<td>verschreibungspflichtig gemäß § 48(1),(2)2 AMG</td>
+				</tr>
+				<tr>
+					<th>Dauer der Haltbarkeit der Packung</th>
+					<td>3 Jahr(e)</td>
+				</tr>
+				<tr>
+					<th>Art der Dauer der Haltbarkeit</th>
+					<td>Originalverschlossene Packung</td>
+				</tr>
+				<tr>
+					<th>Lagerungs- bzw. Transportbedingungen</th>
+					<td>Lagerung: In Originalverpackung aufbewahren</td>
+				</tr>
+				<tr>
+					<th>Besonderheiten</th>
+					<td>-</td>
+				</tr>
+			</tbody></table>
+    <!--end ccJpaPackages.xhtml-->
+        <h3>Arzneimittel-Klassifikationen</h3><table class="default" frame="box" rules="all" width="100%">
+<tbody>
+<tr>
+<td>SiMerk--Rx-J: Sicherheitsmerkmal Pflicht - Verschreibungspflichtiges Arzneimittel (Rx), das die Sicherheitsmerkmale nach Artikel 54 Buchstabe o der Richtlinie 2001/83/EG und der Delegierten VO (EU) 2016/161 tragen muss</td>
+</tr>
+</tbody>
+</table>
+
+	<!-- Start ccJpaRiskAssessmentProcedure -->
+		<h3>Risikoverfahren/Pharmakovigilanz</h3>
+			<table class="document" width="100%" border="1">
+				<caption>Pharmakovigilanzverfahren</caption>
+				<tbody><tr>
+					<th scope="row"><span style="font-weight: bold">Stufenplannummer oder PSUR-Datenbank-Nummer (national)</span></th>
+					<td><span style="font-weight: bold">EMEA-H-C-PSUSA-00003152-202003</span></td>
+				</tr>
+				<tr>
+					<th scope="row"><span style="font-weight: bold">Bezeichnung des Risikoverfahrens</span></th>
+					<td><span style="font-weight: bold">AM mit Wirkstoff Zonisamid</span></td>
+				</tr>
+				<tr>
+					<th scope="row">Art des Risikoverfahrens</th>
+					<td>PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)</td>
+				</tr>
+				<tr>
+					<th scope="row">(Europäische) PhVig-Verfahrensnummer</th>
+					<td>EMEA-H-C-PSUSA-00003152-202003</td>
+				</tr>
+				<tr>
+					<th scope="row">Risikobeschreibung</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th scope="row">Abschließendes Ergebnis</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th scope="row">Abschlussdatum</th>
+					<td>-</td>
+				</tr>
+				<tr>
+						<td colspan="2">
+							<table class="document" width="100%" border="1">
+								<caption>Entscheidung(en)</caption>
+									<tbody><tr>
+										<th scope="row">Datum des Beschlusses der Maßnahme</th>
+										<td>07.02.2021</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>2</td>
+									</tr>
+									<tr>
+										<th scope="row">Gremium</th>
+										<td>n/a
+										</td>
+									</tr>
+									<tr>
+										<th scope="row">Nummer des Beschlusses der Maßnahme</th>
+										<td>-</td>
+									</tr>
+									<tr>
+										<th scope="row">Datum des Beschlusses der Maßnahme</th>
+										<td>04.02.2021</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>1</td>
+									</tr>
+									<tr>
+										<th scope="row">Gremium</th>
+										<td>n/a
+										</td>
+									</tr>
+									<tr>
+										<th scope="row">Nummer des Beschlusses der Maßnahme</th>
+										<td>-</td>
+									</tr>
+							</tbody></table>
+						</td>
+				</tr>
+				<tr>
+						<td colspan="2">
+							<table class="document" width="100%" border="1">
+								<caption>Maßnahme(n)</caption>
+									<tbody><tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>2</td>
+									</tr>
+									<tr>
+										<th scope="row">Start der Maßnahme
+										</th>
+										<td>07.02.2021</td>
+									</tr>
+									<tr>
+										<th scope="row">Art der Maßnahme
+										</th>
+										<td>n/a</td>
+									</tr>
+									<tr>
+										<th scope="row">Ende der Maßnahme
+										</th>
+										<td>-</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>1</td>
+									</tr>
+									<tr>
+										<th scope="row">Start der Maßnahme
+										</th>
+										<td>04.02.2021</td>
+									</tr>
+									<tr>
+										<th scope="row">Art der Maßnahme
+										</th>
+										<td>n/a</td>
+									</tr>
+									<tr>
+										<th scope="row">Ende der Maßnahme
+										</th>
+										<td>-</td>
+									</tr>
+							</tbody></table>
+						</td>
+				</tr>
+			</tbody></table>
+			<table class="document" width="100%" border="1">
+				<caption>Pharmakovigilanzverfahren</caption>
+				<tbody><tr>
+					<th scope="row"><span style="font-weight: bold">Stufenplannummer oder PSUR-Datenbank-Nummer (national)</span></th>
+					<td><span style="font-weight: bold">EMEA-H-C-PSUSA-00003152-202203</span></td>
+				</tr>
+				<tr>
+					<th scope="row"><span style="font-weight: bold">Bezeichnung des Risikoverfahrens</span></th>
+					<td><span style="font-weight: bold">AM mit Wirkstoff Zonisamid</span></td>
+				</tr>
+				<tr>
+					<th scope="row">Art des Risikoverfahrens</th>
+					<td>PSUSA - Risikobewertungsverfahren nach Art. 107e) bis g) der Richtlinie 2001/83/EG)</td>
+				</tr>
+				<tr>
+					<th scope="row">(Europäische) PhVig-Verfahrensnummer</th>
+					<td>EMEA-H-C-PSUSA-00003152-202203</td>
+				</tr>
+				<tr>
+					<th scope="row">Risikobeschreibung</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th scope="row">Abschließendes Ergebnis</th>
+					<td>-</td>
+				</tr>
+				<tr>
+					<th scope="row">Abschlussdatum</th>
+					<td>-</td>
+				</tr>
+				<tr>
+						<td colspan="2">
+							<table class="document" width="100%" border="1">
+								<caption>Entscheidung(en)</caption>
+									<tbody><tr>
+										<th scope="row">Datum des Beschlusses der Maßnahme</th>
+										<td>21.03.2023</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>2</td>
+									</tr>
+									<tr>
+										<th scope="row">Gremium</th>
+										<td>n/a
+										</td>
+									</tr>
+									<tr>
+										<th scope="row">Nummer des Beschlusses der Maßnahme</th>
+										<td>-</td>
+									</tr>
+									<tr>
+										<th scope="row">Datum des Beschlusses der Maßnahme</th>
+										<td>23.02.2023</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>1</td>
+									</tr>
+									<tr>
+										<th scope="row">Gremium</th>
+										<td>n/a
+										</td>
+									</tr>
+									<tr>
+										<th scope="row">Nummer des Beschlusses der Maßnahme</th>
+										<td>-</td>
+									</tr>
+							</tbody></table>
+						</td>
+				</tr>
+				<tr>
+						<td colspan="2">
+							<table class="document" width="100%" border="1">
+								<caption>Maßnahme(n)</caption>
+									<tbody><tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>1</td>
+									</tr>
+									<tr>
+										<th scope="row">Start der Maßnahme
+										</th>
+										<td>23.02.2023</td>
+									</tr>
+									<tr>
+										<th scope="row">Art der Maßnahme
+										</th>
+										<td>n/a</td>
+									</tr>
+									<tr>
+										<th scope="row">Ende der Maßnahme
+										</th>
+										<td>-</td>
+									</tr>
+									<tr>
+										<th scope="row">Laufende Nummer</th>
+										<td>2</td>
+									</tr>
+									<tr>
+										<th scope="row">Start der Maßnahme
+										</th>
+										<td>21.03.2023</td>
+									</tr>
+									<tr>
+										<th scope="row">Art der Maßnahme
+										</th>
+										<td>n/a</td>
+									</tr>
+									<tr>
+										<th scope="row">Ende der Maßnahme
+										</th>
+										<td>-</td>
+									</tr>
+							</tbody></table>
+						</td>
+				</tr>
+			</tbody></table>
+		<!-- End ccJpaRiskAssessmentProcedure -->
+	<!-- ccJpaSunsetClauseMessages-->
+
+   <!-- End ccJpaSunsetClauseMessages -->
+
+	<!-- AM-Namen historisch -->
+
+<!-- ccJpaHistoricalNames-->
+		<h3>Arzneimittelbezeichnung historisch</h3>
+		<table class="default" width="100%" rules="all" frame="box">
+			<thead>
+			<tr>
+				<th>Historische Arzneimittelbezeichnung</th>
+				<th>Gültig ab</th>
+			</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>Zonisamid Desitin 20 mg/ml Suspension zum Einnehmen</td>
+					<td>27.03.2025</td>
+				</tr>
+			</tbody>
+		</table>
+   <!-- End ccJpaHistoricalNames -->
+	<div class="browse">
+	</div>
+			</div>
+
+			<div id="button_bottom">
+	<a href="#main" title="Zum Seitenanfang"><img src="//portal.dimdi.de/resources/images/pfeil_doppel_hoch.gif" alt="Zum Seitenanfang"></a>
+			</div>
+		</div>
+
+		<div id="tabs_bottom">
+	<ul>
+						<li class="active"><a href="/amguifree/am/search.xhtml" class="use_busy_box busy_box_search" title="Suchanfragen erstellen">Suche</a></li>
+						<li class="active"><a href="/amguifree/am/searchresult.xhtml" class="use_busy_box busy_box_search" title="Ergebnisse einer Suche anzeigen">Suchergebnis</a></li>
+						<li class="selected"><span title="Gefundene Dokumente anzeigen">Dokumentausgabe</span></li>
+						<li class="active"><a href="/amguifree/am/docoutput/changenotifications.xhtml?mpdidentifier=2202372" class="use_busy_box busy_box_search" title="Änderungsanzeigen mit jeweils allen Änderungstatbeständen">Änderungen</a></li>
+						<li class="active"><a href="/amguifree/am/docoutput/additionaldocs.xhtml?mpdidentifier=2202372" class="use_busy_box busy_box_search" title="Zusatzdokumente zu einem Dokument anzeigen">Zusatzdokumente</a></li>
+						<li class="disabled"><span title="Ein Zusatzdokument anzeigen">Zusatzdokumentanzeige</span></li>
+	</ul>
+		</div>
+	</div>
+
+	</body></html>

@@ -1,0 +1,225 @@
+# H1-Antagonisten, Gruppe 5A
+
+**Stufe:** 3  
+**Stand:** 01.07.2026  
+**Pack-level records:** 216  
+**Source PDF pages:** 388–394
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Desloratadin | 5 | 1 | 20 | FTBL | 17,96 | 19,24 | -1,28 | AERIUS 5MG FILMTABLETTEN | 03812106 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,00 | 19,24 | -1,24 | AERIUS 5MG FILMTABLETTEN | 05124480 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,04 | 19,24 | -1,20 | AERIUS 5MG | 03932879 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,16 | 19,24 | -1,08 | AERIUS 5MG FILMTABLETTEN | 04034154 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,16 | 19,24 | -1,08 | AERIUS 5MG FILMTABLETTEN | 03379017 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,16 | 19,24 | -1,08 | DESLORATADIN 1A PHAR 5MG | 09693246 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,20 | 19,24 | -1,04 | AERIUS 5MG FILMTABLETTEN | 11103275 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 18,83 | 19,24 | -0,41 | DESLORATADIN ABZ 5 MG FTA | 09714741 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 19,05 | 19,24 | -0,19 | DASSELTA 5MG | 09884532 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 19,24 | 19,24 | 0,00 | AERIUS 5MG FILMTABLETTEN | 01540164 | 388 |
+| Desloratadin | 5 | 1 | 20 | FTBL | 19,24 | 19,24 | 0,00 | DASSELTA 5MG | 09435165 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,28 | 30,25 | -8,97 | DASSELTA 5MG FILMTABLETTEN | 19216085 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,28 | 30,25 | -8,97 | AERIUS 5MG FILMTABLETTEN | 03812744 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,28 | 30,25 | -8,97 | DASSELTA 5MG | 09884549 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,28 | 30,25 | -8,97 | DASSELTA 5MG | 10061793 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,28 | 30,25 | -8,97 | DASSELTA 5MG | 09691997 | 388 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,62 | 30,25 | -8,63 | AERIUS 5MG FILMTABLETTEN | 03379023 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 21,62 | 30,25 | -8,63 | DASSELTA 5MG | 10543753 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 22,98 | 30,25 | -7,27 | AERIUS 5MG FILMTABLETTEN | 03417663 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 23,09 | 30,25 | -7,16 | AERIUS 5MG FILMTABLETTEN | 11030056 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 23,22 | 30,25 | -7,03 | AERIUS 5MG | 03932885 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 23,32 | 30,25 | -6,93 | AERIUS 5MG FILMTABLETTEN | 05124528 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 24,10 | 30,25 | -6,15 | AERIUS 5MG FILMTABLETTEN | 04034160 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 29,56 | 30,25 | -0,69 | DESLORATADIN ABZ 5 MG FTA | 09714758 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 29,77 | 30,25 | -0,48 | AERIUS 5MG FILMTABLETTEN | 15634147 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 30,24 | 30,25 | -0,01 | AERIUS 5MG FILMTABLETTEN | 11103281 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 30,25 | 30,25 | 0,00 | DESLORATADIN 1A PHAR 5MG | 09693252 | 389 |
+| Desloratadin | 5 | 1 | 50 | FTBL | 30,25 | 30,25 | 0,00 | DASSELTA 5MG | 09435171 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,35 | 48,89 | -23,54 | DASSELTA 5MG | 09884555 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,36 | 48,89 | -23,53 | DESLORATADIN ACTAVIS 5 MG | 15785917 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,37 | 48,89 | -23,52 | DASSELTA 5MG FILMTABLETTEN | 19985843 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,38 | 48,89 | -23,51 | DASSELTA 5MG | 10061818 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,49 | 48,89 | -23,40 | DESLORATADIN ACTAVIS 5MG | 16889932 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,49 | 48,89 | -23,40 | DESLORATADIN ACTAVIS 5MG | 16785374 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,61 | 48,89 | -23,28 | DESLORATADIN ACTAVIS 5MG | 20312196 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,74 | 48,89 | -23,15 | DASSELTA 5MG | 09692005 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,74 | 48,89 | -23,15 | DESLORATADIN ACTAVIS 5MG | 17522317 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 25,83 | 48,89 | -23,06 | DASSELTA 5MG | 10543782 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 26,22 | 48,89 | -22,67 | DASSELTA 5MG FTA | 17881855 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 29,46 | 48,89 | -19,43 | AERIUS 5MG FILMTABLETTEN | 16124000 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 29,46 | 48,89 | -19,43 | AERIUS 5MG FILMTABLETTEN | 03812796 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 29,46 | 48,89 | -19,43 | AERIUS 5MG FILMTABLETTEN | 20124508 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 29,48 | 48,89 | -19,41 | AERIUS 5MG FILMTABLETTEN | 16850166 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 29,54 | 48,89 | -19,35 | AERIUS 5MG FILMTABLETTEN | 03379046 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 33,13 | 48,89 | -15,76 | AERIUS 5MG FILMTABLETTEN | 05124534 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 33,70 | 48,89 | -15,19 | AERIUS 5MG | 03418929 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 33,86 | 48,89 | -15,03 | AERIUS 5MG | 03932951 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 34,09 | 48,89 | -14,80 | AERIUS 5MG FILMTABLETTEN | 09480852 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 35,05 | 48,89 | -13,84 | AERIUS 5MG FILMTABLETTEN | 04034177 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 38,52 | 48,89 | -10,37 | AERIUS 5MG FILMTABLETTEN | 11030062 | 389 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 39,08 | 48,89 | -9,81 | AERIUS 5MG FILMTABLETTEN | 11103298 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 39,10 | 48,89 | -9,79 | AERIUS 5MG | 11080485 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 45,78 | 48,89 | -3,11 | DESLORATADIN ACTAVIS 5MG | 11885585 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 45,98 | 48,89 | -2,91 | DESLORATADIN 1A PHAR 5MG | 09693269 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 47,48 | 48,89 | -1,41 | AERIUS 5 MG FILMTABLETTEN | 15634176 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 47,55 | 48,89 | -1,34 | DESLORATADIN ABZ 5 MG FTA | 09714764 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 47,64 | 48,89 | -1,25 | DASSELTA 5MG | 09435188 | 390 |
+| Desloratadin | 5 | 1 | 100 | FTBL | 48,89 | 48,89 | 0,00 | AERIUS 5MG FILMTABLETTEN | 01540187 | 390 |
+| Ebastin | 10 | 0,7 | 20 | STABL | 17,11 | 18,10 | -0,99 | EBASTIN MICRO LABS10MG ODT | 16824559 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,27 | 18,10 | -0,83 | EBASTIN MICRO LABS 10MG | 16568530 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,28 | 18,10 | -0,82 | EBASTEL 10MG FILMTABLETTEN | 00027140 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,28 | 18,10 | -0,82 | EBASTEL10MG FILMTABLETTEN | 15255651 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,28 | 18,10 | -0,82 | EBASTIN ARISTO 10MG FILMTA | 05746603 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,33 | 18,10 | -0,77 | EBASTEL 10MG B | 09284186 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,60 | 18,10 | -0,50 | EBASTEL 10MG | 07275705 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,60 | 18,10 | -0,50 | EBASTEL 10MG | 04260270 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 17,68 | 18,10 | -0,42 | EBASTEL 10MG | 09477057 | 390 |
+| Ebastin | 10 | 0,7 | 20 | STABL | 18,09 | 18,10 | -0,01 | EBASTIN ARISTO 10MG | 10114124 | 390 |
+| Ebastin | 10 | 0,7 | 20 | FTBL | 18,10 | 18,10 | 0,00 | EBASTEL 10MG FILMTABLETTE | 02249620 | 390 |
+| Ebastin | 10 | 0,7 | 30 | STABL | 21,18 | 21,18 | 0,00 | EBASTIN ARISTO 10MG SMT | 20272717 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,36 | 27,38 | -3,02 | EBASTEL 10MG | 07275711 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,36 | 27,38 | -3,02 | EBASTEL10MG FILMTABLETTEN | 15255668 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,51 | 27,38 | -2,87 | EBASTIN MICRO LABS 10MG | 16568547 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,53 | 27,38 | -2,85 | EBASTEL 10MG FILMTABLETTEN | 00027157 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,54 | 27,38 | -2,84 | EBASTEL 10MG | 10944564 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,68 | 27,38 | -2,70 | EBASTIN ARISTO 10MG FILMTA | 05746626 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 24,68 | 27,38 | -2,70 | EBASTEL 10MG | 04260287 | 390 |
+| Ebastin | 10 | 0,7 | 50 | STABL | 24,69 | 27,38 | -2,69 | EBASTIN MICRO LABS10MG ODT | 16824588 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 25,92 | 27,38 | -1,46 | EBASTEL 10MG B | 09284200 | 390 |
+| Ebastin | 10 | 0,7 | 50 | STABL | 27,37 | 27,38 | -0,01 | EBASTIN ARISTO 10MG | 10114130 | 390 |
+| Ebastin | 10 | 0,7 | 50 | FTBL | 27,38 | 27,38 | 0,00 | EBASTEL 10MG FILMTABLETTE | 02249637 | 390 |
+| Ebastin | 10 | 0,7 | 60 | STABL | 30,50 | 30,50 | 0,00 | EBASTIN ARISTO 10MG SMT | 20272775 | 390 |
+| Ebastin | 10 | 0,7 | 90 | STABL | 39,91 | 39,91 | 0,00 | EBASTIN ARISTO 10MG SMT | 20272752 | 390 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,26 | 43,07 | -5,81 | EBASTEL10MG FILMTABLETTEN | 15255645 | 390 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,26 | 43,07 | -5,81 | EBASTEL 10MG | 07275728 | 391 |
+| Ebastin | 10 | 0,7 | 100 | STABL | 37,34 | 43,07 | -5,73 | EBASTIN MICRO LABS10MG ODT | 16824594 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,83 | 43,07 | -5,24 | EBASTEL 10MG FILMTABLETTEN | 02950869 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,83 | 43,07 | -5,24 | EBASTEL 10MG | 09477063 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,83 | 43,07 | -5,24 | EBASTEL 10MG | 04260293 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,84 | 43,07 | -5,23 | EBASTIN ARISTO 10MG FILMTA | 05746632 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 37,84 | 43,07 | -5,23 | EBASTIN MICRO LABS 10MG | 16568553 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 38,50 | 43,07 | -4,57 | EBASTEL 10MG | 10944570 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 39,03 | 43,07 | -4,04 | EBASTEL 10MG B | 09284217 | 391 |
+| Ebastin | 10 | 0,7 | 100 | STABL | 43,05 | 43,07 | -0,02 | EBASTIN ARISTO 10MG | 10114147 | 391 |
+| Ebastin | 10 | 0,7 | 100 | FTBL | 43,07 | 43,07 | 0,00 | EBASTEL 10MG FILMTABLETTE | 02249643 | 391 |
+| Ebastin | 20 | 1,3 | 20 | FTBL | 20,16 | 20,19 | -0,03 | EBASTIN MICRO LABS 20MG | 16568576 | 391 |
+| Ebastin | 20 | 1,3 | 20 | STABL | 20,16 | 20,19 | -0,03 | EBASTIN ARISTO 20MG | 10114153 | 391 |
+| Ebastin | 20 | 1,3 | 20 | FTBL | 20,17 | 20,19 | -0,02 | EBASTIN ARISTO 20MG FILMTA | 05746649 | 391 |
+| Ebastin | 20 | 1,3 | 20 | FTBL | 20,19 | 20,19 | 0,00 | EBASTEL 20MG FILMTABLETTE | 02748955 | 391 |
+| Ebastin | 20 | 1,3 | 30 | STABL | 24,35 | 24,35 | 0,00 | EBASTIN ARISTO 20MG SMT | 20272723 | 391 |
+| Ebastin | 20 | 1,3 | 50 | STABL | 32,67 | 32,70 | -0,03 | EBASTIN ARISTO 20MG | 10114176 | 391 |
+| Ebastin | 20 | 1,3 | 50 | FTBL | 32,67 | 32,70 | -0,03 | EBASTIN MICRO LABS 20MG | 16568582 | 391 |
+| Ebastin | 20 | 1,3 | 50 | FTBL | 32,68 | 32,70 | -0,02 | EBASTIN ARISTO 20MG FILMTA | 05746655 | 391 |
+| Ebastin | 20 | 1,3 | 50 | FTBL | 32,70 | 32,70 | 0,00 | EBASTEL 20MG FILMTABLETTE | 02748961 | 391 |
+| Ebastin | 20 | 1,3 | 60 | STABL | 36,90 | 36,90 | 0,00 | EBASTIN ARISTO 20MG SMT | 20272769 | 391 |
+| Ebastin | 20 | 1,3 | 90 | STABL | 49,59 | 49,59 | 0,00 | EBASTIN ARISTO 20MG SMT | 20272781 | 391 |
+| Ebastin | 20 | 1,3 | 100 | FTBL | 53,67 | 53,84 | -0,17 | EBASTIN MICRO LABS 20MG | 16568599 | 391 |
+| Ebastin | 20 | 1,3 | 100 | STABL | 53,67 | 53,84 | -0,17 | EBASTIN ARISTO 20MG | 10114182 | 391 |
+| Ebastin | 20 | 1,3 | 100 | FTBL | 53,68 | 53,84 | -0,16 | EBASTIN ARISTO 20MG FILMTA | 05746661 | 391 |
+| Ebastin | 20 | 1,3 | 100 | FTBL | 53,70 | 53,84 | -0,14 | EBASTEL 20MG | 07117248 | 391 |
+| Ebastin | 20 | 1,3 | 100 | FTBL | 53,84 | 53,84 | 0,00 | EBASTEL 20MG FILMTABLETTE | 04445940 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 7 | FTBL | 14,29 | 14,29 | 0,00 | FEXOFENADIN WINTHROP 120MG | 00039901 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 7 | FTBL | 18,42 | 14,29 | 4,13 | TELFAST 120MG | 09686163 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,33 | 18,50 | -0,17 | FEXOFENADERM 120MG FILMTAB | 08844128 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,36 | 18,50 | -0,14 | TELFAST 120MG | 01229638 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,48 | 18,50 | -0,02 | FEXOFENADIN WINTHROP 120MG | 00053290 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,48 | 18,50 | -0,02 | TELFAST 120MG | 01263055 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,50 | 18,50 | 0,00 | FEXOFENADINPUREN 120MG FTA | 19398152 | 391 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 18,50 | 18,50 | 0,00 | FEXOFENADINHYD CIPLA 120MG | 11596705 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 20 | FTBL | 25,81 | 18,50 | 7,31 | TELFAST 120MG | 08540322 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 27,11 | 28,41 | -1,30 | TELFAST 120MG | 01248340 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 27,13 | 28,41 | -1,28 | TELFAST 120MG | 01229644 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 27,39 | 28,41 | -1,02 | TELFAST 120MG FILMTABL | 05958127 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 27,44 | 28,41 | -0,97 | FEXOFENADERM 120MG FILMTAB | 08844134 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 27,80 | 28,41 | -0,61 | TELFAST 120MG | 01241993 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 28,41 | 28,41 | 0,00 | FEXOFENADINPUREN 120MG FTA | 19398123 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 28,41 | 28,41 | 0,00 | FEXOFENADIN WINTHROP 120MG | 00053309 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 28,41 | 28,41 | 0,00 | FEXOFENADINHYD CIPLA 120MG | 11596711 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 50 | FTBL | 43,92 | 28,41 | 15,51 | TELFAST 120MG FILMTABLETTE | 19202539 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,45 | 45,12 | -1,67 | TELFAST 120MG | 01242001 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,53 | 45,12 | -1,59 | TELFAST 120MG | 19427267 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,57 | 45,12 | -1,55 | FEXOFENADERM 120MG FILMTAB | 08844140 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,57 | 45,12 | -1,55 | TELFAST 120MG | 01260507 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,57 | 45,12 | -1,55 | TELFAST 120MG | 01248357 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,57 | 45,12 | -1,55 | TELFAST 120MG FILMTABL | 05958133 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 43,73 | 45,12 | -1,39 | TELFAST 120MG | 01229650 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 45,12 | 45,12 | 0,00 | FEXOFENADINPUREN 120MG FTA | 19398146 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 45,12 | 45,12 | 0,00 | FEXOFENADIN WINTHROP 120MG | 00053982 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 45,12 | 45,12 | 0,00 | FEXOFENADINHYD CIPLA 120MG | 11596728 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 75,78 | 45,12 | 30,66 | TELFAST 120MG FILMTABLETTE | 19202522 | 392 |
+| Fexofenadin | 111,87 | 0,8 | 100 | FTBL | 75,79 | 45,12 | 30,67 | TELFAST 120MG | 08540291 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,28 | 19,88 | -0,60 | TELFAST 180MG | 01239648 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,30 | 19,88 | -0,58 | TELFAST 180MG | 00018543 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,36 | 19,88 | -0,52 | TELFAST 180MG | 01260542 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,62 | 19,88 | -0,26 | FEXOFENADERM 180MG FILMTAB | 08844163 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,86 | 19,88 | -0,02 | TELFAST 180MG | 01263061 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,88 | 19,88 | 0,00 | FEXOFENADINHYD CIPLA 180MG | 11596734 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,88 | 19,88 | 0,00 | FEXOFENADIN PUREN 180MG | 19398169 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 19,88 | 19,88 | 0,00 | FEXOFENADIN WINTHROP 180MG | 00053999 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 23,10 | 19,88 | 3,22 | TELFAST 180MG FILMTABLET B | 02160564 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 23,45 | 19,88 | 3,57 | TELFAST 180MG FILMTABLETTE | 01417601 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 20 | FTBL | 31,78 | 19,88 | 11,90 | TELFAST 180MG | 08540368 | 392 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 27,35 | 31,92 | -4,57 | TELFAST 180MG | 01239654 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 27,37 | 31,92 | -4,55 | TELFAST 180MG | 00018537 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 27,37 | 31,92 | -4,55 | TELFAST 180MG | 01260559 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 27,38 | 31,92 | -4,54 | FEXOFENADERM 180MG FILMTAB | 08844186 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 27,38 | 31,92 | -4,54 | TELFAST 180MG | 01277264 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 29,71 | 31,92 | -2,21 | TELFAST 180MG FILMTABLETTE | 04130952 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 31,90 | 31,92 | -0,02 | TELFAST 180MG | 01242018 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 31,92 | 31,92 | 0,00 | FEXOFENADIN WINTHROP 180MG | 00054065 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 31,92 | 31,92 | 0,00 | FEXOFENADIN PUREN 180MG | 19398175 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 31,92 | 31,92 | 0,00 | FEXOFENADINHYD CIPLA 180MG | 11596740 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 43,33 | 31,92 | 11,41 | TELFAST 180MG FILMTABLET B | 02160587 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 50 | FTBL | 59,79 | 31,92 | 27,87 | TELFAST 180MG | 08540374 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 45,03 | 52,26 | -7,23 | TELFAST 180MG | 01239660 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 45,09 | 52,26 | -7,17 | TELFAST 180MG | 00018520 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 46,04 | 52,26 | -6,22 | FEXOFENADERM 180MG FILMTAB | 08844192 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 47,09 | 52,26 | -5,17 | TELFAST 180MG | 01277270 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 47,11 | 52,26 | -5,15 | TELFAST 180MG FILMTABLETTE | 06077469 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 47,11 | 52,26 | -5,15 | TELFAST 180MG | 01260565 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 52,26 | 52,26 | 0,00 | FEXOFENADIN PUREN 180MG | 19398206 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 52,26 | 52,26 | 0,00 | FEXOFENADIN WINTHROP 180MG | 00055857 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 52,26 | 52,26 | 0,00 | TELFAST 180MG | 01242024 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 52,26 | 52,26 | 0,00 | FEXOFENADINHYD CIPLA 180MG | 11596757 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 72,78 | 52,26 | 20,52 | TELFAST 180MG FILMTABLET B | 02160601 | 393 |
+| Fexofenadin | 167,8 | 1,2 | 100 | FTBL | 105,80 | 52,26 | 53,54 | TELFAST 180MG | 08540345 | 393 |
+| Levocetirizin | 4,21 | 1 | 20 | FTBL | 16,48 | 19,24 | -2,76 | LEVOCETIRIZIN BLUEFISH 5MG | 00139459 | 393 |
+| Levocetirizin | 4,21 | 1 | 50 | FTBL | 24,35 | 30,25 | -5,90 | LEVOCETIRIZIN BLUEFISH 5MG | 00139471 | 393 |
+| Levocetirizin | 4,21 | 1 | 100 | FTBL | 35,22 | 48,89 | -13,67 | LEVOCETIRIZIN BLUEFISH 5MG | 00139494 | 393 |
+| Mizolastin | 10 | 1 | 20 | TABMD | 21,52 | 19,24 | 2,28 | MIZOLLEN 10MG B | 03211855 | 393 |
+| Mizolastin | 10 | 1 | 20 | TABMD | 21,54 | 19,24 | 2,30 | MIZOLLEN 10MG | 01393651 | 393 |
+| Mizolastin | 10 | 1 | 20 | TABMD | 21,55 | 19,24 | 2,31 | MIZOLLEN 10MG | 01687306 | 393 |
+| Mizolastin | 10 | 1 | 20 | TABMD | 21,57 | 19,24 | 2,33 | MIZOLLEN 10MG | 01413359 | 393 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,02 | 30,25 | 4,77 | MIZOLLEN 10MG | 01413365 | 393 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,02 | 30,25 | 4,77 | MIZOLLEN 10MG | 01393705 | 393 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,32 | 30,25 | 5,07 | MIZOLLEN 10MG | 17557563 | 393 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,33 | 30,25 | 5,08 | MIZOLLEN 10MG B | 03211861 | 394 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,35 | 30,25 | 5,10 | MIZOLLEN 10MG | 00839056 | 394 |
+| Mizolastin | 10 | 1 | 50 | TABMD | 35,39 | 30,25 | 5,14 | MIZOLLEN 10MG | 01588544 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 60,20 | 48,89 | 11,31 | MIZOLLEN 10MG TVW | 19180743 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 60,23 | 48,89 | 11,34 | MIZOLLEN 10MG | 17557586 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 60,24 | 48,89 | 11,35 | MIZOLLEN 10MG | 00839062 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 60,30 | 48,89 | 11,41 | MIZOLLEN 10MG | 01413371 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 60,75 | 48,89 | 11,86 | MIZOLLEN 10MG | 01393711 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 61,64 | 48,89 | 12,75 | MIZOLLEN 10MG FILMTABL | 00121778 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 61,75 | 48,89 | 12,86 | MIZOLLEN 10MG B | 03211878 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 61,77 | 48,89 | 12,88 | MIZOLLEN 10MG | 01588627 | 394 |
+| Mizolastin | 10 | 1 | 100 | TABMD | 79,79 | 48,89 | 30,90 | MIZOLLEN 10MG | 08545199 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 18,48 | 19,24 | -0,76 | RUPATADIN BLUEFISH 10MG | 13247877 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 18,48 | 19,24 | -0,76 | RUPAFIN 10MG TABLETTEN | 00114666 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 18,48 | 19,24 | -0,76 | RUPAFIN 10MG TABLETTEN | 09534660 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 18,49 | 19,24 | -0,75 | RUPATADIN AL 10 MG TAB | 11674960 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 19,23 | 19,24 | -0,01 | RUPAFIN 10 MG TABLETTEN | 08922472 | 394 |
+| Rupatadin | 10 | 1 | 20 | TABL | 19,24 | 19,24 | 0,00 | URTIMED 10MG | 06470793 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 28,37 | 30,25 | -1,88 | RUPAFIN 10 MG TABLETTEN | 08922584 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 28,39 | 30,25 | -1,86 | RUPAFIN 10MG TABLETTEN | 09534677 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 28,39 | 30,25 | -1,86 | RUPAFIN 10MG TABLETTEN | 05454705 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 28,39 | 30,25 | -1,86 | RUPATADIN BLUEFISH 10MG | 13247883 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 28,41 | 30,25 | -1,84 | RUPATADIN AL 10 MG TAB | 11674977 | 394 |
+| Rupatadin | 10 | 1 | 50 | TABL | 30,25 | 30,25 | 0,00 | URTIMED 10MG | 06470801 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 44,55 | 48,89 | -4,34 | RUPAFIN 10 MG TABLETTEN | 08922590 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 44,57 | 48,89 | -4,32 | RUPAFIN 10MG TABLETTEN | 02833951 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 44,57 | 48,89 | -4,32 | RUPAFIN 10MG TABLETTEN | 09534683 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 45,16 | 48,89 | -3,73 | RUPATADIN BLUEFISH 10MG | 13247908 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 45,17 | 48,89 | -3,72 | RUPATADIN AL 10 MG TAB | 11674983 | 394 |
+| Rupatadin | 10 | 1 | 100 | TABL | 48,89 | 48,89 | 0,00 | URTIMED 10MG | 06470818 | 394 |

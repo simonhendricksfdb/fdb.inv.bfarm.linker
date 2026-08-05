@@ -1,0 +1,285 @@
+# Selektive Serotonin-5HT1-Agonisten, Gruppe 1
+
+**Stufe:** 2  
+**Stand:** 01.07.2026  
+**Pack-level records:** 276  
+**Source PDF pages:** 910–918
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Almotriptan | 12,5 | 1 | 3 | FTBL | 26,30 | 17,58 | 8,72 | ALMOGRAN 12.5MG | 06195720 | 910 |
+| Almotriptan | 12,5 | 1 | 3 | FTBL | 26,31 | 17,58 | 8,73 | ALMOGRAN 12.5MG | 00848606 | 910 |
+| Almotriptan | 12,5 | 1 | 6 | FTBL | 44,97 | 22,41 | 22,56 | ALMOGRAN 12.5MG FILMTABL | 14241701 | 910 |
+| Almotriptan | 12,5 | 1 | 6 | FTBL | 45,02 | 22,41 | 22,61 | ALMOGRAN 12.5MG | 06195737 | 910 |
+| Almotriptan | 12,5 | 1 | 6 | FTBL | 45,03 | 22,41 | 22,62 | ALMOGRAN 12.5MG | 00848612 | 910 |
+| Almotriptan | 12,5 | 1 | 7 | FTBL | 50,59 | 23,97 | 26,62 | ALMOGRAN 12.5MG | 06195743 | 910 |
+| Almotriptan | 12,5 | 1 | 7 | FTBL | 50,59 | 23,97 | 26,62 | ALMOGRAN 12.5MG | 00762106 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 79,75 | 34,45 | 45,30 | ALMOGRAN 12.5MG FTA | 17604357 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 84,91 | 34,45 | 50,46 | ALMOGRAN 12.5MG | 17591459 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 84,91 | 34,45 | 50,46 | ALMOGRAN 12.5MG FILMTABL | 14241718 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 84,95 | 34,45 | 50,50 | ALMOGRAN 12.5MG | 06195766 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 84,97 | 34,45 | 50,52 | ALMOGRAN 12.5MG FILMTABL | 04778305 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 85,51 | 34,45 | 51,06 | ALMOGRAN 12.5MG | 00762112 | 911 |
+| Almotriptan | 12,5 | 1 | 14 | FTBL | 104,03 | 34,45 | 69,58 | ALMOGRAN 12.5MG | 03104421 | 911 |
+| Eletriptan | 20 | 0,5 | 3 | FTBL | 28,79 | 16,99 | 11,80 | RELPAX 20MG | 03932804 | 911 |
+| Eletriptan | 20 | 0,5 | 6 | FTBL | 21,29 | 21,34 | -0,05 | ELETRIP HORMOSAN 20MG | 16927199 | 911 |
+| Eletriptan | 20 | 0,5 | 6 | FTBL | 21,29 | 21,34 | -0,05 | ELETRIPTAN BLUEFISH 20MG | 14292199 | 911 |
+| Eletriptan | 20 | 0,5 | 6 | FTBL | 41,80 | 21,34 | 20,46 | RELPAX 20MG | 03932810 | 911 |
+| Eletriptan | 20 | 0,5 | 6 | FTBL | 42,16 | 21,34 | 20,82 | RELPAX 20MG | 03934306 | 911 |
+| Eletriptan | 20 | 0,5 | 6 | FTBL | 57,18 | 21,34 | 35,84 | RELPAX 20MG FILMTABLETTEN | 01658658 | 911 |
+| Eletriptan | 20 | 0,5 | 12 | FTBL | 29,49 | 29,49 | 0,00 | ELETRIP HORMOSAN 20MG | 16927207 | 911 |
+| Eletriptan | 40 | 1,1 | 3 | FTBL | 31,69 | 17,66 | 14,03 | RELPAX 40MG | 03932827 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 22,51 | 22,56 | -0,05 | ELETRIP HORMOSAN 40MG | 16927236 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 22,51 | 22,56 | -0,05 | ELETRIPTAN BLUEFISH 40MG | 14292207 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 29,93 | 22,56 | 7,37 | RELPAX 40MG FILMTABLETTEN | 20040332 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 31,17 | 22,56 | 8,61 | RELPAX 40MG B | 07005710 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 31,61 | 22,56 | 9,05 | RELPAX 40MG FILMTABLETTEN | 09423179 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 32,14 | 22,56 | 9,58 | RELPAX 40MG FILMTABLETTEN | 20039688 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 32,95 | 22,56 | 10,39 | RELPAX 40MG FILMTABLETTEN | 13781826 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 33,08 | 22,56 | 10,52 | RELPAX 40MG FILMTABLETTEN | 17448242 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 33,15 | 22,56 | 10,59 | RELPAX 40MG | 03932833 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 33,18 | 22,56 | 10,62 | RELPAX 40MG FILMTABLETTEN | 06974714 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 33,19 | 22,56 | 10,63 | RELPAX 40MG | 03934393 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 34,08 | 22,56 | 11,52 | RELPAX 40 MG FILMTABLETTEN | 14256789 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 61,70 | 22,56 | 39,14 | RELPAX 40MG FILMTABLETTEN | 01658687 | 911 |
+| Eletriptan | 40 | 1,1 | 6 | FTBL | 61,70 | 22,56 | 39,14 | RELPAX 40MG | 13332376 | 911 |
+| Eletriptan | 40 | 1,1 | 12 | FTBL | 31,80 | 31,80 | 0,00 | ELETRIP HORMOSAN 40MG | 16927242 | 911 |
+| Frovatriptan | 2,5 | 1 | 3 | FTBL | 29,94 | 17,58 | 12,36 | ALLEGRO | 02645876 | 911 |
+| Frovatriptan | 2,5 | 1 | 6 | FTBL | 42,29 | 22,41 | 19,88 | ALLEGRO | 02645899 | 911 |
+| Frovatriptan | 2,5 | 1 | 12 | FTBL | 61,74 | 31,51 | 30,23 | ALLEGRO | 02645907 | 911 |
+| Naratriptan | 2,5 | 1 | 2 | FTBL | 15,86 | 15,86 | 0,00 | NARATRIPTAN RATIO 2.5MG | 09318525 | 912 |
+| Naratriptan | 2,5 | 1 | 3 | FTBL | 17,58 | 17,58 | 0,00 | NARATRIPTAN 1A PHAR 2.5MG | 09322484 | 912 |
+| Naratriptan | 2,5 | 1 | 4 | FTBL | 19,22 | 19,22 | 0,00 | NARATRIPTAN RATIO 2.5MG | 09318548 | 912 |
+| Naratriptan | 2,5 | 1 | 4 | FTBL | 19,22 | 19,22 | 0,00 | NARATRIPTAN 1A PHAR 2.5MG | 09322490 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 19,31 | 22,41 | -3,10 | NARATRIPTAN STADA 2.5MG | 09391918 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 21,82 | 22,41 | -0,59 | NARATRIPTAN HORMOSAN 2.5MG | 09613307 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 21,82 | 22,41 | -0,59 | NARAMIG FILMTABLETTEN | 08608801 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 21,93 | 22,41 | -0,48 | NARATRIPTAN 1A PHAR 2.5MG | 09322509 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 21,93 | 22,41 | -0,48 | NARATRIPTAN AL 2.5MG | 09296982 | 912 |
+| Naratriptan | 2,5 | 1 | 6 | FTBL | 22,41 | 22,41 | 0,00 | NARATRIPTAN RATIO 2.5MG | 09318554 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 25,68 | 31,51 | -5,83 | NARATRIPTAN STADA 2.5MG | 09391924 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 30,81 | 31,51 | -0,70 | NARAMIG FILMTABLETTEN | 02465536 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 30,81 | 31,51 | -0,70 | NARATRIPTAN HORMOSAN 2.5MG | 09613313 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 30,93 | 31,51 | -0,58 | NARATRIPTAN 1A PHAR 2.5MG | 09322515 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 30,93 | 31,51 | -0,58 | NARATRIPTAN AL 2.5MG | 09296999 | 912 |
+| Naratriptan | 2,5 | 1 | 12 | FTBL | 31,51 | 31,51 | 0,00 | NARATRIPTAN RATIO 2.5MG | 09318560 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | TABL | 15,43 | 16,99 | -1,56 | RIZATRIPTAN PUREN 5MG TAB | 14299244 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,45 | 16,99 | -1,54 | RIZATRIPTAN HEU 5 MG SMT | 11871382 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN AL 5MG SCHMELZ | 01494808 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | TABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN AUROBINDO 5MG | 02157674 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN LIN 1A PHA 5MG | 00012486 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN PUREN 5MG | 14299161 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | TABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN TILLOMED 5MG | 16382570 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,46 | 16,99 | -1,53 | RIZATRIPTAN AUROBINDO 5MG | 02157740 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | TABL | 15,54 | 16,99 | -1,45 | RIZATRIPTAN GLENMARK 5MG | 09947043 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | STABL | 15,54 | 16,99 | -1,45 | RIZATRIPTAN GLENMARK 5MG | 00417013 | 912 |
+| Rizatriptan | 5 | 0,5 | 3 | TABL | 16,99 | 16,99 | 0,00 | RIZATRIPTAN HEU 5 MG TAB | 11871270 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,29 | 21,34 | -3,05 | RIZATRIPTAN HEU 5 MG SMT | 11871399 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,30 | 21,34 | -3,04 | RIZATRIPTAN PUREN 5MG | 14299178 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,33 | 21,34 | -3,01 | RIZATRIPTAN STADA 5MG | 04714570 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,34 | 21,34 | -3,00 | RIZATRIPTAN PUREN 5MG TAB | 14299250 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,34 | 21,34 | -3,00 | RIZATRIPTAN AUROBINDO 5MG | 02157728 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,34 | 21,34 | -3,00 | RIZATRIPTAN AUROBINDO 5MG | 02157757 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,34 | 21,34 | -3,00 | RIZATRIPTAN TILLOMED 5MG | 13168936 | 912 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,53 | 21,34 | -2,81 | RIZATRIPTAN HEU 5 MG TAB | 11871287 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,53 | 21,34 | -2,81 | RIZATRIPTAN GLENMARK 5MG | 09947132 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,53 | 21,34 | -2,81 | RIZATRIPTAN GLENMARK 5MG | 09947066 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 18,53 | 21,34 | -2,81 | RIZATRIPTAN AL 5MG TABL | 01496109 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 18,54 | 21,34 | -2,80 | RIZATRIPTAN AL 5MG SCHMELZ | 01494814 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 21,34 | 21,34 | 0,00 | RIZATRIPTAN LIN 1A PHA 5MG | 00013758 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | TABL | 21,34 | 21,34 | 0,00 | MAXALT 5MG | 00074435 | 913 |
+| Rizatriptan | 5 | 0,5 | 6 | STABL | 26,45 | 21,34 | 5,11 | MAXALT LINGUA 5MG | 00074530 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | TABL | 29,73 | 37,29 | -7,56 | RIZATRIPTAN PUREN 5MG TAB | 14299095 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | STABL | 37,28 | 37,29 | -0,01 | RIZATRIPTAN HEU 5 MG SMT | 11871407 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | TABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN HEU 5 MG TAB | 11871301 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | STABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN PUREN 5MG | 14299184 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | STABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN LIN 1A PHA 5MG | 00013764 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | TABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN TILLOMED 5MG | 16382587 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | TABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN GLENMARK 5MG | 09947072 | 913 |
+| Rizatriptan | 5 | 0,5 | 18 | STABL | 37,29 | 37,29 | 0,00 | RIZATRIPTAN GLENMARK 5MG | 00417036 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 15,87 | 17,66 | -1,79 | RIZATRIPTAN PUREN 10MG | 14299103 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 15,87 | 17,66 | -1,79 | RIZATRIPTAN TILLOMED 10MG | 13978523 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 15,98 | 17,66 | -1,68 | RIZATRIPTAN HEU 10 MG SMT | 11871413 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 15,99 | 17,66 | -1,67 | RIZATRIPTAN AL10MG SCHMELZ | 01495452 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 15,99 | 17,66 | -1,67 | RIZATRIPTAN AL 10MG TABL | 01496782 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN LIN 1A PHA10MG | 00013787 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN GLENMARK 10MG | 09947089 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN AUROBINDO 10MG | 02157800 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN GLENMARK 10MG | 09947190 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN AUROBINDO 10MG | 02160133 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 16,55 | 17,66 | -1,11 | RIZATRIPTAN PUREN 10MG SMT | 14299190 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 17,66 | 17,66 | 0,00 | RIZATRIPTAN ABZ 10MG | 07245408 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | TABL | 17,66 | 17,66 | 0,00 | RIZATRIPTAN HEU 10 MG TAB | 11871318 | 913 |
+| Rizatriptan | 10 | 1,1 | 3 | STABL | 20,13 | 17,66 | 2,47 | MAXALT LINGUA 10MG | 00074547 | 913 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 18,33 | 22,56 | -4,23 | RIZATRIPTAN STADA 10MG | 04714593 | 913 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 18,33 | 22,56 | -4,23 | RIZATRIPTAN HEU 10 MG SMT | 11871436 | 913 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 19,10 | 22,56 | -3,46 | RIZATRIPTAN PUREN 10MG | 14299126 | 913 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 19,30 | 22,56 | -3,26 | RIZATRIPTAN TILLOMED 10MG | 13168942 | 913 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 19,42 | 22,56 | -3,14 | RIZATRIPTAN AL10MG SCHMELZ | 01495535 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 19,42 | 22,56 | -3,14 | RIZATRIPTAN PUREN 10MG SMT | 14299215 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 19,42 | 22,56 | -3,14 | RIZATRIPTAN AL 10MG TABL | 01496799 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 19,42 | 22,56 | -3,14 | RIZATRIPTAN AUROBINDO 10MG | 02160357 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 20,60 | 22,56 | -1,96 | RIZATRIPTAN GLENMARK 10MG | 09947095 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 20,60 | 22,56 | -1,96 | RIZATRIPTAN GLENMARK 10MG | 09947221 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 22,56 | 22,56 | 0,00 | RIZATRIPTAN LIN 1A PHA10MG | 00015214 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 22,56 | 22,56 | 0,00 | RIZATRIPTAN AUROBINDO 10MG | 02158886 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | STABL | 22,56 | 22,56 | 0,00 | RIZATRIPTAN ABZ 10MG | 07245414 | 914 |
+| Rizatriptan | 10 | 1,1 | 6 | TABL | 22,56 | 22,56 | 0,00 | RIZATRIPTAN HEU 10 MG TAB | 11871324 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 25,68 | 31,80 | -6,12 | RIZATRIPTAN PUREN 10MG | 14299132 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 25,75 | 31,80 | -6,05 | RIZATRIPTAN TILLOMED 10MG | 13978546 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 25,87 | 31,80 | -5,93 | RIZATRIPTAN HEU 10 MG SMT | 11871442 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 25,88 | 31,80 | -5,92 | RIZATRIPTAN AL10MG SCHMELZ | 01495854 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 25,88 | 31,80 | -5,92 | RIZATRIPTAN TILLOMED 10MG | 14340811 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 25,88 | 31,80 | -5,92 | RIZATRIPTAN AL 10MG TABL | 01497155 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 28,18 | 31,80 | -3,62 | RIZATRIPTAN HEU 10 MG TAB | 11871353 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 28,18 | 31,80 | -3,62 | RIZATRIPTAN GLENMARK 10MG | 10116347 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 28,20 | 31,80 | -3,60 | RIZATRIPTAN GLENMARK 10MG | 10116353 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 28,20 | 31,80 | -3,60 | RIZATRIPTAN LIN 1A PHA10MG | 00015438 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 28,20 | 31,80 | -3,60 | RIZATRIPTAN AUROBINDO 10MG | 02160535 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 28,20 | 31,80 | -3,60 | RIZATRIPTAN PUREN 10MG | 14299221 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 30,55 | 31,80 | -1,25 | RIZATRIPTAN AUROBINDO 10MG | 02158900 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | TABL | 31,80 | 31,80 | 0,00 | MAXALT 10MG | 02404374 | 914 |
+| Rizatriptan | 10 | 1,1 | 12 | STABL | 42,07 | 31,80 | 10,27 | MAXALT LINGUA 10MG | 02404262 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 31,88 | 40,64 | -8,76 | RIZATRIPTAN PUREN 10MG | 14299149 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 31,94 | 40,64 | -8,70 | RIZATRIPTAN TILLOMED 10MG | 13978552 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 32,03 | 40,64 | -8,61 | RIZATRIPTAN HEU 10 MG SMT | 11871459 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 32,05 | 40,64 | -8,59 | RIZATRIPTAN STADA 10MG | 04714601 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 32,08 | 40,64 | -8,56 | RIZATRIPTAN AL10MG SCHMELZ | 01495860 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 32,08 | 40,64 | -8,56 | RIZATRIPTAN AUROBINDO 10MG | 02160989 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 32,08 | 40,64 | -8,56 | RIZATRIPTAN AL 10MG TABL | 01497853 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 32,08 | 40,64 | -8,56 | RIZATRIPTAN PUREN 10MG SMT | 14299238 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 35,01 | 40,64 | -5,63 | RIZATRIPTAN GLENMARK 10MG | 09947103 | 914 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 35,01 | 40,64 | -5,63 | RIZATRIPTAN GLENMARK 10MG | 09947250 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 35,01 | 40,64 | -5,63 | RIZATRIPTAN HEU 10 MG TAB | 11871376 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 40,28 | 40,64 | -0,36 | MAXALT 10MG | 19428462 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 40,28 | 40,64 | -0,36 | MAXALT 10MG TABLETTEN | 16835907 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 40,64 | 40,64 | 0,00 | RIZATRIPTAN LIN 1A PHA10MG | 00015450 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 40,64 | 40,64 | 0,00 | RIZATRIPTAN ABZ 10MG | 07245472 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 40,64 | 40,64 | 0,00 | MAXALT 10MG | 01018143 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | TABL | 40,64 | 40,64 | 0,00 | RIZATRIPTAN AUROBINDO 10MG | 02160015 | 915 |
+| Rizatriptan | 10 | 1,1 | 18 | STABL | 56,13 | 40,64 | 15,49 | MAXALT LINGUA 10MG | 01018166 | 915 |
+| Sumatriptan | 50 | 0,6 | 2 | TABL | 15,59 | 15,59 | 0,00 | SUMATRIPTAN BLUEFISH 50MG | 09068554 | 915 |
+| Sumatriptan | 50 | 0,6 | 2 | FTBL | 15,59 | 15,59 | 0,00 | SUMATRIPTAN BETA 50MG | 00118078 | 915 |
+| Sumatriptan | 50 | 0,6 | 2 | TABL | 15,59 | 15,59 | 0,00 | SUMATRIPTAN 1A PHAR 50MG | 04212584 | 915 |
+| Sumatriptan | 50 | 0,6 | 2 | FTBL | 15,59 | 15,59 | 0,00 | SUMATRIPTAN DURA 50MG | 06112869 | 915 |
+| Sumatriptan | 50 | 0,6 | 3 | FTBL | 15,59 | 17,15 | -1,56 | SUMATRIPTAN HEUMANN 50MG | 17438491 | 915 |
+| Sumatriptan | 50 | 0,6 | 3 | FTBL | 17,11 | 17,15 | -0,04 | SUMATRIPTAN HORMOSAN 50MG | 10998399 | 915 |
+| Sumatriptan | 50 | 0,6 | 3 | TABL | 17,14 | 17,15 | -0,01 | SUMATRIPTAN PUREN 50MG | 17416839 | 915 |
+| Sumatriptan | 50 | 0,6 | 3 | TABL | 17,15 | 17,15 | 0,00 | SUMATRIPTAN 1A PHAR 50MG | 05517015 | 915 |
+| Sumatriptan | 50 | 0,6 | 3 | TABL | 17,15 | 17,15 | 0,00 | SUMATRIPTAN AUROBINDO 50MG | 05454303 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 18,64 | 21,60 | -2,96 | SUMATRIPTAN STADA 50MG | 04874411 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 18,65 | 21,60 | -2,95 | SUMATRIPTAN HEUMANN 50MG | 17438516 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 19,84 | 21,60 | -1,76 | SUMATRIPTAN HORMOSAN 50MG | 10998407 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 19,85 | 21,60 | -1,75 | SUMATRIPTAN AL 50MG FTA | 04781974 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | TABL | 19,85 | 21,60 | -1,75 | SUMATRIPTAN 1A PHAR 50MG | 04212644 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 21,32 | 21,60 | -0,28 | SUMATRIPTAN RATIO 50MG | 04779658 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | TABL | 21,32 | 21,60 | -0,28 | SUMATRIPTAN STADA 50MG | 01175428 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 21,32 | 21,60 | -0,28 | SUMATRIPTAN DURA 50MG | 04866110 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | TABL | 21,32 | 21,60 | -0,28 | SUMATRIPTAN AUROBINDO 50MG | 05454326 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | TABL | 21,34 | 21,60 | -0,26 | SUMATRIPTAN BLUEFISH 50MG | 06883213 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | TABL | 21,57 | 21,60 | -0,03 | SUMATRIPTAN PUREN 50MG | 17416785 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 21,60 | 21,60 | 0,00 | SUMATRIPTAN BETA 50MG | 00118090 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 32,81 | 21,60 | 11,21 | IMIGRAN 50MG FILMTABLETTEN | 00839211 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 50,50 | 21,60 | 28,90 | IMIGRAN 50MG FILMTABLETTEN | 07275042 | 915 |
+| Sumatriptan | 50 | 0,6 | 6 | FTBL | 50,50 | 21,60 | 28,90 | IMIGRAN T 50MG | 00686256 | 915 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 24,54 | 30,00 | -5,46 | SUMATRIPTAN HORMOSAN 50MG | 10998413 | 915 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 24,55 | 30,00 | -5,45 | SUMATRIPTAN STADA 50MG | 04874434 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 24,56 | 30,00 | -5,44 | SUMATRIPTAN HEUMANN 50MG | 17438522 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | TABL | 24,59 | 30,00 | -5,41 | SUMATRIPTAN AUROBINDO 50MG | 05454332 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 26,76 | 30,00 | -3,24 | SUMATRIPTAN AL 50MG FTA | 04781980 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | TABL | 28,54 | 30,00 | -1,46 | SUMATRIPTAN BLUEFISH 50MG | 06883236 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 28,54 | 30,00 | -1,46 | SUMATRIPTAN DURA 50MG | 04866191 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | TABL | 29,98 | 30,00 | -0,02 | SUMATRIPTAN PUREN 50MG | 17416791 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 30,00 | 30,00 | 0,00 | SUMATRIPTAN RATIO 50MG | 06643101 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | TABL | 30,00 | 30,00 | 0,00 | SUMATRIPTAN STADA 50MG | 01175440 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 30,00 | 30,00 | 0,00 | SUMATRIPTAN BETA 50MG | 00121353 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | TABL | 30,00 | 30,00 | 0,00 | SUMATRIPTAN 1A PHAR 50MG | 04212650 | 916 |
+| Sumatriptan | 50 | 0,6 | 12 | FTBL | 86,67 | 30,00 | 56,67 | IMIGRAN-T 50MG | 00686279 | 916 |
+| Sumatriptan | 100 | 1,2 | 2 | TABL | 15,93 | 15,99 | -0,06 | SUMATRIPTAN 1A PHAR 100MG | 05517021 | 916 |
+| Sumatriptan | 100 | 1,2 | 2 | TABL | 15,93 | 15,99 | -0,06 | SUMATRIPTAN BLUEFISH 100MG | 09068666 | 916 |
+| Sumatriptan | 100 | 1,2 | 2 | FTBL | 15,96 | 15,99 | -0,03 | SUMATRIPTAN DURA 100MG | 06112875 | 916 |
+| Sumatriptan | 100 | 1,2 | 2 | FTBL | 19,80 | 15,99 | 3,81 | SUMATRIPTAN DURA 100MG FTA | 18196682 | 916 |
+| Sumatriptan | 100 | 1,2 | 2 | TABL | 20,83 | 15,99 | 4,84 | SUMATRIPTAN AUROBIN 100MG | 18369071 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | FTBL | 15,89 | 17,73 | -1,84 | SUMATRIPTAN HEUMANN 100MG | 17438545 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | TABL | 17,71 | 17,73 | -0,02 | SUMATRIPTAN PUREN 100MG | 17416845 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | FTBL | 17,71 | 17,73 | -0,02 | SUMATRIPTAN HORMOSAN 100MG | 10998442 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | TABL | 17,73 | 17,73 | 0,00 | SUMATRIPTAN STADA 100MG | 17825414 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | FTBL | 17,73 | 17,73 | 0,00 | SUMATRIPTAN BETA 100MG | 00126907 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | TABL | 17,73 | 17,73 | 0,00 | SUMATRIPTAN AUROBINDO100MG | 05454355 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | TABL | 17,73 | 17,73 | 0,00 | SUMATRIPTAN 1A PHAR 100MG | 06313705 | 916 |
+| Sumatriptan | 100 | 1,2 | 3 | TABL | 21,81 | 17,73 | 4,08 | SUMATRIPTAN AUROBIN 100MG | 18369088 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 20,69 | 22,69 | -2,00 | SUMATRIPTAN HORMOSAN 100MG | 10998459 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 20,71 | 22,69 | -1,98 | SUMATRIPTAN HEUMANN 100MG | 17438574 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 20,73 | 22,69 | -1,96 | SUMATRIPTAN 1A PHAR 100MG | 06313711 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 20,73 | 22,69 | -1,96 | SUMATRIPTAN AL 100MG FTA | 04782005 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 20,74 | 22,69 | -1,95 | SUMATRIPTAN STADA 100MG | 17825420 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 21,54 | 22,69 | -1,15 | SUMATRIPTAN AUROBINDO100MG | 05454361 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 22,05 | 22,69 | -0,64 | SUMATRIPTAN ABZ 100MG | 04833263 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 22,05 | 22,69 | -0,64 | SUMATRIPTAN BLUEFISH 100MG | 06883271 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 22,05 | 22,69 | -0,64 | SUMATRIPTAN DURA 100MG | 04866274 | 916 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 22,67 | 22,69 | -0,02 | SUMATRIPTAN PUREN 100MG | 18444677 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 22,69 | 22,69 | 0,00 | SUMATRIPTAN BETA 100MG | 00126913 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 22,69 | 22,69 | 0,00 | SUMATRIPTAN RATIO 100MG | 04779730 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 24,81 | 22,69 | 2,12 | SUMATRIPTAN DURA 100MG FTA | 18196699 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | TABL | 24,81 | 22,69 | 2,12 | SUMATRIPTAN AUROBIN 100MG | 18369094 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 53,85 | 22,69 | 31,16 | IMIGRAN T 100MG | 00686322 | 917 |
+| Sumatriptan | 100 | 1,2 | 6 | FTBL | 53,85 | 22,69 | 31,16 | IMIGRAN 100MG FILMTABLETTE | 07320593 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 25,93 | 32,08 | -6,15 | SUMATRIPTAN HEUMANN 100MG | 17438580 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 25,93 | 32,08 | -6,15 | SUMATRIPTAN HORMOSAN 100MG | 10998471 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 25,95 | 32,08 | -6,13 | SUMATRIPTAN AUROBINDO 100 | 18376154 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 25,97 | 32,08 | -6,11 | SUMATRIPTAN AUROBINDO100MG | 05454378 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 25,97 | 32,08 | -6,11 | SUMATRIPTAN STADA 100MG | 17825437 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 26,00 | 32,08 | -6,08 | SUMATRIPTAN STADA 100MG | 04874606 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 28,76 | 32,08 | -3,32 | SUMATRIPTAN AL 100MG FTA | 04782011 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 31,14 | 32,08 | -0,94 | SUMATRIPTAN BLUEFISH 100MG | 06883845 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 31,14 | 32,08 | -0,94 | SUMATRIPTAN ABZ 100MG | 06621938 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 31,14 | 32,08 | -0,94 | SUMATRIPTAN DURA 100MG | 04866280 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 32,05 | 32,08 | -0,03 | SUMATRIPTAN PUREN 100MG | 17416822 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 32,08 | 32,08 | 0,00 | SUMATRIPTAN 1A PHAR 100MG | 06313728 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 32,08 | 32,08 | 0,00 | SUMATRIPTAN RATIO 100MG | 06643118 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 32,08 | 32,08 | 0,00 | SUMATRIPTAN BETA 100MG | 00126936 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 90,77 | 32,08 | 58,69 | SUMATRIPTAN DURA 100MG FTA | 18196707 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | TABL | 90,81 | 32,08 | 58,73 | SUMATRIPTAN AUROBIN 100MG | 18369102 | 917 |
+| Sumatriptan | 100 | 1,2 | 12 | FTBL | 93,18 | 32,08 | 61,10 | IMIGRAN T 100MG | 00686411 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 2 | STABL | 15,67 | 15,67 | 0,00 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427415 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 3 | STABL | 17,27 | 17,27 | 0,00 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09528961 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 3 | STABL | 17,27 | 17,27 | 0,00 | ZOLMITRIPTAN-NEURAX 2.5 MG | 14290013 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 3 | FTBL | 17,27 | 17,27 | 0,00 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427355 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | TABL | 18,91 | 21,84 | -2,93 | ZOLMITRIPTAN STADA 2.5MG | 09389666 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 18,91 | 21,84 | -2,93 | ZOLMITRIPTAN STADA 2.5MG | 09389672 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | FTBL | 18,92 | 21,84 | -2,92 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427361 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 18,92 | 21,84 | -2,92 | ZOLMITRIPTAN AL 2.5MG | 09282307 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 18,92 | 21,84 | -2,92 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427421 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 20,03 | 21,84 | -1,81 | ZOLMITRIPTAN GLEN 2.5MG | 09726566 | 917 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 20,09 | 21,84 | -1,75 | ZOLMITRIPTAN-NEURAX 2.5 MG | 09536759 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | FTBL | 48,64 | 21,84 | 26,80 | ZOMIG 2.5MG | 02759982 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | STABL | 59,13 | 21,84 | 37,29 | ASCOTOP 2.5MG SCHMELZTAB | 00580434 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 6 | FTBL | 59,13 | 21,84 | 37,29 | ASCOTOP 2.5MG FILMTABLETTE | 08508844 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 24,93 | 30,44 | -5,51 | ZOLMITRIPTAN STADA 2.5MG | 09389689 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 24,94 | 30,44 | -5,50 | ZOLMITRIPTAN AL 2.5MG | 09282313 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | FTBL | 27,17 | 30,44 | -3,27 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427378 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 27,17 | 30,44 | -3,27 | ZOLMITRIPTAN 1A PHAR 2.5MG | 09427438 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 27,17 | 30,44 | -3,27 | ZOLMITRIPTAN GLEN 2.5MG | 09726572 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 27,24 | 30,44 | -3,20 | ZOLMITRIPTAN-NEURAX 2.5 MG | 09536765 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 58,81 | 30,44 | 28,37 | ZOMIG 2.5MG SCHMELZTABL | 00784674 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 58,81 | 30,44 | 28,37 | ZOMIG 2.5MG SCHMELZTAB | 09279156 | 918 |
+| Zolmitriptan | 2,5 | 0,7 | 12 | STABL | 102,94 | 30,44 | 72,50 | ASCOTOP 2.5MG SCHMELZTAB | 02732718 | 918 |
+| Zolmitriptan | 5 | 1,3 | 2 | STABL | 15,89 | 16,04 | -0,15 | ZOLMITRIPTAN 1A PHAR 5MG | 09427444 | 918 |
+| Zolmitriptan | 5 | 1,3 | 3 | STABL | 17,79 | 17,79 | 0,00 | ZOLMITRIPTAN 1A PHAR 5MG | 09528978 | 918 |
+| Zolmitriptan | 5 | 1,3 | 3 | FTBL | 17,79 | 17,79 | 0,00 | ZOLMITRIPTAN 1A PHAR 5MG | 09427384 | 918 |
+| Zolmitriptan | 5 | 1,3 | 3 | STABL | 17,79 | 17,79 | 0,00 | ZOLMITRIPTAN-NEURAX 5 MG | 14290036 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | TABL | 19,62 | 22,85 | -3,23 | ZOLMITRIPTAN STADA 5MG | 09389620 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 19,62 | 22,85 | -3,23 | ZOLMITRIPTAN STADA 5MG | 09389637 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 19,62 | 22,85 | -3,23 | ZOLMITRIPTAN AL 5MG | 09282342 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 19,62 | 22,85 | -3,23 | ZOLMITRIPTAN 1A PHAR 5MG | 09427450 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | FTBL | 19,62 | 22,85 | -3,23 | ZOLMITRIPTAN 1A PHAR 5MG | 09427390 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 21,06 | 22,85 | -1,79 | ZOLMITRIPTAN GLEN 5MG | 09726589 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 21,13 | 22,85 | -1,72 | ZOLMITRIPTAN-NEURAX 5 MG | 09536794 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | STABL | 63,27 | 22,85 | 40,42 | ASCOTOP 5MG SCHMELZTAB | 02213154 | 918 |
+| Zolmitriptan | 5 | 1,3 | 6 | FTBL | 63,27 | 22,85 | 40,42 | ASCOTOP 5MG FILMTABLETTEN | 01803014 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | STABL | 26,26 | 32,33 | -6,07 | ZOLMITRIPTAN STADA 5MG | 17849082 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | STABL | 26,26 | 32,33 | -6,07 | ZOLMITRIPTAN AL 5MG | 11123272 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | STABL | 32,33 | 32,33 | 0,00 | ZOLMITRIPTAN 1A PHAR 5MG | 09427467 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | FTBL | 32,33 | 32,33 | 0,00 | ZOLMITRIPTAN 1A PHAR 5MG | 09427409 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | STABL | 32,33 | 32,33 | 0,00 | ZOLMITRIPTAN-NEURAX 5 MG | 09536802 | 918 |
+| Zolmitriptan | 5 | 1,3 | 12 | STABL | 32,33 | 32,33 | 0,00 | ZOLMITRIPTAN GLEN 5MG | 08453698 | 918 |

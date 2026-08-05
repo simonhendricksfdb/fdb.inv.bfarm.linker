@@ -1,0 +1,82 @@
+{
+  "name": "bfarm_pzn_lookup_test",
+  "description": "BfArM PZN lookup and structured product enrichment for DSV batches",
+  "version": 2,
+  "tasks": [
+    {
+      "name": "bfarmLookupBatch",
+      "taskReferenceName": "bfarm_lookup_batch",
+      "inputParameters": {
+        "records": "${workflow.input.records}",
+        "headless": true,
+        "timeout_ms": 60000,
+        "pause_between_searches_ms": 500,
+        "include_document_details": true,
+        "include_pack_presentations": true
+      },
+      "type": "SIMPLE",
+      "decisionCases": {},
+      "defaultCase": [],
+      "forkTasks": [],
+      "startDelay": 0,
+      "joinOn": [],
+      "optional": false,
+      "defaultExclusiveJoinTask": [],
+      "asyncComplete": false,
+      "loopOver": [],
+      "onStateChange": {},
+      "permissive": false
+    },
+    {
+      "name": "writeBfarmResults",
+      "taskReferenceName": "write_bfarm_results",
+      "inputParameters": {
+        "results": "${bfarm_lookup_batch.output.results}",
+        "summary": "${bfarm_lookup_batch.output.summary}",
+        "source_records": "${workflow.input.records}",
+        "batch_id": "${workflow.input.batch_id}",
+        "source_snapshot": "${workflow.input.source_snapshot}",
+        "output_format": "both",
+        "file_prefix": "bfarm_enriched"
+      },
+      "type": "SIMPLE",
+      "decisionCases": {},
+      "defaultCase": [],
+      "forkTasks": [],
+      "startDelay": 0,
+      "joinOn": [],
+      "optional": false,
+      "defaultExclusiveJoinTask": [],
+      "asyncComplete": false,
+      "loopOver": [],
+      "onStateChange": {},
+      "permissive": false
+    }
+  ],
+  "inputParameters": [
+    "records",
+    "batch_id",
+    "source_snapshot"
+  ],
+  "outputParameters": {
+    "results": "${bfarm_lookup_batch.output.results}",
+    "summary": "${bfarm_lookup_batch.output.summary}",
+    "files": "${write_bfarm_results.output.files}",
+    "write_status": "${write_bfarm_results.output.write_status}",
+    "output_directory": "${write_bfarm_results.output.output_directory}",
+    "batch_id": "${write_bfarm_results.output.batch_id}",
+    "source_snapshot": "${write_bfarm_results.output.source_snapshot}"
+  },
+  "failureWorkflow": "",
+  "schemaVersion": 2,
+  "restartable": true,
+  "workflowStatusListenerEnabled": false,
+  "ownerEmail": "simon.hendricks@fdbhealth.com",
+  "timeoutPolicy": "ALERT_ONLY",
+  "timeoutSeconds": 0,
+  "variables": {},
+  "inputTemplate": {},
+  "enforceSchema": true,
+  "metadata": {},
+  "maskedFields": []
+}

@@ -11,3 +11,9 @@ orchestration/setup.py
 
 # Generated Python packaging metadata
 *.egg-info/
+
+# Generated workflow output
+output/
+
+# Local BfArM source datasets
+reference_data/bfarm/

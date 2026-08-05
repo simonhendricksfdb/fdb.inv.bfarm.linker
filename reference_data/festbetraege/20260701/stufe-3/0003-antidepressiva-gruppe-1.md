@@ -1,0 +1,121 @@
+# Antidepressiva, Gruppe 1
+
+**Stufe:** 3  
+**Stand:** 01.07.2026  
+**Pack-level records:** 112  
+**Source PDF pages:** 95–98
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Doxepin | 10 | 10 | 50 | FTBL | 13,27 | 13,27 | 0,00 | DOXEPIN-NEURAX 10 MG | 02458217 | 95 |
+| Doxepin | 10 | 10 | 100 | FTBL | 14,52 | 14,52 | 0,00 | DOXEPIN-NEURAX 10 MG | 02458223 | 95 |
+| Doxepin | 25 | 25 | 20 | FTBL | 13,05 | 13,07 | -0,02 | DOXEPIN RATIOPHARM 25MG | 00772323 | 95 |
+| Doxepin | 25 | 25 | 20 | FTBL | 13,05 | 13,07 | -0,02 | DOXEPIN 25 HOLSTEN | 06330572 | 95 |
+| Doxepin | 25 | 25 | 50 | FTBL | 14,57 | 14,63 | -0,06 | DOXEPIN RATIOPHARM 25MG | 00772352 | 95 |
+| Doxepin | 25 | 25 | 50 | FTBL | 14,58 | 14,63 | -0,05 | DOXEPIN 25 HOLSTEN | 06330589 | 95 |
+| Doxepin | 25 | 25 | 50 | FTBL | 14,59 | 14,63 | -0,04 | DOXEPIN-NEURAX 25 MG | 04815383 | 95 |
+| Doxepin | 25 | 25 | 100 | FTBL | 17,06 | 17,45 | -0,39 | DOXEPIN-NEURAX 25 MG | 04815408 | 95 |
+| Doxepin | 25 | 25 | 100 | FTBL | 17,43 | 17,45 | -0,02 | DOXEPIN 25 HOLSTEN | 06330595 | 95 |
+| Doxepin | 25 | 25 | 100 | FTBL | 17,43 | 17,45 | -0,02 | DOXEPIN RATIOPHARM 25MG | 00772369 | 95 |
+| Doxepin | 50 | 50 | 20 | FTBL | 13,77 | 13,82 | -0,05 | DOXEPIN RATIOPH 50MG FTA | 01252494 | 95 |
+| Doxepin | 50 | 50 | 20 | FTBL | 13,77 | 13,82 | -0,05 | DOXEPIN DURA T 50MG | 00581008 | 95 |
+| Doxepin | 50 | 50 | 20 | FTBL | 13,78 | 13,82 | -0,04 | DOXEPIN 50 HOLSTEN | 06330537 | 95 |
+| Doxepin | 50 | 50 | 20 | FTBL | 13,79 | 13,82 | -0,03 | DOXEPIN-NEURAX 50 MG | 04935667 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,20 | 16,73 | -0,53 | DOXEPIN STADA 50MG | 00263834 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,23 | 16,73 | -0,50 | DOXEPIN AL 50 | 00347577 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,23 | 16,73 | -0,50 | DOXEPIN 50 HOLSTEN | 06330543 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,24 | 16,73 | -0,49 | DOXEPIN-NEURAX 50 MG | 04935673 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,24 | 16,73 | -0,49 | DOXEPIN DURA T 50MG | 00581014 | 95 |
+| Doxepin | 50 | 50 | 50 | FTBL | 16,70 | 16,73 | -0,03 | DOXEPIN RATIOPH 50MG FTA | 01252502 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 20,86 | 21,90 | -1,04 | DOXEPIN 50 HOLSTEN | 06330566 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 20,87 | 21,90 | -1,03 | DOXEPIN DURA T 50MG | 00581020 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 20,88 | 21,90 | -1,02 | DOXEPIN STADA 50MG | 00263857 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 20,91 | 21,90 | -0,99 | DOXEPIN-NEURAX 50 MG | 04935696 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 20,91 | 21,90 | -0,99 | DOXEPIN AL 50 | 00347583 | 95 |
+| Doxepin | 50 | 50 | 100 | FTBL | 21,88 | 21,90 | -0,02 | DOXEPIN RATIOPH 50MG FTA | 01252519 | 95 |
+| Doxepin | 75 | 75 | 20 | FTBL | 14,52 | 14,52 | 0,00 | DOXEPIN-NEURAX 75 MG | 01121384 | 96 |
+| Doxepin | 75 | 75 | 20 | FTBL | 14,52 | 14,52 | 0,00 | DOXEPIN 75 HOLSTEN | 06330508 | 96 |
+| Doxepin | 75 | 75 | 50 | FTBL | 18,61 | 18,61 | 0,00 | DOXEPIN-NEURAX 75 MG | 01121415 | 96 |
+| Doxepin | 75 | 75 | 50 | FTBL | 18,61 | 18,61 | 0,00 | DOXEPIN 75 HOLSTEN | 06330514 | 96 |
+| Doxepin | 75 | 75 | 100 | FTBL | 26,07 | 26,07 | 0,00 | DOXEPIN-NEURAX 75 MG | 01121450 | 96 |
+| Doxepin | 75 | 75 | 100 | FTBL | 26,07 | 26,07 | 0,00 | DOXEPIN 75 HOLSTEN | 06330520 | 96 |
+| Doxepin | 100 | 100 | 20 | FTBL | 15,16 | 15,18 | -0,02 | DOXEPIN RATIOPH 100MG FTA | 06995774 | 96 |
+| Doxepin | 100 | 100 | 20 | FTBL | 15,16 | 15,18 | -0,02 | DOXEPIN 100 HOLSTEN | 06330460 | 96 |
+| Doxepin | 100 | 100 | 20 | FTBL | 15,16 | 15,18 | -0,02 | DOXEPIN DURA T 100MG | 00581037 | 96 |
+| Doxepin | 100 | 100 | 20 | FTBL | 15,17 | 15,18 | -0,01 | DOXEPIN-NEURAX 100 MG | 04815437 | 96 |
+| Doxepin | 100 | 100 | 50 | FTBL | 19,75 | 20,59 | -0,84 | DOXEPIN 100 HOLSTEN | 06330477 | 96 |
+| Doxepin | 100 | 100 | 50 | FTBL | 19,77 | 20,59 | -0,82 | DOXEPIN AL 100 | 00461698 | 96 |
+| Doxepin | 100 | 100 | 50 | FTBL | 19,77 | 20,59 | -0,82 | DOXEPIN DURA T 100MG | 00581043 | 96 |
+| Doxepin | 100 | 100 | 50 | FTBL | 19,79 | 20,59 | -0,80 | DOXEPIN-NEURAX 100 MG | 04815443 | 96 |
+| Doxepin | 100 | 100 | 50 | FTBL | 20,58 | 20,59 | -0,01 | DOXEPIN RATIOPH 100MG FTA | 06995780 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 24,56 | 29,90 | -5,34 | DOXEPIN STADA 100 MG | 00192229 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 27,44 | 29,90 | -2,46 | DOXEPIN 100 HOLSTEN | 06330483 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 27,45 | 29,90 | -2,45 | DOXEPIN DURA T 100MG | 00581066 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 27,47 | 29,90 | -2,43 | DOXEPIN-NEURAX 100 MG | 04815466 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 27,47 | 29,90 | -2,43 | DOXEPIN AL 100 | 00461706 | 96 |
+| Doxepin | 100 | 100 | 100 | FTBL | 29,89 | 29,90 | -0,01 | DOXEPIN RATIOPH 100MG FTA | 06995797 | 96 |
+| Imipramin-hydrochlorid | 10 | 10 | 100 | FTBL | 14,95 | 14,52 | 0,43 | IMIPRAMIN-NEURAX 10 MG | 00448924 | 96 |
+| Imipramin-hydrochlorid | 25 | 25 | 20 | FTBL | 13,07 | 13,07 | 0,00 | IMIPRAMIN-NEURAX 25 MG | 00448982 | 96 |
+| Imipramin-hydrochlorid | 25 | 25 | 50 | FTBL | 14,63 | 14,63 | 0,00 | IMIPRAMIN-NEURAX 25 MG | 00449042 | 96 |
+| Imipramin-hydrochlorid | 25 | 25 | 100 | FTBL | 17,45 | 17,45 | 0,00 | IMIPRAMIN-NEURAX 25 MG | 00449059 | 96 |
+| Imipramin-hydrochlorid | 100 | 100 | 20 | FTBL | 15,18 | 15,18 | 0,00 | IMIPRAMIN-NEURAX 100 MG | 06867326 | 96 |
+| Imipramin-hydrochlorid | 100 | 100 | 50 | FTBL | 20,59 | 20,59 | 0,00 | IMIPRAMIN-NEURAX 100 MG | 06867332 | 96 |
+| Imipramin-hydrochlorid | 100 | 100 | 100 | FTBL | 29,90 | 29,90 | 0,00 | IMIPRAMIN-NEURAX 100 MG | 06867349 | 96 |
+| Opipramol | 50 | 25 | 20 | FTBL | 12,78 | 13,07 | -0,29 | OPIPRAMOL HEUMANN 50MG | 09166570 | 96 |
+| Opipramol | 50 | 25 | 20 | FTBL | 12,89 | 13,07 | -0,18 | OPIPRAMOL AL 50MG FILMTABL | 04782034 | 96 |
+| Opipramol | 50 | 25 | 20 | FTBL | 12,97 | 13,07 | -0,10 | OPIPRAMOL-NEURAX 50 MG | 03480029 | 96 |
+| Opipramol | 50 | 25 | 20 | FTBL | 13,05 | 13,07 | -0,02 | OPIPRAM 50MG FILMTABLETTEN | 03783907 | 96 |
+| Opipramol | 50 | 25 | 20 | FTBL | 13,07 | 13,07 | 0,00 | OPIPRAMOL STADA 50MG | 04775904 | 96 |
+| Opipramol | 50 | 25 | 20 | UTBL | 14,49 | 13,07 | 1,42 | INSIDON 50MG DRAGEES | 02410481 | 96 |
+| Opipramol | 50 | 25 | 50 | FTBL | 13,88 | 14,63 | -0,75 | OPIPRAMOL STADA 50MG | 04775910 | 97 |
+| Opipramol | 50 | 25 | 50 | FTBL | 13,88 | 14,63 | -0,75 | OPIPRAMOL HEUMANN 50MG | 09166587 | 97 |
+| Opipramol | 50 | 25 | 50 | FTBL | 14,45 | 14,63 | -0,18 | OPIPRAM 50MG FILMTABLETTEN | 03783913 | 97 |
+| Opipramol | 50 | 25 | 50 | FTBL | 14,49 | 14,63 | -0,14 | OPIPRAMOL-NEURAX 50 MG | 03480035 | 97 |
+| Opipramol | 50 | 25 | 50 | FTBL | 14,51 | 14,63 | -0,12 | OPIPRAMOL AL 50MG FILMTABL | 04782040 | 97 |
+| Opipramol | 50 | 25 | 100 | FTBL | 15,84 | 17,45 | -1,61 | OPIPRAMOL HEUMANN 50MG | 09166593 | 97 |
+| Opipramol | 50 | 25 | 100 | FTBL | 15,84 | 17,45 | -1,61 | OPIPRAMOL STADA 50MG | 04775933 | 97 |
+| Opipramol | 50 | 25 | 100 | FTBL | 16,42 | 17,45 | -1,03 | OPIPRAMOL AL 50MG FILMTABL | 04782146 | 97 |
+| Opipramol | 50 | 25 | 100 | FTBL | 16,56 | 17,45 | -0,89 | OPIPRAMOL-NEURAX 50 MG | 03480041 | 97 |
+| Opipramol | 50 | 25 | 100 | UTBL | 20,68 | 17,45 | 3,23 | INSIDON 50MG DRAGEES | 02410498 | 97 |
+| Opipramol | 100 | 50 | 20 | FTBL | 13,30 | 13,82 | -0,52 | OPIPRAMOL HEUMANN 100MG | 09166535 | 97 |
+| Opipramol | 100 | 50 | 20 | FTBL | 13,67 | 13,82 | -0,15 | OPIPRAMOL STADA 100MG | 04775956 | 97 |
+| Opipramol | 100 | 50 | 20 | FTBL | 13,67 | 13,82 | -0,15 | OPIPRAM 100MG FILMTABLETTE | 01746380 | 97 |
+| Opipramol | 100 | 50 | 20 | FTBL | 13,67 | 13,82 | -0,15 | OPIPRAMOL AL 100MG FILMTAB | 04782152 | 97 |
+| Opipramol | 100 | 50 | 20 | FTBL | 13,79 | 13,82 | -0,03 | OPIPRAMOL-NEURAX 100 MG | 03480070 | 97 |
+| Opipramol | 100 | 50 | 50 | FTBL | 15,26 | 16,73 | -1,47 | OPIPRAMOL HEUMANN 100MG | 09166541 | 97 |
+| Opipramol | 100 | 50 | 50 | FTBL | 15,33 | 16,73 | -1,40 | OPIPRAMOL STADA 100MG | 04775979 | 97 |
+| Opipramol | 100 | 50 | 50 | FTBL | 16,52 | 16,73 | -0,21 | OPIPRAMOL AL 100MG FILMTAB | 04782241 | 97 |
+| Opipramol | 100 | 50 | 50 | FTBL | 16,52 | 16,73 | -0,21 | OPIPRAM 100MG FILMTABLETTE | 01746397 | 97 |
+| Opipramol | 100 | 50 | 50 | FTBL | 16,52 | 16,73 | -0,21 | OPIPRAMOL-NEURAX 100 MG | 03480087 | 97 |
+| Opipramol | 100 | 50 | 100 | FTBL | 18,94 | 21,90 | -2,96 | OPIPRAMOL HEUMANN 100MG | 09166558 | 97 |
+| Opipramol | 100 | 50 | 100 | FTBL | 18,96 | 21,90 | -2,94 | OPIPRAMOL STADA 100MG | 04775985 | 97 |
+| Opipramol | 100 | 50 | 100 | FTBL | 20,44 | 21,90 | -1,46 | OPIPRAMOL AL 100MG FILMTAB | 04782258 | 97 |
+| Opipramol | 100 | 50 | 100 | FTBL | 20,99 | 21,90 | -0,91 | OPIPRAMOL-NEURAX 100 MG | 03480093 | 97 |
+| Opipramol | 100 | 50 | 100 | FTBL | 27,26 | 21,90 | 5,36 | INSIDON 100MG FTA | 01755255 | 97 |
+| Opipramol | 150 | 75 | 20 | FTBL | 14,52 | 14,52 | 0,00 | OPIPRAMOL-NEURAX 150 MG | 03480124 | 97 |
+| Opipramol | 150 | 75 | 50 | FTBL | 18,61 | 18,61 | 0,00 | OPIPRAMOL-NEURAX 150 MG | 03480130 | 97 |
+| Opipramol | 150 | 75 | 100 | FTBL | 26,07 | 26,07 | 0,00 | OPIPRAMOL-NEURAX 150 MG | 03480147 | 97 |
+| Trimipramin | 25 | 25 | 20 | TABL | 13,05 | 13,07 | -0,02 | TRIMIPRAMIN 25 1A PHARMA | 01664179 | 97 |
+| Trimipramin | 25 | 25 | 20 | TABL | 13,07 | 13,07 | 0,00 | TRIMIPRAMIN-NEURAX 25 MG | 03906907 | 97 |
+| Trimipramin | 25 | 25 | 50 | TABL | 14,59 | 14,63 | -0,04 | TRIMIPRAMIN 25 1A PHARMA | 01664185 | 97 |
+| Trimipramin | 25 | 25 | 50 | TABL | 14,59 | 14,63 | -0,04 | TRIMIPRAMIN-NEURAX 25 MG | 03906913 | 97 |
+| Trimipramin | 25 | 25 | 100 | TABL | 17,39 | 17,45 | -0,06 | TRIMIPRAMIN-NEURAX 25 MG | 03906936 | 97 |
+| Trimipramin | 25 | 25 | 100 | TABL | 17,45 | 17,45 | 0,00 | TRIMIPRAMIN 25 1A PHARMA | 01664191 | 97 |
+| Trimipramin | 25 | 25 | 100 | TABL | 20,84 | 17,45 | 3,39 | STANGYL 25 | 03080904 | 98 |
+| Trimipramin | 50 | 50 | 20 | TABL | 13,82 | 13,82 | 0,00 | TRIMIPRAMIN 50 1A PHARMA | 00278250 | 98 |
+| Trimipramin | 50 | 50 | 20 | TABL | 13,82 | 13,82 | 0,00 | TRIMIPRAMIN-NEURAX 50 MG | 00772010 | 98 |
+| Trimipramin | 50 | 50 | 50 | TABL | 16,70 | 16,73 | -0,03 | TRIMIPRAMIN-NEURAX 50 MG | 00772027 | 98 |
+| Trimipramin | 50 | 50 | 50 | TABL | 16,73 | 16,73 | 0,00 | TRIMIPRAMIN 50 1A PHARMA | 00278497 | 98 |
+| Trimipramin | 50 | 50 | 100 | TABL | 21,87 | 21,90 | -0,03 | TRIMIPRAMIN-NEURAX 50 MG | 00772033 | 98 |
+| Trimipramin | 50 | 50 | 100 | TABL | 21,90 | 21,90 | 0,00 | TRIMIPRAMIN 50 1A PHARMA | 00278505 | 98 |
+| Trimipramin | 75 | 75 | 20 | TABL | 14,52 | 14,52 | 0,00 | TRIMIPRAMIN-NEURAX 75 MG | 03671700 | 98 |
+| Trimipramin | 75 | 75 | 50 | TABL | 18,61 | 18,61 | 0,00 | TRIMIPRAMIN-NEURAX 75 MG | 03671717 | 98 |
+| Trimipramin | 75 | 75 | 100 | TABL | 26,07 | 26,07 | 0,00 | TRIMIPRAMIN-NEURAX 75 MG | 03671723 | 98 |
+| Trimipramin | 100 | 100 | 20 | TABL | 15,17 | 15,18 | -0,01 | TRIMIPRAMIN-NEURAX 100 MG | 01527583 | 98 |
+| Trimipramin | 100 | 100 | 20 | TABL | 15,17 | 15,18 | -0,01 | TRIMIPRAMIN 100 1A PHARMA | 01664216 | 98 |
+| Trimipramin | 100 | 100 | 50 | TABL | 20,58 | 20,59 | -0,01 | TRIMIPRAMIN-NEURAX 100 MG | 01527608 | 98 |
+| Trimipramin | 100 | 100 | 50 | TABL | 20,59 | 20,59 | 0,00 | TRIMIPRAMIN 100 1A PHARMA | 01664222 | 98 |
+| Trimipramin | 100 | 100 | 50 | TABL | 24,32 | 20,59 | 3,73 | STANGYL 100 TABS | 03547615 | 98 |
+| Trimipramin | 100 | 100 | 100 | TABL | 29,89 | 29,90 | -0,01 | TRIMIPRAMIN-NEURAX 100 MG | 01527620 | 98 |
+| Trimipramin | 100 | 100 | 100 | TABL | 29,89 | 29,90 | -0,01 | TRIMIPRAMIN 100 1A PHARMA | 01664239 | 98 |
+| Trimipramin | 100 | 100 | 100 | TABL | 38,13 | 29,90 | 8,23 | STANGYL 100 TABS | 03547621 | 98 |

@@ -1,0 +1,22 @@
+{
+  "records": 300,
+  "outcome_counts": {
+    "IMPROVED": 94,
+    "UNCHANGED": 169,
+    "SAME_DECISION_NEW_GCN": 37
+  },
+  "transition_counts": {
+    "LOW_PLAUSIBILITY -> LOW_PLAUSIBILITY": 120,
+    "LOW_PLAUSIBILITY -> REVIEW_MISSING_OR_PARTIAL_STRENGTH": 12,
+    "LOW_PLAUSIBILITY -> REVIEW_REQUIRED": 25,
+    "NO_PLAUSIBLE_MATCH -> HIGH_CONFIDENCE_CANDIDATE": 12,
+    "NO_PLAUSIBLE_MATCH -> LOW_PLAUSIBILITY": 31,
+    "NO_PLAUSIBLE_MATCH -> NO_PLAUSIBLE_MATCH": 86,
+    "NO_PLAUSIBLE_MATCH -> REVIEW_MISSING_OR_PARTIAL_STRENGTH": 1,
+    "NO_PLAUSIBLE_MATCH -> REVIEW_REQUIRED": 13
+  },
+  "top_candidate_changed": 131,
+  "reviewable_or_high_confidence": 63,
+  "changed_output": "output/medknowledge_mapping/assessment/vector_retrieval/conventional_300/analysis/medk_conventional_300_changed_candidates.csv",
+  "improved_output": "output/medknowledge_mapping/assessment/vector_retrieval/conventional_300/analysis/medk_conventional_300_improved_candidates.csv"
+}

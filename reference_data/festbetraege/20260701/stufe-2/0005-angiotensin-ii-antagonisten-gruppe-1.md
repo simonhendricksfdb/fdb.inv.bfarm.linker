@@ -1,0 +1,987 @@
+# Angiotensin-II-Antagonisten, Gruppe 1
+
+**Stufe:** 2  
+**Stand:** 01.07.2026  
+**Pack-level records:** 978  
+**Source PDF pages:** 46–74
+
+| Wirkstoff | Wirkstoffmenge | w | Packungsgröße | Form | Preis | Festbetrag | Differenz | Arzneimittelname | PZN | PDF page |
+|---|---:|---:|---:|---|---:|---:|---:|---|---|---:|
+| Azilsartan | 16,06 | 0,4 | 56 | TABL | 47,18 | 17,03 | 30,15 | EDARBI 20MG TABLETTEN | 09252996 | 46 |
+| Azilsartan | 32,11 | 0,9 | 28 | TABL | 34,75 | 15,58 | 19,17 | EDARBI 40MG TABLETTEN | 09253027 | 46 |
+| Azilsartan | 32,11 | 0,9 | 56 | TABL | 58,52 | 18,84 | 39,68 | EDARBI 40MG TABLETTEN | 09253033 | 46 |
+| Azilsartan | 32,11 | 0,9 | 98 | TABL | 86,69 | 23,60 | 63,09 | EDARBI 40MG | 13963964 | 46 |
+| Azilsartan | 32,11 | 0,9 | 98 | TABL | 89,21 | 23,60 | 65,61 | EDARBI 40MG TABLETTEN | 17394799 | 46 |
+| Azilsartan | 32,11 | 0,9 | 98 | TABL | 89,86 | 23,60 | 66,26 | EDARBI 40MG TABLETTEN | 14293052 | 46 |
+| Azilsartan | 32,11 | 0,9 | 98 | TABL | 89,86 | 23,60 | 66,26 | EDARBI 40MG TABLETTEN | 03100009 | 46 |
+| Azilsartan | 64,23 | 1,7 | 28 | TABL | 40,31 | 16,53 | 23,78 | EDARBI 80MG TABLETTEN | 09253079 | 46 |
+| Azilsartan | 64,23 | 1,7 | 56 | TABL | 69,91 | 20,68 | 49,23 | EDARBI 80MG TABLETTEN | 09253085 | 46 |
+| Azilsartan | 64,23 | 1,7 | 98 | TABL | 111,85 | 26,78 | 85,07 | EDARBI 80MG TABLETTEN | 03100021 | 46 |
+| Azilsartan | 64,23 | 1,7 | 98 | TABL | 111,85 | 26,78 | 85,07 | EDARBI 80MG TABLETTEN | 14293069 | 46 |
+| Azilsartan | 64,23 | 1,7 | 98 | TABL | 115,26 | 26,78 | 88,48 | EDARBI 80MG TABLETTEN | 09253116 | 46 |
+| Candesartan | 1,44 | 0,1 | 28 | TABL | 13,60 | 13,60 | 0,00 | CANDESARTAN HEUMANN 2MG | 17575816 | 46 |
+| Candesartan | 1,44 | 0,1 | 56 | TABL | 14,99 | 14,99 | 0,00 | CANDESARTAN HEUMANN 2MG | 17575785 | 46 |
+| Candesartan | 1,44 | 0,1 | 98 | TABL | 17,04 | 17,04 | 0,00 | CANDESARTAN HEUMANN 2MG | 17575762 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTAN ABZ 4MG | 09074891 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTAN RATIO 4MG TAB | 08879523 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDAXIRO 4MG TABLETTEN | 20207051 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTAN BETA 4MG TAB | 19211277 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTAN HEU 4MG HEUNET | 14211427 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTANZENTIVA 4MG | 09392177 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,77 | 14,39 | -0,62 | CANDESARTAN HEUMANN 4MG | 09424434 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,80 | 14,39 | -0,59 | CANDESARTAN AL 4MG TABL | 18239865 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,91 | 14,39 | -0,48 | CANDESARTAN AUROBINDO 4MG | 10142066 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 13,92 | 14,39 | -0,47 | CANDESARTAN BASICS 4MG | 09482762 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 14,39 | 14,39 | 0,00 | CANDECOR 4MG TABLETTEN | 09633416 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 14,39 | 14,39 | 0,00 | CANDESARTAN KRKA 4MG TAB | 14272469 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 14,66 | 14,39 | 0,27 | CANDESARTAN PUREN 4MG | 11353747 | 46 |
+| Candesartan | 2,89 | 0,3 | 28 | TABL | 29,37 | 14,39 | 14,98 | ATACAND 4MG | 08736686 | 46 |
+| Candesartan | 2,89 | 0,3 | 30 | TABL | 13,77 | 14,53 | -0,76 | CANDESARTAN 1A 4MG TAB | 19126790 | 47 |
+| Candesartan | 2,89 | 0,3 | 30 | TABL | 13,77 | 14,53 | -0,76 | CANDESARTAN HEXAL 4MG TAB | 19127588 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,62 | 16,52 | -0,90 | CANDESARTAN BETA 4MG TAB | 19211283 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,62 | 16,52 | -0,90 | CANDESARTAN ABZ 4MG | 09074916 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,62 | 16,52 | -0,90 | CANDESARTAN RATIO 4MG TAB | 08879546 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,64 | 16,52 | -0,88 | CANDESARTAN HEU 4MG HEUNET | 14211433 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,64 | 16,52 | -0,88 | CANDAXIRO 4MG TABLETTEN | 20207039 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,64 | 16,52 | -0,88 | CANDESARTAN HEUMANN 4MG | 09424440 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,65 | 16,52 | -0,87 | CANDESARTANCILEX MYLAN 4MG | 09614270 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,65 | 16,52 | -0,87 | CANDESARTAN STADA 4MG TABL | 09443093 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 15,72 | 16,52 | -0,80 | CANDESARTAN BASICS 4MG | 09482779 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 16,34 | 16,52 | -0,18 | CANDESARTAN AUROBINDO 4MG | 10142072 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 16,36 | 16,52 | -0,16 | CANDESARTANZENTIVA 4MG | 09392183 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 16,52 | 16,52 | 0,00 | CANDESARTAN KRKA 4MG TAB | 14272475 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 16,52 | 16,52 | 0,00 | CANDECOR 4MG TABLETTEN | 09633422 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 16,52 | 16,52 | 0,00 | CANDESARTAN AL 4MG TABL | 18239871 | 47 |
+| Candesartan | 2,89 | 0,3 | 56 | TABL | 17,28 | 16,52 | 0,76 | CANDESARTAN PUREN 4MG | 11353753 | 47 |
+| Candesartan | 2,89 | 0,3 | 60 | TABL | 16,83 | 16,83 | 0,00 | CANDESARTAN HEXAL 4MG TAB | 19127594 | 47 |
+| Candesartan | 2,89 | 0,3 | 60 | TABL | 16,83 | 16,83 | 0,00 | CANDESARTAN 1A 4MG TAB | 19126809 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,27 | 19,65 | -3,38 | CANDESARTAN BETA 4MG TAB | 19211308 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,28 | 19,65 | -3,37 | CANDESARTAN HENNIG 4 MG | 09530722 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,28 | 19,65 | -3,37 | CANDESARTAN RATIO 4MG TAB | 08879552 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,28 | 19,65 | -3,37 | CANDESARTAN ABZ 4MG | 09074922 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,28 | 19,65 | -3,37 | CANDESARTAN HEU 4MG HEUNET | 14211456 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,28 | 19,65 | -3,37 | CANDESARTAN HEUMANN 4MG | 09424457 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,29 | 19,65 | -3,36 | CANDAXIRO 4MG TABLETTEN | 20207022 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,35 | 19,65 | -3,30 | CANDESARTAN AUROBINDO 4MG | 10142089 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,35 | 19,65 | -3,30 | CANDESARTAN STADA 4MG TABL | 09443101 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,64 | 19,65 | -3,01 | CANDESARTAN BASICS 4MG | 09482785 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 16,86 | 19,65 | -2,79 | CANDESARTAN AL 4 MG TABL | 09297711 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 17,83 | 19,65 | -1,82 | CANDESARTANZENTIVA 4MG | 09392208 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 19,65 | 19,65 | 0,00 | CANDESARTAN AAA 4MG | 09531733 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 19,65 | 19,65 | 0,00 | CANDESARTAN MYLAN 4MG | 19830997 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 19,65 | 19,65 | 0,00 | CANDESARTANCILEX MYLAN 4MG | 09614287 | 47 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 19,65 | 19,65 | 0,00 | CANDECOR 4MG TABLETTEN | 09633439 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 21,18 | 19,65 | 1,53 | CANDESARTAN PUREN 4MG | 11353776 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 51,92 | 19,65 | 32,27 | BLOPRESS 4MG | 09295043 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 52,36 | 19,65 | 32,71 | BLOPRESS 4MG | 10934229 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 56,23 | 19,65 | 36,58 | ATACAND 4MG | 06937009 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 56,33 | 19,65 | 36,68 | ATACAND 4MG | 01413661 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 56,50 | 19,65 | 36,85 | ATACAND 4MG TAB | 19058249 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 56,82 | 19,65 | 37,17 | ATACAND 4MG | 01467734 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 69,07 | 19,65 | 49,42 | BLOPRESS 4MG | 08625099 | 48 |
+| Candesartan | 2,89 | 0,3 | 98 | TABL | 69,58 | 19,65 | 49,93 | ATACAND 4MG | 08736700 | 48 |
+| Candesartan | 2,89 | 0,3 | 100 | TABL | 19,79 | 19,79 | 0,00 | CANDESARTAN 1A 4MG TAB | 19126815 | 48 |
+| Candesartan | 2,89 | 0,3 | 100 | TABL | 19,79 | 19,79 | 0,00 | CANDESARTAN HEXAL 4MG DOSE | 17420580 | 48 |
+| Candesartan | 2,89 | 0,3 | 100 | TABL | 19,79 | 19,79 | 0,00 | CANDESARTAN HEXAL 4MG TAB | 19127602 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,17 | 15,05 | -0,88 | CANDESARTAN RATIO 8MG TAB | 08879569 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,17 | 15,05 | -0,88 | CANDESARTAN HEU 8MG HEUNET | 14211462 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,17 | 15,05 | -0,88 | CANDESARTAN ABZ 8MG | 09074939 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,17 | 15,05 | -0,88 | CANDESARTAN BETA 8MG TAB | 19211314 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,17 | 15,05 | -0,88 | CANDESARTAN HEU 8 TAB | 15864568 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,18 | 15,05 | -0,87 | CANDESARTAN BIOMO 8MG | 09474320 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,18 | 15,05 | -0,87 | CANDESARTAN STADA 8MG TABL | 09443118 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,20 | 15,05 | -0,85 | CANDESARTAN AL 8 MG TABL | 09297728 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,27 | 15,05 | -0,78 | CANDAXIRO 8MG TABLETTEN | 14363083 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 14,99 | 15,05 | -0,06 | CANDESARTAN BASICS 8MG | 09482791 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 15,05 | 15,05 | 0,00 | CANDESARTANZENTIVA 8MG | 09392214 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 15,05 | 15,05 | 0,00 | CANDESARTAN KRKA 8MG TAB | 14272481 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 15,05 | 15,05 | 0,00 | CANDECOR 8MG TABLETTEN | 09633445 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 15,24 | 15,05 | 0,19 | CANDESARTAN PUREN 8MG | 11353807 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 15,24 | 15,05 | 0,19 | CANDESARTAN AUROBINDO 8MG | 10142095 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 29,11 | 15,05 | 14,06 | ATACAND 8MG | 09701997 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 33,44 | 15,05 | 18,39 | BLOPRESS 8MG | 08625113 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 33,65 | 15,05 | 18,60 | ATACAND 8MG | 08736717 | 48 |
+| Candesartan | 5,77 | 0,6 | 28 | TABL | 41,10 | 15,05 | 26,05 | ATACAND 8MG | 10983050 | 48 |
+| Candesartan | 5,77 | 0,6 | 30 | TABL | 14,17 | 15,27 | -1,10 | CANDESARTAN 1A 8MG TAB | 19126844 | 48 |
+| Candesartan | 5,77 | 0,6 | 30 | TABL | 14,17 | 15,27 | -1,10 | CANDESARTAN HEXAL 8MG TAB | 19127619 | 48 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN HEU 8MG HEUNET | 14211479 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN BIOMO 8MG | 09474923 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN RATIO 8MG TAB | 08879730 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN ABZ 8MG | 09074945 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN HEU 8 TAB | 15864580 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,27 | 17,85 | -1,58 | CANDESARTAN BETA 8MG TAB | 19211320 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,28 | 17,85 | -1,57 | CANDESARTAN MYLAN 8MG | 17629268 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,33 | 17,85 | -1,52 | CANDESARTAN STADA 8MG TABL | 09443130 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,37 | 17,85 | -1,48 | CANDESARTAN AL 8 MG TABL | 09297734 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,42 | 17,85 | -1,43 | CANDAXIRO 8MG TABLETTEN | 14363114 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 16,51 | 17,85 | -1,34 | CANDESARTAN BASICS 8MG | 09482816 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 17,85 | 17,85 | 0,00 | CANDECOR 8MG TABLETTEN | 09633451 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 17,85 | 17,85 | 0,00 | CANDESARTANZENTIVA 8MG | 09392220 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 17,85 | 17,85 | 0,00 | CANDESARTAN KRKA 8MG TAB | 14272498 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 18,41 | 17,85 | 0,56 | CANDESARTAN PUREN 8MG | 11353813 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 18,41 | 17,85 | 0,56 | CANDESARTAN AUROBINDO 8MG | 10142103 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 42,65 | 17,85 | 24,80 | ATACAND 8MG | 04162745 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 56,26 | 17,85 | 38,41 | ATACAND 8MG | 08736723 | 49 |
+| Candesartan | 5,77 | 0,6 | 56 | TABL | 101,11 | 17,85 | 83,26 | ATACAND 8MG | 10983067 | 49 |
+| Candesartan | 5,77 | 0,6 | 60 | TABL | 18,25 | 18,25 | 0,00 | CANDESARTAN HEXAL 8MG TAB | 19127625 | 49 |
+| Candesartan | 5,77 | 0,6 | 60 | TABL | 18,25 | 18,25 | 0,00 | CANDESARTAN 1A 8MG TAB | 19126850 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,80 | 21,94 | -3,14 | CANDESARTAN STADA 8MG TABL | 09443147 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,81 | 21,94 | -3,13 | CANDESARTAN BIOMO 8MG | 09474946 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTANCILEX - CT 8MG | 09066182 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN HENNIG 8 MG | 09530751 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN HEU 8 TAB | 15864597 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN HEU 8MG HEUNET | 14211491 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN RATIO 8MG TAB | 08879747 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN ABZ 8MG | 09074951 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,83 | 21,94 | -3,11 | CANDESARTAN BETA 8MG TAB | 19211337 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 18,98 | 21,94 | -2,96 | CANDESARTAN AUROBINDO 8MG | 10142126 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 19,72 | 21,94 | -2,22 | CANDESARTAN BASICS 8MG | 09482822 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 19,73 | 21,94 | -2,21 | CANDAXIRO 8MG TABLETTEN | 14363120 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 19,73 | 21,94 | -2,21 | CANDESARTAN AL 8 MG TABL | 09297740 | 49 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 21,94 | 21,94 | 0,00 | CANDESARTANZENTIVA 8MG | 09392237 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 21,94 | 21,94 | 0,00 | CANDESARTAN MYLAN 8MG | 17629297 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 21,94 | 21,94 | 0,00 | CANDESARTAN AAA 8MG | 09531779 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 21,94 | 21,94 | 0,00 | CANDECOR 8MG TABLETTEN | 09633468 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 23,16 | 21,94 | 1,22 | CANDESARTAN PUREN 8MG | 11353842 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 35,77 | 21,94 | 13,83 | ATACAND 8MG TABLETTEN | 18800439 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 35,78 | 21,94 | 13,84 | ATACAND 8MG TABLETTEN | 15292965 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 35,81 | 21,94 | 13,87 | ATACAND 8MG TABLETTEN | 15735049 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 35,85 | 21,94 | 13,91 | ATACAND 8MG | 01156649 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 35,85 | 21,94 | 13,91 | ATACAND 8MG | 13421849 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 38,60 | 21,94 | 16,66 | ATACAND 8MG | 02507370 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 44,66 | 21,94 | 22,72 | ATACAND 8MG | 04397595 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 44,67 | 21,94 | 22,73 | ATACAND 8MG TABLETTEN | 03525683 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 44,67 | 21,94 | 22,73 | BLOPRESS 8MG | 01618067 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 44,96 | 21,94 | 23,02 | BLOPRESS 8MG TAB | 17370741 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 45,07 | 21,94 | 23,13 | ATACAND 8MG TABLETTEN | 18364518 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 45,09 | 21,94 | 23,15 | BLOPRESS 8MG TABLETTEN | 19175943 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 47,49 | 21,94 | 25,55 | BLOPRESS 8MG | 01137669 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 47,83 | 21,94 | 25,89 | BLOPRESS 8MG | 01510370 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 49,65 | 21,94 | 27,71 | BLOPRESS 8MG | 02860362 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 66,45 | 21,94 | 44,51 | ATACAND 8MG B | 00834194 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 67,03 | 21,94 | 45,09 | ATACAND 8MG | 04162751 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 67,03 | 21,94 | 45,09 | BLOPRESS 8MG | 01527689 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 71,11 | 21,94 | 49,17 | ATACAND 8MG | 10983073 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 83,12 | 21,94 | 61,18 | BLOPRESS 8MG | 08625142 | 50 |
+| Candesartan | 5,77 | 0,6 | 98 | TABL | 98,82 | 21,94 | 76,88 | ATACAND 8MG | 08736746 | 50 |
+| Candesartan | 5,77 | 0,6 | 100 | TABL | 19,88 | 22,13 | -2,25 | CANDESARTAN RATIO 8MG DO | 19535732 | 50 |
+| Candesartan | 5,77 | 0,6 | 100 | TABL | 22,13 | 22,13 | 0,00 | CANDESARTAN HEXAL 8MG DOSE | 17420597 | 50 |
+| Candesartan | 5,77 | 0,6 | 100 | TABL | 22,13 | 22,13 | 0,00 | CANDESARTAN 1A 8MG TAB | 19126867 | 50 |
+| Candesartan | 5,77 | 0,6 | 100 | TABL | 22,13 | 22,13 | 0,00 | CANDESARTAN HEXAL 8MG TAB | 19127631 | 50 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN HEU 16 TAB | 15864605 | 50 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN HEU 16MGHEUNET | 14211516 | 50 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN HEXAL 16MG TAB | 09390617 | 50 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN RATIO 16MG TAB | 08879753 | 50 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN 1A PHARMA 16MG | 09273165 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN BETA 16MG TAB | 19211366 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,96 | 15,84 | -0,88 | CANDESARTAN ABZ 16MG | 09074968 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,97 | 15,84 | -0,87 | CANDESARTAN STADA 16MG TAB | 09443153 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,98 | 15,84 | -0,86 | CANDESARTAN BIOMO 16MG | 09474952 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 14,99 | 15,84 | -0,85 | CANDESARTAN AL 16 MG TABL | 09297757 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,04 | 15,84 | -0,80 | CANDAXIRO 16MG TABLETTEN | 14363137 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,07 | 15,84 | -0,77 | CANDESARTAN BASICS 16MG | 09482839 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,84 | 15,84 | 0,00 | CANDESARTANZENTIVA 16MG | 09392243 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,84 | 15,84 | 0,00 | CANDECOR 16MG TABLETTEN | 09633474 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,84 | 15,84 | 0,00 | CANDESARTAN KRKA 16MG TAB | 14272506 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 15,89 | 15,84 | 0,05 | CANDESARTAN AUROBINDO 16MG | 10142132 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 16,36 | 15,84 | 0,52 | CANDESARTAN PUREN 16MG | 11353859 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 31,06 | 15,84 | 15,22 | ATACAND 16MG B | 04037968 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 38,26 | 15,84 | 22,42 | BLOPRESS 16MG | 08625165 | 51 |
+| Candesartan | 11,54 | 1,1 | 28 | TABL | 38,50 | 15,84 | 22,66 | ATACAND 16MG | 08736752 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,97 | 19,37 | -2,40 | CANDESARTAN ABZ 16MG | 09074974 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,97 | 19,37 | -2,40 | CANDESARTAN BIOMO 16MG | 09474969 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,97 | 19,37 | -2,40 | CANDESARTAN BETA 16MG TAB | 19211372 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,97 | 19,37 | -2,40 | CANDESARTAN RATIO 16MG TAB | 08879776 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,98 | 19,37 | -2,39 | CANDESARTAN MYLAN 16MG | 17629274 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,98 | 19,37 | -2,39 | CANDESARTAN HEU 16 TAB | 15864634 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 16,98 | 19,37 | -2,39 | CANDESARTAN HEU 16MGHEUNET | 14211545 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 17,55 | 19,37 | -1,82 | CANDESARTAN STADA 16MG TAB | 09443176 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 17,65 | 19,37 | -1,72 | CANDAXIRO 16MG TABLETTEN | 14363143 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 17,66 | 19,37 | -1,71 | CANDESARTAN BASICS 16MG | 09482845 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 18,08 | 19,37 | -1,29 | CANDESARTAN AL 16 MG TABL | 09297763 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 18,78 | 19,37 | -0,59 | CANDESARTAN AUROBINDO 16MG | 10142149 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | CANDECOR 16MG TABLETTEN | 09633480 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | CANDESARTAN KRKA 16MG TAB | 14272512 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | CANDESARTAN HEXAL 16MG TAB | 09390623 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | CANDESARTAN 1A PHARMA 16MG | 09273171 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | CANDESARTANZENTIVA 16MG | 09392266 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 20,62 | 19,37 | 1,25 | CANDESARTAN PUREN 16MG | 11353865 | 51 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 49,90 | 19,37 | 30,53 | ATACAND 16MG B | 04037951 | 52 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 49,91 | 19,37 | 30,54 | ATACAND 16MG | 01413603 | 52 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 60,84 | 19,37 | 41,47 | BLOPRESS 16MG | 08625171 | 52 |
+| Candesartan | 11,54 | 1,1 | 56 | TABL | 66,21 | 19,37 | 46,84 | ATACAND 16MG | 08736769 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,71 | 24,51 | -2,80 | CANDESARTAN STADA 16MG TAB | 09443182 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTANCILEX - CT 16MG | 09066213 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN HEU 16 TAB | 15864640 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN HENNIG 16 MG | 09530797 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN BETA 16MG TAB | 19211389 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN RATIO 16MG TAB | 08879782 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN BIOMO 16MG | 09474975 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN ABZ 16MG | 09074980 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,72 | 24,51 | -2,79 | CANDESARTAN HEU 16MGHEUNET | 14211568 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 21,81 | 24,51 | -2,70 | CANDESARTAN MYLAN 16MG | 17629305 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 22,26 | 24,51 | -2,25 | CANDESARTAN AUROBINDO 16MG | 10142155 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 22,47 | 24,51 | -2,04 | CANDESARTAN BASICS 16MG | 09482851 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 22,49 | 24,51 | -2,02 | CANDESARTAN AL 16 MG TABL | 09297786 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 22,49 | 24,51 | -2,02 | CANDAXIRO 16MG TABLETTEN | 14363166 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | CANDECOR 16MG TABLETTEN | 09633497 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | CANDESARTAN 1A PHARMA 16MG | 09273188 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | CANDESARTANZENTIVA 16MG | 09392272 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | CANDESARTAN AAA 16MG | 09531816 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | CANDESARTAN HEXAL 16MG TAB | 09390646 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 27,07 | 24,51 | 2,56 | CANDESARTAN PUREN 16MG | 11353871 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 39,04 | 24,51 | 14,53 | ATACAND 16MG | 03042513 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 39,09 | 24,51 | 14,58 | ATACAND 16MG | 01413632 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 39,12 | 24,51 | 14,61 | ATACAND 16MG | 01408252 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 41,80 | 24,51 | 17,29 | BLOPRESS 16MG | 01137712 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,16 | 24,51 | 18,65 | BLOPRESS 16MG TABLETTEN | 17185297 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,17 | 24,51 | 18,66 | ATACAND 16MG | 11730457 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,28 | 24,51 | 18,77 | BLOPRESS 16MG | 11046117 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,29 | 24,51 | 18,78 | BLOPRESS 16MG | 04142748 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,30 | 24,51 | 18,79 | BLOPRESS 16MG | 01998756 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 43,36 | 24,51 | 18,85 | BLOPRESS 16MG | 04985027 | 52 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 51,28 | 24,51 | 26,77 | ATACAND 16MG | 02399549 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 51,29 | 24,51 | 26,78 | BLOPRESS 16MG TAB | 17275161 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 70,32 | 24,51 | 45,81 | ATACAND 16MG | 01617694 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 70,34 | 24,51 | 45,83 | ATACAND 16MG TABLETTEN | 13987278 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 70,35 | 24,51 | 45,84 | ATACAND 16MG TABLETTEN | 18218716 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 70,54 | 24,51 | 46,03 | ATACAND 16MG TABLETTEN | 16797526 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 70,71 | 24,51 | 46,20 | ATACAND 16MG B | 04037980 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 99,09 | 24,51 | 74,58 | BLOPRESS 16MG | 08625188 | 53 |
+| Candesartan | 11,54 | 1,1 | 98 | TABL | 118,31 | 24,51 | 93,80 | ATACAND 16MG | 08736775 | 53 |
+| Candesartan | 11,54 | 1,1 | 100 | TABL | 22,69 | 24,76 | -2,07 | CANDESARTAN RATIO 16MG DO | 19535726 | 53 |
+| Candesartan | 11,54 | 1,1 | 100 | TABL | 24,76 | 24,76 | 0,00 | CANDESARTAN HEXA 16MG DOSE | 17420568 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN BETA 32MG TAB | 19211395 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN 1A PHARMA 32MG | 09273194 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN HEXAL 32MG TAB | 09390652 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN RATIO 32MG TAB | 08879799 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN ABZ 32MG | 09074997 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN HEU 32MGHEUNET | 14211574 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,12 | 16,98 | -1,86 | CANDESARTAN HEU 32 TAB | 15864657 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,15 | 16,98 | -1,83 | CANDESARTAN BIOMO 32MG | 09475006 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,21 | 16,98 | -1,77 | CANDAXIRO 32MG TABLETTEN | 14363172 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,59 | 16,98 | -1,39 | CANDESARTAN STADA 32MG TAB | 09443199 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 15,92 | 16,98 | -1,06 | CANDESARTAN AUROBINDO 32MG | 10142161 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 16,51 | 16,98 | -0,47 | CANDESARTANZENTIVA 32MG | 09392289 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 16,59 | 16,98 | -0,39 | CANDESARTAN AL 32MG TABL | 18239842 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 16,97 | 16,98 | -0,01 | CANDESARTAN BASICS 32MG | 09482868 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 16,98 | 16,98 | 0,00 | CANDECOR 32MG TABLETTEN | 09633505 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 16,98 | 16,98 | 0,00 | CANDESARTAN KRKA 32MG TAB | 14272529 | 53 |
+| Candesartan | 23,08 | 2,2 | 28 | TABL | 17,56 | 16,98 | 0,58 | CANDESARTAN PUREN 32MG | 11353888 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,61 | 21,59 | -1,98 | CANDESARTAN BETA 32MG TAB | 19211403 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,61 | 21,59 | -1,98 | CANDESARTAN RATIO 32MG TAB | 08879807 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,61 | 21,59 | -1,98 | CANDESARTAN ABZ 32MG | 09075005 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,61 | 21,59 | -1,98 | CANDESARTAN BIOMO 32MG | 09475012 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,62 | 21,59 | -1,97 | CANDESARTAN HEU 32MGHEUNET | 14211597 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,62 | 21,59 | -1,97 | CANDESARTAN HEU 32 TAB | 15864663 | 53 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,64 | 21,59 | -1,95 | CANDESARTAN STADA 32MG TAB | 09443207 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,64 | 21,59 | -1,95 | CANDESARTAN MYLAN 32MG | 17629280 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 19,72 | 21,59 | -1,87 | CANDAXIRO 32MG TABLETTEN | 14363189 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,57 | 21,59 | -0,02 | CANDESARTAN BASICS 32MG | 09482874 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDESARTAN HEXAL 32MG TAB | 09390669 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDESARTAN 1A PHARMA 32MG | 09273202 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDESARTANZENTIVA 32MG | 09392295 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDECOR 32MG TABLETTEN | 09633511 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDESARTAN KRKA 32MG TAB | 14272535 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 21,59 | 21,59 | 0,00 | CANDESARTAN AL 32MG TABL | 18239859 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 22,74 | 21,59 | 1,15 | CANDESARTAN AUROBINDO 32MG | 10142178 | 54 |
+| Candesartan | 23,08 | 2,2 | 56 | TABL | 23,04 | 21,59 | 1,45 | CANDESARTAN PUREN 32MG | 11353894 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 23,40 | 28,29 | -4,89 | CANDESARTAN BIOMO 32MG | 09475029 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 23,41 | 28,29 | -4,88 | CANDESARTAN HEU 32 TAB | 15864686 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 23,41 | 28,29 | -4,88 | CANDESARTAN HEU 32MGHEUNET | 14211605 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,41 | 28,29 | -3,88 | CANDESARTAN BETA 32MG TAB | 19211426 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,41 | 28,29 | -3,88 | CANDESARTAN HENNIG 32 MG | 09530834 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,41 | 28,29 | -3,88 | CANDESARTAN RATIO 32MG TAB | 08879813 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,41 | 28,29 | -3,88 | CANDESARTAN ABZ 32MG | 09075011 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,67 | 28,29 | -3,62 | CANDESARTAN STADA 32MG TAB | 09444388 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 24,67 | 28,29 | -3,62 | CANDESARTAN AUROBINDO 32MG | 10142184 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 25,03 | 28,29 | -3,26 | CANDESARTAN BASICS 32MG | 09482880 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 25,04 | 28,29 | -3,25 | CANDESARTAN AAA 32MG | 09531845 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 25,04 | 28,29 | -3,25 | CANDAXIRO 32MG TABLETTEN | 14363195 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 25,53 | 28,29 | -2,76 | CANDESARTAN PUREN 32MG | 11353902 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 25,55 | 28,29 | -2,74 | CANDESARTAN AL 32 MG TABL | 09297591 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 28,29 | 28,29 | 0,00 | CANDESARTANZENTIVA 32MG | 09392303 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 28,29 | 28,29 | 0,00 | CANDESARTAN MYLAN 32MG | 17629311 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 28,29 | 28,29 | 0,00 | CANDESARTAN 1A PHARMA 32MG | 09273219 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 28,29 | 28,29 | 0,00 | CANDECOR 32MG TABLETTEN | 09633528 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 28,29 | 28,29 | 0,00 | CANDESARTAN HEXAL 32MG TAB | 09390675 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 76,96 | 28,29 | 48,67 | BLOPRESS 32MG TABLETTEN | 13233705 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 82,74 | 28,29 | 54,45 | ATACAND PROTECT 32MG TAB | 16511688 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 82,88 | 28,29 | 54,59 | ATACAND PROTECT 32MG | 19842865 | 54 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 82,88 | 28,29 | 54,59 | ATACAND PROTECT 32MG | 19842871 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 83,69 | 28,29 | 55,40 | BLOPRESS 32MG TABLETTEN | 17919368 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 83,70 | 28,29 | 55,41 | BLOPRESS 32MG | 09295089 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 83,73 | 28,29 | 55,44 | BLOPRESS 32MG | 07121103 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 83,76 | 28,29 | 55,47 | BLOPRESS 32MG | 11046146 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 83,85 | 28,29 | 55,56 | BLOPRESS 32MG | 05992236 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 86,69 | 28,29 | 58,40 | ATACAND PROTECT 32MG TAB | 18364524 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 86,69 | 28,29 | 58,40 | ATACAND PROTECT 32MG TAB | 19767394 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 86,75 | 28,29 | 58,46 | ATACAND PROTECT 32MG | 10002750 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 86,81 | 28,29 | 58,52 | ATACAND PROTECT 32MG TAB | 17175057 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 99,67 | 28,29 | 71,38 | ATACAND PROTECT 32MG TABLE | 19058255 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 99,76 | 28,29 | 71,47 | ATACAND PROTECT 32MG TABL | 09273076 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 100,27 | 28,29 | 71,98 | ATACAND PROTECT 32MG | 00105549 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 100,52 | 28,29 | 72,23 | ATACAND PROTECT 32MG | 02841577 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 122,57 | 28,29 | 94,28 | BLOPRESS 32MG | 03420903 | 55 |
+| Candesartan | 23,08 | 2,2 | 98 | TABL | 146,98 | 28,29 | 118,69 | ATACAND PROTECT 32MG | 03705592 | 55 |
+| Candesartan | 23,08 | 2,2 | 100 | TABL | 28,61 | 28,61 | 0,00 | CANDESARTAN HEXA 32MG DOSE | 17420574 | 55 |
+| Eprosartan | 600 | 1 | 28 | FTBL | 15,71 | 15,71 | 0,00 | EPROSARTAN ARX 600MG FTA | 18810768 | 55 |
+| Eprosartan | 600 | 1 | 28 | FTBL | 40,71 | 15,71 | 25,00 | EPROSARTAN RATIO 600MG | 03574552 | 55 |
+| Eprosartan | 600 | 1 | 56 | FTBL | 19,10 | 19,10 | 0,00 | EPROSARTAN ARX 600MG FTA | 18810774 | 55 |
+| Eprosartan | 600 | 1 | 56 | FTBL | 69,10 | 19,10 | 50,00 | EPROSARTAN RATIO 600MG | 03574569 | 55 |
+| Eprosartan | 600 | 1 | 98 | FTBL | 24,07 | 24,07 | 0,00 | EPROSARTAN ARX 600MG FTA | 18810780 | 55 |
+| Eprosartan | 600 | 1 | 98 | FTBL | 83,15 | 24,07 | 59,08 | TEVETEN MONO 600MG | 00754532 | 55 |
+| Eprosartan | 600 | 1 | 98 | FTBL | 83,15 | 24,07 | 59,08 | TEVETEN MONO 600MG | 00577426 | 55 |
+| Eprosartan | 600 | 1 | 98 | FTBL | 89,29 | 24,07 | 65,22 | TEVETEN MONO 600MG | 02585140 | 55 |
+| Eprosartan | 600 | 1 | 98 | FTBL | 99,08 | 24,07 | 75,01 | EPROSARTAN RATIO 600MG | 03574612 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 13,91 | 14,64 | -0,73 | IRBESARTAN FAIR-MED 75MG | 12700352 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 13,91 | 14,64 | -0,73 | IRBESARTAN ARX 75MG FTA | 18660441 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | TABL | 13,97 | 14,64 | -0,67 | IRBESARTAN AUROBINDO 75MG | 02718428 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 14,59 | 14,64 | -0,05 | IRBESARTAN HEUMANN 75 MG | 19129593 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 14,59 | 14,64 | -0,05 | IRBESARTAN 1A PHARMA 75MG | 09607152 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | IRBESARTAN 75MG HEXAL | 09671894 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | FTBL | 14,97 | 14,64 | 0,33 | IFIRMASTA 75MG FILMTABL | 09726342 | 55 |
+| Irbesartan | 75 | 0,4 | 28 | TABL | 14,97 | 14,64 | 0,33 | IRBESARTAN PUREN 75MG | 12893612 | 55 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,01 | 17,03 | -0,02 | IRBESARTAN ARX 75MG FTA | 18660458 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | IRBESARTAN 75MG HEXAL | 09671902 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | IRBESARTAN 1A PHARMA 75MG | 09607169 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | IRBESARTAN HEUMANN 75 MG | 19129601 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | TABL | 17,87 | 17,03 | 0,84 | IRBESARTAN AUROBINDO 75MG | 02722105 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | TABL | 17,87 | 17,03 | 0,84 | IRBESARTAN PUREN 75MG TAB | 12893629 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,87 | 17,03 | 0,84 | IFIRMASTA 75MG FILMTABL | 09726359 | 56 |
+| Irbesartan | 75 | 0,4 | 56 | FTBL | 17,87 | 17,03 | 0,84 | IRBESARTAN FAIR-MED 75MG | 12700369 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | IRBESARTAN STADA 75MG FTA | 09636952 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | IRBESARTAN ARX 75MG FTA | 18660464 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | IRBESARTAN AL 75MG | 09538149 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | TABL | 19,21 | 20,53 | -1,32 | IRBESARTAN AUROBINDO 75MG | 02722341 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | IRBESARTANZENTIVA 75MG | 09751908 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,48 | 20,53 | -0,05 | IRBESARTAN HEUMANN 75 MG | 19129618 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,49 | 20,53 | -0,04 | IFIRMASTA 75MG FILMTABL | 09726365 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | IRBESARTAN MICRO LABS 75MG | 11544849 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | IRBESARTAN 1A PHARMA 75MG | 09607181 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | IRBESARTAN 75MG HEXAL | 09671919 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | FTBL | 20,77 | 20,53 | 0,24 | IRBESARTAN FAIR-MED 75MG | 12700375 | 56 |
+| Irbesartan | 75 | 0,4 | 98 | TABL | 22,24 | 20,53 | 1,71 | IRBESARTAN PUREN 75MG TAB | 12893635 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 14,42 | 15,41 | -0,99 | IRBESARTAN ARX 150MG FTA | 18660381 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 14,59 | 15,41 | -0,82 | IRBESARTAN STADA 150MG FTA | 09636969 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,40 | 15,41 | -0,01 | IRBESARTAN 1A PHARMA 150MG | 09607198 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,40 | 15,41 | -0,01 | IRBESARTAN ABZ 150MG FTA | 09535406 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | IRBESARTAN HEUMANN 150 MG | 19129630 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | IRBESARTAN 150MG HEXAL | 09671931 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,47 | 15,41 | 0,06 | IRBESARTAN FAIR-MED 150MG | 12700286 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 15,67 | 15,41 | 0,26 | IFIRMASTA 150MG FILMTABL | 09726371 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | TABL | 15,67 | 15,41 | 0,26 | IRBESARTAN AUROBINDO 150MG | 02723820 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | TABL | 15,67 | 15,41 | 0,26 | IRBESARTAN PUREN 150MG | 12893641 | 56 |
+| Irbesartan | 150 | 0,8 | 28 | FTBL | 32,78 | 15,41 | 17,37 | APROVEL 150MG | 06937156 | 56 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 17,14 | 18,54 | -1,40 | IRBESARTAN STADA 150MG FTA | 09636975 | 56 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 17,14 | 18,54 | -1,40 | IRBESARTAN ARX 150MG FTA | 18660398 | 56 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | IRBESARTAN 1A PHARMA 150MG | 09607212 | 56 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | IRBESARTAN HEUMANN 150 MG | 19129647 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | IRBESARTAN ABZ 150MG FTA | 09535412 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | IRBESARTAN 150MG HEXAL | 09671948 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | IRBESARTANZENTIVA 150MG | 09751920 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | TABL | 18,87 | 18,54 | 0,33 | IRBESARTAN AUROBINDO 150MG | 02724216 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 18,87 | 18,54 | 0,33 | IRBESARTAN FAIR-MED 150MG | 12700292 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | TABL | 19,28 | 18,54 | 0,74 | IRBESARTAN PUREN 150MG TAB | 12893658 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 19,28 | 18,54 | 0,74 | IFIRMASTA 150MG FILMTABL | 09726388 | 57 |
+| Irbesartan | 150 | 0,8 | 56 | FTBL | 46,36 | 18,54 | 27,82 | APROVEL 150MG | 03913787 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,88 | 23,09 | -2,21 | IFIRMASTA 150MG FILMTABL | 09726394 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,88 | 23,09 | -2,21 | IRBESARTAN ARX 150MG FTA | 18660406 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,91 | 23,09 | -2,18 | IRBESARTAN STADA 150MG FTA | 09636981 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,91 | 23,09 | -2,18 | IRBESARTAN HENNIG 150 MG | 09782719 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,91 | 23,09 | -2,18 | IRBESARTAN AL 150MG | 09538178 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 20,91 | 23,09 | -2,18 | IRBESARTAN AUROBINDO 150MG | 02724222 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,91 | 23,09 | -2,18 | IRBESARTAN ABZ 150MG FTA | 09535429 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 20,91 | 23,09 | -2,18 | IRBESARTAN HEUMANN 150 MG | 19129653 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 23,07 | 23,09 | -0,02 | IRBESARTANZENTIVA 150MG | 09751937 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 23,07 | 23,09 | -0,02 | IRBESARTAN MICRO LABS150MG | 11544878 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | IRBESARTAN 1A PHARMA 150MG | 09607229 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | IRBESARTAN 150MG HEXAL | 09671954 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 23,97 | 23,09 | 0,88 | IRBESARTAN FAIR-MED 150MG | 12700300 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 24,68 | 23,09 | 1,59 | IRBESARTAN PUREN 150MG TAB | 12893664 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 48,91 | 23,09 | 25,82 | APROVEL 150MG | 07746487 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 48,91 | 23,09 | 25,82 | APROVEL 150MG TABLETTEN | 16909103 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 50,31 | 23,09 | 27,22 | APROVEL 150MG FTA | 17877612 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 50,31 | 23,09 | 27,22 | APROVEL 150MG FILMTABLETTE | 16488357 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 50,34 | 23,09 | 27,25 | APROVEL 150MG | 03387117 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 50,44 | 23,09 | 27,35 | APROVEL 150MG | 05739187 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 51,05 | 23,09 | 27,96 | APROVEL 150MG TABLETTEN | 09714149 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 55,35 | 23,09 | 32,26 | APROVEL 150MG | 13784919 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 56,86 | 23,09 | 33,77 | APROVEL 150MG | 01312262 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 67,70 | 23,09 | 44,61 | APROVEL 150MG | 06839850 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 71,21 | 23,09 | 48,12 | KARVEA 150MG TABLETTEN | 17936906 | 57 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 71,21 | 23,09 | 48,12 | KARVEA 150MG TAB | 16397784 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 71,22 | 23,09 | 48,13 | KARVEA 150MG | 20155006 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | TABL | 71,22 | 23,09 | 48,13 | KARVEA 150MG TAB | 17447395 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 71,22 | 23,09 | 48,13 | KARVEA 150MG FILMTABLETTEN | 20109383 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 96,77 | 23,09 | 73,68 | APROVEL 150MG | 00145709 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 115,06 | 23,09 | 91,97 | APROVEL 150MG | 02766249 | 58 |
+| Irbesartan | 150 | 0,8 | 98 | FTBL | 172,31 | 23,09 | 149,22 | KARVEA 150MG | 08588435 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,28 | 16,33 | -0,05 | IRBESARTAN ARX 300MG FTA | 18660412 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | IRBESARTAN 1A PHARMA 300MG | 09607235 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | IRBESARTAN HEUMANN 300 MG | 19129676 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | IRBESARTAN 300MG HEXAL | 09671977 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | IRBESARTAN ABZ 300MG FTA | 09535464 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | TABL | 16,89 | 16,33 | 0,56 | IRBESARTAN PUREN 300MG | 12893670 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | TABL | 16,89 | 16,33 | 0,56 | IRBESARTAN AUROBINDO 300MG | 02724280 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,89 | 16,33 | 0,56 | IFIRMASTA 300MG FILMTABL | 09726402 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 16,89 | 16,33 | 0,56 | IRBESARTAN FAIR-MED 300MG | 12700317 | 58 |
+| Irbesartan | 300 | 1,5 | 28 | FTBL | 37,73 | 16,33 | 21,40 | APROVEL 300MG | 00267335 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,25 | 20,28 | -0,03 | IRBESARTAN ARX 300MG FTA | 18660429 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | IRBESARTAN ABZ 300MG FTA | 09535470 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | IRBESARTAN 1A PHARMA 300MG | 09607241 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | IRBESARTANZENTIVA 300MG | 09751966 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | IRBESARTAN 300MG HEXAL | 09671983 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | IRBESARTAN HEUMANN 300 MG | 19129682 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | TABL | 20,86 | 20,28 | 0,58 | IRBESARTAN AUROBINDO 300MG | 02724297 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 20,86 | 20,28 | 0,58 | IRBESARTAN FAIR-MED 300MG | 12700323 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | TABL | 21,72 | 20,28 | 1,44 | IRBESARTAN PUREN 300MG TAB | 12893687 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 21,72 | 20,28 | 1,44 | IFIRMASTA 300MG FILMTABL | 09726419 | 58 |
+| Irbesartan | 300 | 1,5 | 56 | FTBL | 65,49 | 20,28 | 45,21 | APROVEL 300MG | 00267341 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | IRBESARTAN ARX 300MG FTA | 18660435 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | IRBESARTAN HENNIG 300 MG | 09782748 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | IRBESARTAN STADA 300MG FTA | 09637012 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 23,91 | 26,07 | -2,16 | IRBESARTAN AUROBINDO 300MG | 02724469 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | IRBESARTANZENTIVA 300MG | 09751972 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | IRBESARTAN AL 300MG | 09538215 | 58 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 26,03 | 26,07 | -0,04 | IRBESARTAN HEUMANN 300 MG | 19129699 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 26,04 | 26,07 | -0,03 | IFIRMASTA 300MG FILMTABL | 09726425 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 26,06 | 26,07 | -0,01 | IRBESARTAN MICRO LABS300MG | 11544915 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | IRBESARTAN 300MG HEXAL | 09672008 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | IRBESARTAN 1A PHARMA 300MG | 09607258 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 27,43 | 26,07 | 1,36 | IRBESARTAN FAIR-MED 300MG | 12700346 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 28,98 | 26,07 | 2,91 | IRBESARTAN PUREN 300MG TAB | 12893693 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 45,93 | 26,07 | 19,86 | APROVEL 300MG | 07746518 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 45,93 | 26,07 | 19,86 | APROVEL 300MG FTA | 16876467 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 45,96 | 26,07 | 19,89 | APROVEL 300MG FTA | 16747735 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 46,05 | 26,07 | 19,98 | APROVEL 300MG | 00267720 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 51,05 | 26,07 | 24,98 | APROVEL 300MG | 05548895 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 58,58 | 26,07 | 32,51 | APROVEL 300MG | 02540344 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 60,90 | 26,07 | 34,83 | APROVEL 300MG | 01312279 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 86,56 | 26,07 | 60,49 | KARVEA 300MG TABLETTEN | 17867737 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 86,62 | 26,07 | 60,55 | KARVEA 300MG TAB | 17447403 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 86,63 | 26,07 | 60,56 | KARVEA 300MG | 01230854 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | TABL | 90,23 | 26,07 | 64,16 | KARVEA 300MG TAB | 16397749 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 228,93 | 26,07 | 202,86 | KARVEA 300MG | 08588470 | 59 |
+| Irbesartan | 300 | 1,5 | 98 | FTBL | 272,81 | 26,07 | 246,74 | APROVEL 300MG | 02766367 | 59 |
+| Losartan | 11,47 | 0,2 | 21 | FTBL | 13,58 | 13,58 | 0,00 | LOSARTAN 12.5 1A PHARMA | 05368986 | 59 |
+| Losartan | 11,47 | 0,2 | 21 | FTBL | 13,58 | 13,58 | 0,00 | LOSARTAN ATID 12.5MG | 06474578 | 59 |
+| Losartan | 11,47 | 0,2 | 21 | FTBL | 13,58 | 13,58 | 0,00 | LOSARTAN HEXAL 12.5MG | 03308862 | 59 |
+| Losartan | 11,47 | 0,2 | 21 | FTBL | 15,26 | 13,58 | 1,68 | LOSARTAN KALIUM AXC 12.5MG | 07688287 | 59 |
+| Losartan | 11,47 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | LOSARTAN KALIUM TAD 12.5MG | 02818064 | 59 |
+| Losartan | 11,47 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | LOSARTAN KALIUM AXC 12.5MG | 05458376 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,11 | 14,64 | -0,53 | LOSARTAN AMAROX 25MG | 18273402 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,11 | 14,64 | -0,53 | LOSARTAN HEUMANN 25MG | 12658242 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,60 | 14,64 | -0,04 | LOSAR TEVA 25MG FILMTABL | 00581296 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | LOSARTAN AL 25MG FTA | 18239724 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | LOSARTAN 25 1A PHARMA | 05368992 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,63 | 14,64 | -0,01 | LOSARTAN KALIUM AXCOU 25MG | 02495224 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | LOSARTAN HEXAL 25MG | 01592221 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | LOSARTAN AXIROMED 25MG FTA | 13817352 | 59 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | LOSARTAN ATID 25MG | 00615931 | 60 |
+| Losartan | 22,93 | 0,4 | 28 | FTBL | 14,97 | 14,64 | 0,33 | LOSARTAN KALIUM PUREN 25MG | 13572005 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 16,15 | 17,03 | -0,88 | LOSARTAN AMAROX 25MG | 18273419 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 16,15 | 17,03 | -0,88 | LOSARTAN HEUMANN 25MG | 12658259 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | LOSARTAN ATID 25MG | 00615948 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | LOSARTAN KALIUM AXCOU 25MG | 02495230 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | LOSARTAN AXIROMED 25MG FTA | 13817369 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | LOSARTAN 25 1A PHARMA | 05369000 | 60 |
+| Losartan | 22,93 | 0,4 | 56 | FTBL | 17,87 | 17,03 | 0,84 | LOSARTAN KALIUM PUREN 25MG | 13572011 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | LOSARTAN-KALI 123ACU 25MG | 19266692 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | LOSARTAN HEUMANN 25MG | 12658265 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | LOSARTAN - CT 25MG | 06104226 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | LOSARTAN STADA 25MG FTA | 18486061 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | LOSARTAN AMAROX 25MG | 18273425 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,50 | 20,53 | -0,03 | LOSARTAN AL 25MG FTA | 18239730 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN ATID 25MG | 00615954 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN KALIUM TAD 25MG | 09191579 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN KALIUM AXCOU 25MG | 02495247 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN HEXAL 25MG | 01592267 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN KALIUM PUREN 25MG | 13572028 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN AXIROMED 25MG FTA | 13817375 | 60 |
+| Losartan | 22,93 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | LOSARTAN 25 1A PHARMA | 05369017 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 14,49 | 15,41 | -0,92 | LOSARTAN AMAROX 50MG | 18273431 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 14,49 | 15,41 | -0,92 | LOSARTAN STADA 50MG FILMTA | 01253996 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 14,49 | 15,41 | -0,92 | LOSARTAN HEUMANN 50MG | 05371652 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 14,51 | 15,41 | -0,90 | LOSARTAN 50 1A PHARMA | 05369023 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,39 | 15,41 | -0,02 | LOSARTAN ATID 50MG | 00621972 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | LOSARTAN KALIUM AXCOU 50MG | 05458399 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | LOSARTAN RATIOPHARM 50MG | 09179070 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | LOSARTAN KALIUM TAD 50MG | 09691945 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | LOSARTAN HEXAL 50MG | 03215876 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | LOSARTAN AXIROMED 50MG FTA | 13817406 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 15,85 | 15,41 | 0,44 | LOSARTAN KALIUM PUREN 50MG | 13572034 | 60 |
+| Losartan | 45,87 | 0,8 | 28 | FTBL | 38,95 | 15,41 | 23,54 | LORZAAR PROTECT 50MG | 03125676 | 60 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 16,99 | 18,54 | -1,55 | LOSARTAN AMAROX 50MG | 18273448 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 16,99 | 18,54 | -1,55 | LOSARTAN HEUMANN 50MG | 05371669 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 17,01 | 18,54 | -1,53 | LOSARTAN STADA 50MG FILMTA | 01254004 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,52 | 18,54 | -0,02 | LOSARTAN ATID 50MG | 00621989 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN RATIOPHARM 50MG | 09179087 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN KALIUM TAD 50MG | 09191591 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN 50 1A PHARMA | 05369046 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN KALIUM AXCOU 50MG | 05458407 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN AXIROMED 50MG FTA | 13817412 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | LOSARTAN HEXAL 50MG | 03215882 | 61 |
+| Losartan | 45,87 | 0,8 | 56 | FTBL | 19,66 | 18,54 | 1,12 | LOSARTAN KALIUM PUREN 50MG | 13572040 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,17 | 23,09 | -1,92 | LOSARTAN-KALI 123ACU 50MG | 19266781 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,17 | 23,09 | -1,92 | LOSAR DENK 50MG | 12443180 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,17 | 23,09 | -1,92 | LOSARTAN AMAROX 50MG | 18273454 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,19 | 23,09 | -1,90 | LOSARTAN KALIUM TAD 50MG | 09191616 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,22 | 23,09 | -1,87 | LOSARTAN HEUMANN 50MG | 05371675 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,25 | 23,09 | -1,84 | LOSARTAN STADA 50MG FILMTA | 01254240 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 21,37 | 23,09 | -1,72 | LOSARTAN AL 50 MG | 05140639 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,05 | 23,09 | -0,04 | LOSARTAN ATID 50MG | 00621995 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,07 | 23,09 | -0,02 | LOSARTAN KALIUM AXCOU 50MG | 05458436 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | LOSARTAN AXIROMED 50MG FTA | 13817429 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | LOSARTAN ABZ 50MG FILMTABL | 09154986 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | LOSARTAN 50 1A PHARMA | 05369052 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | LOSARTAN KALIUM PUREN 50MG | 13572057 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | LOSARTAN HEXAL 50MG | 03215899 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 36,60 | 23,09 | 13,51 | COZAAR PROTECT 50MG | 00634070 | 61 |
+| Losartan | 45,87 | 0,8 | 98 | FTBL | 110,29 | 23,09 | 87,20 | LORZAAR PROTECT 50MG | 03125759 | 61 |
+| Losartan | 45,87 | 0,8 | 100 | FTBL | 23,31 | 23,31 | 0,00 | LOSARTAN HEXAL 50MG DOSE | 17420769 | 61 |
+| Losartan | 68,8 | 1,2 | 28 | FTBL | 15,98 | 15,98 | 0,00 | LOSARTAN 75 1A PHARMA | 05369069 | 61 |
+| Losartan | 68,8 | 1,2 | 56 | FTBL | 19,62 | 19,62 | 0,00 | LOSARTAN 75 1A PHARMA | 05369075 | 61 |
+| Losartan | 68,8 | 1,2 | 56 | FTBL | 19,62 | 19,62 | 0,00 | LOSARTAN HEXAL 75MG | 01606006 | 61 |
+| Losartan | 68,8 | 1,2 | 98 | FTBL | 24,94 | 24,94 | 0,00 | LOSARTAN HEXAL 75MG | 01606012 | 61 |
+| Losartan | 68,8 | 1,2 | 98 | FTBL | 24,94 | 24,94 | 0,00 | LOSARTAN AL 75MG FTA | 18239747 | 61 |
+| Losartan | 68,8 | 1,2 | 98 | FTBL | 24,94 | 24,94 | 0,00 | LOSARTAN 75 1A PHARMA | 05369081 | 61 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 14,97 | 16,33 | -1,36 | LOSARTAN HEUMANN 100MG | 05371681 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 14,97 | 16,33 | -1,36 | LOSARTAN AMAROX 100MG | 18273371 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN KALIUM AXCOU100MG | 05458442 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN ATID 100MG | 00629005 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN KALIUM TAD 100MG | 09691951 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN HEXAL 100MG | 03249898 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN AXIROMED100MG FTA | 13817441 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | LOSARTAN 100 1A PHARMA | 05369098 | 62 |
+| Losartan | 91,74 | 1,5 | 28 | FTBL | 17,01 | 16,33 | 0,68 | LOSARTAN KALIUM PUREN100MG | 13572063 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 17,09 | 20,28 | -3,19 | LOSARTAN AMAROX 100MG | 18273388 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 17,09 | 20,28 | -3,19 | LOSARTAN HEUMANN 100MG | 05371698 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,25 | 20,28 | -0,03 | LOSAR TEVA 100MG FILMTABL | 01845455 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,27 | 20,28 | -0,01 | LOSARTAN KALIUM AXCOU100MG | 05458459 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | LOSARTAN 100 1A PHARMA | 05369106 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | LOSARTAN ATID 100MG | 00629011 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | LOSARTAN HEXAL 100MG | 03249958 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | LOSARTAN KALIUM TAD 100MG | 09191622 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | LOSARTAN AXIROMED100MG FTA | 13817458 | 62 |
+| Losartan | 91,74 | 1,5 | 56 | FTBL | 21,96 | 20,28 | 1,68 | LOSARTAN KALIUM PUREN100MG | 13572086 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,81 | 26,07 | -2,26 | LOSAR DENK 100MG | 12443151 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,82 | 26,07 | -2,25 | LOSARTAN-KALI 123ACU 100MG | 19266663 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,85 | 26,07 | -2,22 | LOSARTAN AMAROX 100MG | 18273394 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | LOSARTAN HEUMANN 100MG | 05371706 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,94 | 26,07 | -2,13 | LOSARTAN AL 100 MG | 05140734 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 23,95 | 26,07 | -2,12 | LOSARTAN STADA 100MG FILMT | 01256262 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 24,20 | 26,07 | -1,87 | LOSARTAN KALIUM TAD 100MG | 09191639 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,05 | 26,07 | -0,02 | LOSARTAN ATID 100MG | 00629028 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN KALIUM AXCOU100MG | 05458465 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN 100 1A PHARMA | 05369112 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN ABZ 100MG FILMTAB | 09154992 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN AXIROMED100MG FTA | 13817464 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN HEXAL 100MG | 03249964 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | LOSARTAN KALIUM PUREN100MG | 13572092 | 62 |
+| Losartan | 91,74 | 1,5 | 98 | FTBL | 136,78 | 26,07 | 110,71 | LORZAAR PROTECT 100MG | 03126121 | 62 |
+| Losartan | 91,74 | 1,5 | 100 | FTBL | 26,36 | 26,36 | 0,00 | LOSARTAN HEXAL 100MG DOSE | 17420746 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | OLMESARTAN GLENMARK 10MG | 12360057 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | OLMESARTAN MEDOX ACC 10MG | 12379631 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | OLMESARTAN AMAROX 10MG FTA | 16804516 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | OLMESARTAN VIVANTA 10MG | 19829511 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | OLMESARTAN ABZ 10 MG FTA | 11856046 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | OLMESARTAN AL 10 MG FTA | 12571995 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | OLMESARTAN 1A PHARMA 10MG | 12408479 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | OLMESARTAN AL 10MG FTA | 19818803 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 14,65 | 14,64 | 0,01 | OLMESARTAN MEDOX MACLE10MG | 16011980 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 15,24 | 14,64 | 0,60 | OLMECOR 10MG FTA | 12647988 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 29,23 | 14,64 | 14,59 | VOTUM 10MG | 02170025 | 63 |
+| Olmesartan | 7,99 | 0,4 | 28 | FTBL | 29,23 | 14,64 | 14,59 | OLMETEC 10MG | 02231146 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 16,99 | 17,03 | -0,04 | OLMESARTAN VIVANTA 10MG | 19829557 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 16,99 | 17,03 | -0,04 | OLMESARTAN AMAROX 10MG FTA | 16804522 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 16,99 | 17,03 | -0,04 | OLMESARTAN ABZ 10 MG FTA | 11856052 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 16,99 | 17,03 | -0,04 | OLMESARTAN GLENMARK 10MG | 12360063 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 17,01 | 17,03 | -0,02 | OLMESARTAN MEDOX ACC 10MG | 12379648 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | OLMESARTAN 1A PHARMA 10MG | 12408485 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | OLMESARTAN AL 10 MG FTA | 12572003 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | OLMESARTAN AL 10MG FTA | 19818826 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 17,04 | 17,03 | 0,01 | OLMESARTAN MEDOX MACLE10MG | 18360147 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 18,41 | 17,03 | 1,38 | OLMECOR 10MG FTA | 12648002 | 63 |
+| Olmesartan | 7,99 | 0,4 | 56 | FTBL | 40,25 | 17,03 | 23,22 | OLMETEC 10MG | 02154836 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN VIVANTA 10MG | 19829540 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN MEDOX ACC 10MG | 12379654 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMECOR 10MG FTA | 12648019 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN GLENMARK 10MG | 12360092 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN AL 10MG FTA | 19818855 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN AL 10 MG FTA | 12572026 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,84 | 20,53 | -0,69 | OLMESARTAN AMAROX 10MG FTA | 16804539 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 19,85 | 20,53 | -0,68 | OLMESARTAN MEDOX MACLE10MG | 18360153 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 20,48 | 20,53 | -0,05 | OLMESARTAN RATIO 10MG | 11856709 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 20,48 | 20,53 | -0,05 | OLMESARTAN ABZ 10 MG FTA | 11856069 | 63 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 20,49 | 20,53 | -0,04 | OLMESARTAN 1A PHARMA 10MG | 12408491 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 48,93 | 20,53 | 28,40 | OLMETEC 10MG | 06574541 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 48,94 | 20,53 | 28,41 | OLMETEC 10MG FILMTABLETTEN | 17835588 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 49,00 | 20,53 | 28,47 | OLMETEC 10MG | 06572743 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 49,12 | 20,53 | 28,59 | OLMETEC 10MG | 04787758 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 49,14 | 20,53 | 28,61 | OLMETEC 10MG FILMTABLETTEN | 01988893 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 52,07 | 20,53 | 31,54 | OLMETEC 10MG FILMTABLETTEN | 00497621 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 56,14 | 20,53 | 35,61 | OLMETEC 10MG | 02154859 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 61,50 | 20,53 | 40,97 | OLMETEC 10MG | 00754242 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 74,72 | 20,53 | 54,19 | VOTUM 10MG | 02170054 | 64 |
+| Olmesartan | 7,99 | 0,4 | 98 | FTBL | 74,72 | 20,53 | 54,19 | OLMETEC 10MG | 02231175 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN AMAROX 20MG FTA | 16804545 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN MEDOX ACC 20MG | 12379660 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN ABZ 20 MG FTA | 11856075 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN GLENMARK 20MG | 12360100 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN VIVANTA 20MG | 19829534 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,55 | 15,58 | -0,03 | OLMESARTAN RATIO 20MG | 11856715 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,57 | 15,58 | -0,01 | OLMESARTAN MEDOX MACLE20MG | 16011997 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,58 | 15,58 | 0,00 | OLMESARTAN AL 20 MG FTA | 12572032 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,58 | 15,58 | 0,00 | OLMESARTAN 1A PHARMA 20MG | 12408516 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 15,58 | 15,58 | 0,00 | OLMESARTAN AL 20MG FTA | 19818861 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 16,20 | 15,58 | 0,62 | OLMECOR 20MG FTA | 12648025 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 34,41 | 15,58 | 18,83 | OLMETEC 20MG | 07544252 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 34,75 | 15,58 | 19,17 | VOTUM 20MG | 02170114 | 64 |
+| Olmesartan | 15,99 | 0,9 | 28 | FTBL | 34,75 | 15,58 | 19,17 | OLMETEC 20MG | 02231198 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN MEDOX ACC 20MG | 12379677 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN AMAROX 20MG FTA | 16804551 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN GLENMARK 20MG | 12360117 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN VIVANTA 20MG | 19829497 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN RATIO 20MG | 11856721 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,81 | 18,84 | -0,03 | OLMESARTAN ABZ 20 MG FTA | 11856081 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,83 | 18,84 | -0,01 | OLMESARTAN MEDOX MACLE20MG | 18360176 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,84 | 18,84 | 0,00 | OLMESARTAN AL 20MG FTA | 19818878 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,84 | 18,84 | 0,00 | OLMESARTAN AL 20 MG FTA | 12572049 | 64 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 18,84 | 18,84 | 0,00 | OLMESARTAN 1A PHARMA 20MG | 12408522 | 65 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 20,33 | 18,84 | 1,49 | OLMECOR 20MG FTA | 12648048 | 65 |
+| Olmesartan | 15,99 | 0,9 | 56 | FTBL | 57,89 | 18,84 | 39,05 | OLMETEC 20MG FILMTABLETTEN | 06138018 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,15 | 23,60 | -1,45 | OLMESARTAN VIVANTA 20MG | 19829505 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,15 | 23,60 | -1,45 | OLMESARTAN AMAROX 20MG FTA | 16804568 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,15 | 23,60 | -1,45 | OLMESARTAN GLENMARK 20MG | 12360146 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,17 | 23,60 | -1,43 | OLMECOR 20MG FTA | 12648060 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,18 | 23,60 | -1,42 | OLMESARTAN MEDOX ACC 20MG | 12379683 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,19 | 23,60 | -1,41 | OLMESARTAN AL 20MG FTA | 19818884 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,19 | 23,60 | -1,41 | OLMESARTAN AL 20 MG FTA | 12572055 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 22,21 | 23,60 | -1,39 | OLMESARTAN MEDOX MACLE20MG | 18360182 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 23,45 | 23,60 | -0,15 | OLMESARTAN RATIO 20MG | 11856738 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 23,45 | 23,60 | -0,15 | OLMESARTAN ABZ 20 MG FTA | 11856106 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 23,56 | 23,60 | -0,04 | OLMESARTAN 1A PHARMA 20MG | 12408539 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 55,76 | 23,60 | 32,16 | OLMETEC 20MG | 05523702 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 55,86 | 23,60 | 32,26 | OLMETEC 20MG | 06572789 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 55,91 | 23,60 | 32,31 | OLMETEC 20MG FILMTABLETTEN | 16002633 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 55,97 | 23,60 | 32,37 | OLMETEC 20MG FILMTABLETTEN | 14441860 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 56,01 | 23,60 | 32,41 | OLMETEC 20MG | 00204027 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 56,57 | 23,60 | 32,97 | OLMETEC 20MG FILMTABLETTEN | 06906032 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 80,67 | 23,60 | 57,07 | OLMETEC 20MG FILMTABLETTEN | 05371362 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 80,72 | 23,60 | 57,12 | OLMETEC 20MG | 00177081 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 94,94 | 23,60 | 71,34 | OLMETEC 20MG | 02231212 | 65 |
+| Olmesartan | 15,99 | 0,9 | 98 | FTBL | 94,94 | 23,60 | 71,34 | VOTUM 20MG | 02170137 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,51 | 16,53 | -0,02 | OLMESARTAN ABZ 40 MG FTA | 11856112 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,51 | 16,53 | -0,02 | OLMESARTAN MEDOX ACC 40MG | 12379708 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,51 | 16,53 | -0,02 | OLMESARTAN GLENMARK 40MG | 12360152 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,51 | 16,53 | -0,02 | OLMESARTAN VIVANTA 40MG | 19829528 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,51 | 16,53 | -0,02 | OLMESARTAN AMAROX 40MG FTA | 16804574 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,53 | 16,53 | 0,00 | OLMESARTAN 1A PHARMA 40MG | 12408545 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,53 | 16,53 | 0,00 | OLMESARTAN AL 40MG FTA | 19818890 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,53 | 16,53 | 0,00 | OLMESARTAN AL 40 MG FTA | 12572061 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 16,54 | 16,53 | 0,01 | OLMESARTAN MEDOX MACLE40MG | 16012005 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 17,34 | 16,53 | 0,81 | OLMECOR 40MG FTA | 12648083 | 65 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 34,90 | 16,53 | 18,37 | OLMETEC 40MG | 00096603 | 66 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 40,88 | 16,53 | 24,35 | VOTUM 40MG | 02170166 | 66 |
+| Olmesartan | 31,97 | 1,7 | 28 | FTBL | 40,88 | 16,53 | 24,35 | OLMETEC 40MG | 02231413 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,66 | 20,68 | -0,02 | OLMESARTAN GLENMARK 40MG | 12360169 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,66 | 20,68 | -0,02 | OLMESARTAN ABZ 40 MG FTA | 11856129 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,66 | 20,68 | -0,02 | OLMESARTAN VIVANTA 40MG | 19829563 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,66 | 20,68 | -0,02 | OLMESARTAN MEDOX ACC 40MG | 12379714 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,66 | 20,68 | -0,02 | OLMESARTAN AMAROX 40MG FTA | 16804580 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,68 | 20,68 | 0,00 | OLMESARTAN 1A PHARMA 40MG | 12408551 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,68 | 20,68 | 0,00 | OLMESARTAN AL 40MG FTA | 19818909 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,68 | 20,68 | 0,00 | OLMESARTAN AL 40 MG FTA | 12572078 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 20,69 | 20,68 | 0,01 | OLMESARTAN MEDOX MACLE40MG | 18360199 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 22,63 | 20,68 | 1,95 | OLMECOR 40MG FTA | 12648114 | 66 |
+| Olmesartan | 31,97 | 1,7 | 56 | FTBL | 60,56 | 20,68 | 39,88 | OLMETEC 40MG | 00102491 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 24,98 | 26,78 | -1,80 | OLMECOR 40MG FTA | 12648120 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 24,99 | 26,78 | -1,79 | OLMESARTAN VIVANTA 40MG | 19829592 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 24,99 | 26,78 | -1,79 | OLMESARTAN MEDOX ACC 40MG | 12379720 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 24,99 | 26,78 | -1,79 | OLMESARTAN GLENMARK 40MG | 12360175 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 24,99 | 26,78 | -1,79 | OLMESARTAN AMAROX 40MG FTA | 16804597 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 25,03 | 26,78 | -1,75 | OLMESARTAN AL 40 MG FTA | 12572084 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 25,03 | 26,78 | -1,75 | OLMESARTAN AL 40MG FTA | 19818915 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 25,04 | 26,78 | -1,74 | OLMESARTAN MEDOX MACLE40MG | 18360207 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 26,62 | 26,78 | -0,16 | OLMESARTAN RATIO 40MG | 11856767 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 26,62 | 26,78 | -0,16 | OLMESARTAN ABZ 40 MG FTA | 11856098 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 26,73 | 26,78 | -0,05 | OLMESARTAN 1A PHARMA 40MG | 12408568 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 63,99 | 26,78 | 37,21 | OLMETEC 40MG | 06574570 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 64,08 | 26,78 | 37,30 | OLMETEC 40MG FILMTABLETTEN | 17835594 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 64,12 | 26,78 | 37,34 | OLMETEC 40MG | 06572826 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 64,16 | 26,78 | 37,38 | OLMETEC 40MG FILMTABLETTEN | 02129206 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 69,60 | 26,78 | 42,82 | OLMETEC 40MG | 05356351 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 69,60 | 26,78 | 42,82 | OLMETEC 40MG | 07544269 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 93,97 | 26,78 | 67,19 | OLMETEC 40MG | 00754199 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 117,31 | 26,78 | 90,53 | VOTUM 40MG | 02170189 | 66 |
+| Olmesartan | 31,97 | 1,7 | 98 | FTBL | 117,31 | 26,78 | 90,53 | OLMETEC 40MG | 02231442 | 66 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,61 | 14,64 | -0,03 | TELMISARTAN ABZ 20MG | 02179368 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,61 | 14,64 | -0,03 | TELMISARTAN HEXAL 20MG | 08926671 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,61 | 14,64 | -0,03 | TELMISARTAN 1A PHARMA 20MG | 01620868 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,61 | 14,64 | -0,03 | TELMISARTAN HEU 20MGHEUNET | 14211611 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | FTBL | 14,61 | 14,64 | -0,03 | TELMISARTAN GLENMARK 20MG | 11047619 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,61 | 14,64 | -0,03 | TELMISARTAN RATIOPH 20MG | 02709837 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,64 | 14,64 | 0,00 | TELMISARTAN HEU 20 | 15864692 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 14,64 | 14,64 | 0,00 | TELMISARTAN AXIROMED 20MG | 18018041 | 67 |
+| Telmisartan | 20 | 0,4 | 28 | TABL | 23,61 | 14,64 | 8,97 | MICARDIS 20MG | 01997567 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | TABL | 17,01 | 17,03 | -0,02 | TELMISARTAN ABZ 20MG | 02179374 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | FTBL | 17,01 | 17,03 | -0,02 | TELMISARTAN GLENMARK 20MG | 11047625 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | TABL | 17,01 | 17,03 | -0,02 | TELMISARTAN HEU 20MGHEUNET | 14211628 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | TABL | 17,01 | 17,03 | -0,02 | TELMISARTAN RATIOPH 20MG | 02710409 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | TABL | 17,03 | 17,03 | 0,00 | TELMISARTAN AXIROMED 20MG | 18018058 | 67 |
+| Telmisartan | 20 | 0,4 | 56 | TABL | 17,03 | 17,03 | 0,00 | TELMISARTAN HEU 20 | 15864700 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,46 | 20,53 | -0,07 | TELMISARTAN HEU 20MGHEUNET | 14211634 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,46 | 20,53 | -0,07 | TELMISARTAN PUREN 20MG TAB | 18457220 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | FTBL | 20,49 | 20,53 | -0,04 | TELMISARTAN GLENMARK 20MG | 11047631 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,49 | 20,53 | -0,04 | TELMISARTAN ABZ 20MG | 02179411 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,49 | 20,53 | -0,04 | TELMISARTAN RATIOPH 20MG | 02710421 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,53 | 20,53 | 0,00 | TELMISARTAN AXIROMED 20MG | 18018064 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,53 | 20,53 | 0,00 | TELMISARTAN MICRO LABS20MG | 13881321 | 67 |
+| Telmisartan | 20 | 0,4 | 98 | TABL | 20,53 | 20,53 | 0,00 | TELMISARTAN HEU 20 | 15864717 | 67 |
+| Telmisartan | 30 | 0,5 | 28 | TABL | 14,88 | 14,88 | 0,00 | TELMISARTAN RATIOPH 30MG | 02710786 | 67 |
+| Telmisartan | 30 | 0,5 | 28 | TABL | 14,88 | 14,88 | 0,00 | TELMISARTAN ABZ 30MG | 02179434 | 67 |
+| Telmisartan | 30 | 0,5 | 56 | TABL | 17,47 | 17,47 | 0,00 | TELMISARTAN RATIOPH 30MG | 02711774 | 67 |
+| Telmisartan | 30 | 0,5 | 56 | TABL | 17,47 | 17,47 | 0,00 | TELMISARTAN ABZ 30MG | 02179440 | 67 |
+| Telmisartan | 30 | 0,5 | 98 | TABL | 21,28 | 21,28 | 0,00 | TELMISARTAN ABZ 30MG | 02179492 | 67 |
+| Telmisartan | 30 | 0,5 | 98 | TABL | 21,28 | 21,28 | 0,00 | TELMISARTAN RATIOPH 30MG | 02711780 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,23 | 15,26 | -0,03 | TELMISARTAN RATIOPH 40MG | 02716547 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,23 | 15,26 | -0,03 | TELMISARTAN ABZ 40MG | 02179517 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TELMISARTAN HEU 40 | 15864723 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TELMISARTAN 1A PHARMA 40MG | 01620874 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | FTBL | 15,26 | 15,26 | 0,00 | TELMISARTAN GLENMARK 40MG | 11047648 | 67 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TELMISARTAN HEU 40MGHEUNET | 14211640 | 68 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TELMISARTAN AXIROMED 40MG | 18018070 | 68 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TELMISARTAN HEXAL 40MG | 08928316 | 68 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 15,26 | 15,26 | 0,00 | TOLURA 40MG TABLETTEN | 10079787 | 68 |
+| Telmisartan | 40 | 0,7 | 28 | TABL | 29,21 | 15,26 | 13,95 | MICARDIS 40MG | 00912959 | 68 |
+| Telmisartan | 40 | 0,7 | 30 | TABL | 15,46 | 15,46 | 0,00 | TELMISARTAN ZENTIVA 40MG | 18794710 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,18 | 18,21 | -0,03 | TELMISARTAN RATIOPH 40MG | 02716642 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,18 | 18,21 | -0,03 | TELMISARTAN ABZ 40MG | 02179546 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTAN HEXAL 40MG | 10014256 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTAN AXIROMED 40MG | 18018087 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TOLURA 40MG TABLETTEN | 10079801 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTAN HEU 40 | 15864746 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | FTBL | 18,21 | 18,21 | 0,00 | TELMISARTAN GLENMARK 40MG | 11047654 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTANZENTIVA 40MG | 10001756 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTAN 1A PHARMA 40MG | 01620880 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 18,21 | 18,21 | 0,00 | TELMISARTAN HEU 40MGHEUNET | 14211657 | 68 |
+| Telmisartan | 40 | 0,7 | 56 | TABL | 44,73 | 18,21 | 26,52 | MICARDIS 40MG | 00912965 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | FTBL | 20,83 | 22,54 | -1,71 | TELMISARTAN GLENMARK 40MG | 11047660 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 20,83 | 22,54 | -1,71 | TELMISARTAN HEU 40MGHEUNET | 14211663 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 20,83 | 22,54 | -1,71 | TELMISARTAN PUREN 40MG TAB | 18457237 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 20,83 | 22,54 | -1,71 | TELMISARTAN AL 40 MG TAB | 07202936 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 20,83 | 22,54 | -1,71 | TELMISARTAN RATIOPH 40MG | 02716889 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 20,91 | 22,54 | -1,63 | TELMISARTAN STADA 40MG | 08738426 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,51 | 22,54 | -0,03 | TELMISARTAN ABZ 40MG | 02179747 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,51 | 22,54 | -0,03 | TELMISARTAN HEXAL 40MG | 08928322 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,51 | 22,54 | -0,03 | TELMISARTAN 1A PHARMA 40MG | 01620934 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,51 | 22,54 | -0,03 | TELMISARTAN MICRO LABS40MG | 13881367 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,54 | 22,54 | 0,00 | TELMISARTAN AXIROMED 40MG | 18018093 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 22,54 | 22,54 | 0,00 | TELMISARTAN HEU 40 | 15864752 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 44,96 | 22,54 | 22,42 | MICARDIS 40MG TABLETTEN | 16924373 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 44,97 | 22,54 | 22,43 | MICARDIS 40MG TABLETTEN | 07137908 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 44,97 | 22,54 | 22,43 | MICARDIS 40MG TABLETTEN | 19122237 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 44,97 | 22,54 | 22,43 | MICARDIS 40MG | 00288679 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 45,59 | 22,54 | 23,05 | MICARDIS 40MG TABLETTEN | 01426936 | 68 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 55,07 | 22,54 | 32,53 | MICARDIS 40MG TABLETTEN | 19253235 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 55,10 | 22,54 | 32,56 | MICARDIS 40MG | 10547024 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 59,63 | 22,54 | 37,09 | MICARDIS 40MG TABLETTEN | 04479459 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 59,69 | 22,54 | 37,15 | MICARDIS 40MG | 00912971 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 59,82 | 22,54 | 37,28 | MICARDIS 40MG TABLETTEN | 01341275 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 69,08 | 22,54 | 46,54 | MICARDIS 40MG TABLETTEN | 01883651 | 69 |
+| Telmisartan | 40 | 0,7 | 98 | TABL | 93,64 | 22,54 | 71,10 | MICARDIS 40MG TABLETTEN | 00171457 | 69 |
+| Telmisartan | 40 | 0,7 | 100 | TABL | 22,72 | 22,74 | -0,02 | TOLURA 40 MG TABLETTEN | 10300074 | 69 |
+| Telmisartan | 40 | 0,7 | 100 | TABL | 22,74 | 22,74 | 0,00 | TELMISARTANZENTIVA 40MG | 10353538 | 69 |
+| Telmisartan | 60 | 1,1 | 28 | TABL | 15,84 | 15,84 | 0,00 | TELMISARTAN RATIOPH 60MG | 02717044 | 69 |
+| Telmisartan | 60 | 1,1 | 28 | TABL | 15,84 | 15,84 | 0,00 | TELMISARTAN ABZ 60MG | 02179753 | 69 |
+| Telmisartan | 60 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | TELMISARTAN RATIOPH 60MG | 02717104 | 69 |
+| Telmisartan | 60 | 1,1 | 56 | TABL | 19,37 | 19,37 | 0,00 | TELMISARTAN ABZ 60MG | 02179977 | 69 |
+| Telmisartan | 60 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | TELMISARTAN ABZ 60MG | 02180868 | 69 |
+| Telmisartan | 60 | 1,1 | 98 | TABL | 24,51 | 24,51 | 0,00 | TELMISARTAN RATIOPH 60MG | 02718061 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,18 | 16,21 | -0,03 | TELMISARTAN ABZ 80MG | 02180880 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,18 | 16,21 | -0,03 | TELMISARTAN RATIOPH 80MG | 02718109 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TELMISARTAN AXIROMED 80MG | 18018101 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | FTBL | 16,21 | 16,21 | 0,00 | TELMISARTAN GLENMARK 80MG | 11047677 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TELMISARTAN HEXAL 80MG | 08928339 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TELMISARTAN 1A PHARMA 80MG | 01620940 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TELMISARTAN HEU 80MGHEUNET | 14211686 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TELMISARTAN HEU 80 | 15864769 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 16,21 | 16,21 | 0,00 | TOLURA 80MG TABLETTEN | 10079899 | 69 |
+| Telmisartan | 80 | 1,4 | 28 | TABL | 24,74 | 16,21 | 8,53 | MICARDIS 80MG | 00909756 | 69 |
+| Telmisartan | 80 | 1,4 | 30 | TABL | 16,49 | 16,49 | 0,00 | TELMISARTAN ZENTIVA 80MG | 18794733 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,05 | 20,08 | -0,03 | TELMISARTAN ABZ 80MG | 02181419 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,05 | 20,08 | -0,03 | TELMISARTAN RATIOPH 80MG | 02718368 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TOLURA 80MG TABLETTEN | 10079907 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTAN HEU 80 | 15864775 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTAN 1A PHARMA 80MG | 01621307 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTANZENTIVA 80MG | 10001785 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | FTBL | 20,08 | 20,08 | 0,00 | TELMISARTAN GLENMARK 80MG | 11047683 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTAN AXIROMED 80MG | 18018118 | 69 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTAN HEU 80MGHEUNET | 14211692 | 70 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 20,08 | 20,08 | 0,00 | TELMISARTAN HEXAL 80MG | 10014262 | 70 |
+| Telmisartan | 80 | 1,4 | 56 | TABL | 37,38 | 20,08 | 17,30 | MICARDIS 80MG | 00909762 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 23,60 | 25,72 | -2,12 | TELMISARTAN RATIOPH 80MG | 02718397 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | FTBL | 23,60 | 25,72 | -2,12 | TELMISARTAN GLENMARK 80MG | 11047708 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 23,60 | 25,72 | -2,12 | TELMISARTAN HEU 80MGHEUNET | 14211700 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 23,60 | 25,72 | -2,12 | TELMISARTAN STADA 80MG | 08738461 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 23,60 | 25,72 | -2,12 | TELMISARTAN PUREN 80MG TAB | 18457243 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 23,60 | 25,72 | -2,12 | TELMISARTAN AL 80 MG TAB | 07207715 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,68 | 25,72 | -0,04 | TELMISARTAN HEXAL 80MG | 08928345 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,68 | 25,72 | -0,04 | TELMISARTAN ABZ 80MG | 02181425 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,68 | 25,72 | -0,04 | TELMISARTAN MICRO LABS80MG | 13881404 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,68 | 25,72 | -0,04 | TELMISARTAN 1A PHARMA 80MG | 01621365 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,72 | 25,72 | 0,00 | TELMISARTAN AXIROMED 80MG | 18018124 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 25,72 | 25,72 | 0,00 | TELMISARTAN HEU 80 | 15864781 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 46,33 | 25,72 | 20,61 | MICARDIS 80MG TABLETTEN | 07137860 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 46,35 | 25,72 | 20,63 | MICARDIS 80MG TABLETTEN | 01430464 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 53,12 | 25,72 | 27,40 | MICARDIS 80MG TABLETTEN | 18738953 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 53,25 | 25,72 | 27,53 | MICARDIS 80MG | 00291210 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 54,81 | 25,72 | 29,09 | MICARDIS 80MG | 10758637 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 72,57 | 25,72 | 46,85 | MICARDIS 80MG TABLETTEN | 16599861 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 72,57 | 25,72 | 46,85 | MICARDIS 80MG TABLETTEN | 04479465 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 73,20 | 25,72 | 47,48 | MICARDIS 80MG | 00909779 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 73,22 | 25,72 | 47,50 | MICARDIS 80MG TABLETTEN | 03753266 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 76,93 | 25,72 | 51,21 | MICARDIS 80MG TABLETTEN | 15735724 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 83,69 | 25,72 | 57,97 | MICARDIS 80MG | 02427777 | 70 |
+| Telmisartan | 80 | 1,4 | 98 | TABL | 118,10 | 25,72 | 92,38 | MICARDIS 80MG TABLETTEN | 00171500 | 70 |
+| Telmisartan | 80 | 1,4 | 100 | TABL | 25,97 | 25,98 | -0,01 | TOLURA 80 MG TABLETTEN | 10300080 | 70 |
+| Telmisartan | 80 | 1,4 | 100 | TABL | 25,98 | 25,98 | 0,00 | TELMISARTANZENTIVA 80MG | 10353550 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,64 | 14,05 | -0,41 | VALSARAXIRO 40MG FTA | 16793221 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,64 | 14,05 | -0,41 | VALSARTAN AUROBINDO 40MG | 18352188 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,65 | 14,05 | -0,40 | VALSARTAN BASICS 40MG FTA | 08798948 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,65 | 14,05 | -0,40 | VALSARTAN AL 40MG FILMTABL | 07758349 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,65 | 14,05 | -0,40 | VALSARTAN STADA 40MG | 07778228 | 70 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 13,65 | 14,05 | -0,40 | VALSARTAN 1A PHARMA 40MG | 07581224 | 71 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | VALSACOR 40MG FILMTABL | 09269577 | 71 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | VALSARTAN PUREN 40MG FTA | 18352225 | 71 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | VALSARTAN DURA 40MG | 09239582 | 71 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 14,05 | 14,05 | 0,00 | VALSARTANZENTIVA 40MG | 08440313 | 71 |
+| Valsartan | 40 | 0,2 | 28 | FTBL | 29,63 | 14,05 | 15,58 | DIOVAN 40MG FILMTABLETTEN | 02428995 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 13,61 | 14,64 | -1,03 | VALSARTAN STADA 80MG | 07778257 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 13,61 | 14,64 | -1,03 | VALSARAXIRO 80MG FTA | 16793238 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 13,61 | 14,64 | -1,03 | VALSARTAN ABZ 80MG FTA | 07608207 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,11 | 14,64 | -0,53 | VALSARTAN 1A PHARMA 80MG | 07581276 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,63 | 14,64 | -0,01 | VALSARTAN BASICS 80MG FTA | 08471839 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,63 | 14,64 | -0,01 | VALSARTAN HENNIG 80MG | 09067201 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | VALSARTAN AUROBINDO 80MG | 18429086 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | VALSACOR 80MG FILMTABL | 09269608 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | VALSARTANZENTIVA 80MG | 08440359 | 71 |
+| Valsartan | 80 | 0,4 | 28 | FTBL | 14,64 | 14,64 | 0,00 | VALSARTAN PUREN 80MG FTA | 18429146 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 15,26 | 17,03 | -1,77 | VALSARTAN STADA 80MG | 07778263 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 15,26 | 17,03 | -1,77 | VALSARTAN ABZ 80MG FTA | 07608236 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 15,26 | 17,03 | -1,77 | VALSARAXIRO 80MG FTA | 16793244 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 16,14 | 17,03 | -0,89 | VALSARTAN 1A PHARMA 80MG | 07581649 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 16,15 | 17,03 | -0,88 | VALSARTAN DURA 80MG | 09239599 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 17,02 | 17,03 | -0,01 | VALSARTAN BASICS 80MG FTA | 07762144 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | VALSARTAN PUREN 80MG FTA | 18429175 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | VALSARTANZENTIVA 80MG | 08440365 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | VALSACOR 80MG FILMTABL | 09269614 | 71 |
+| Valsartan | 80 | 0,4 | 56 | FTBL | 17,03 | 17,03 | 0,00 | VALSARTAN AUROBINDO 80MG | 18429092 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | VALSARAXIRO 80MG FTA | 16793250 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | VALSARTAN RATIOPHARM 80 MG | 06906285 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | VALSARTAN HENNIG 80MG | 09067224 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,19 | 20,53 | -1,34 | VALSARTAN AUROBINDO 80MG | 18352194 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | VALSARTAN AL 80MG FILMTABL | 07758378 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | VALSARTAN BASICS 80MG FTA | 07762150 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 19,21 | 20,53 | -1,32 | VALSARTAN STADA 80MG | 07778292 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,50 | 20,53 | -0,03 | VALSARTAN DURA 80MG | 09239607 | 71 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSARTANZENTIVA 80MG | 08440371 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSARTAN HEXAL 80MG | 07607030 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSARTAN PUREN 80MG FTA | 18352248 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSACOR 80MG FILMTABL | 09269620 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSARTAN ABZ 80MG FTA | 07608288 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 20,53 | 20,53 | 0,00 | VALSARTAN 1A PHARMA 80MG | 07581655 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 46,36 | 20,53 | 25,83 | DIOVAN 80MG FILMTABLETTEN | 15735061 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 46,46 | 20,53 | 25,93 | DIOVAN 80MG | 19427296 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 46,47 | 20,53 | 25,94 | DIOVAN 80MG FILMTABLETTEN | 20106999 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 46,48 | 20,53 | 25,95 | DIOVAN 80MG FILMTABLETTEN | 14018469 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 56,69 | 20,53 | 36,16 | DIOVAN 80MG FTA | 10851590 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 56,72 | 20,53 | 36,19 | DIOVAN 80MG FILMTABLETTEN | 18424686 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 56,83 | 20,53 | 36,30 | DIOVAN 80MG | 10116407 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 57,13 | 20,53 | 36,60 | DIOVAN 80MG | 09484956 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 63,65 | 20,53 | 43,12 | DIOVAN 80MG | 10177308 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 66,18 | 20,53 | 45,65 | DIOVAN 80MG FILMTABLETTEN | 14277343 | 72 |
+| Valsartan | 80 | 0,4 | 98 | FTBL | 93,51 | 20,53 | 72,98 | DIOVAN 80 | 01499579 | 72 |
+| Valsartan | 120 | 0,6 | 28 | FTBL | 15,05 | 15,05 | 0,00 | VALSARTAN ABZ 120MG FTA | 07608302 | 72 |
+| Valsartan | 120 | 0,6 | 98 | FTBL | 21,94 | 21,94 | 0,00 | VALSARTAN ABZ 120MG FTA | 07608325 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 14,59 | 15,41 | -0,82 | VALSARTAN ABZ 160MG FTA | 07608331 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 14,59 | 15,41 | -0,82 | VALSARAXIRO 160MG FTA | 16793267 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 14,60 | 15,41 | -0,81 | VALSARTAN STADA 160MG | 07778300 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 14,74 | 15,41 | -0,67 | VALSARTAN 1A PHARMA 160MG | 07581974 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,40 | 15,41 | -0,01 | VALSARTAN HENNIG 160MG | 09067230 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,40 | 15,41 | -0,01 | VALSARTAN BASICS 160MG FTA | 08471845 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | VALSACOR 160MG FILMTABL | 09269637 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | VALSARTAN PUREN 160MG FTA | 18429181 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | VALSARTANZENTIVA 160MG | 08440419 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 15,41 | 15,41 | 0,00 | VALSARTAN AUROBINDO 160MG | 18429123 | 72 |
+| Valsartan | 160 | 0,8 | 28 | FTBL | 30,23 | 15,41 | 14,82 | DIOVAN 160MG | 04948463 | 72 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 17,28 | 18,54 | -1,26 | VALSARTAN DURA 160MG | 09239613 | 72 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 17,34 | 18,54 | -1,20 | VALSARTAN ABZ 160MG FTA | 07608360 | 72 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 17,34 | 18,54 | -1,20 | VALSARAXIRO 160MG FTA | 16793273 | 72 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 17,34 | 18,54 | -1,20 | VALSARTAN STADA 160MG | 07778323 | 72 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 17,34 | 18,54 | -1,20 | VALSARTAN 1A PHARMA 160MG | 07582028 | 73 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 18,53 | 18,54 | -0,01 | VALSARTAN BASICS 160MG FTA | 07762167 | 73 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | VALSARTAN AUROBINDO 160MG | 18429063 | 73 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | VALSARTAN PUREN 160MG FTA | 18429198 | 73 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | VALSACOR 160MG FILMTABL | 09269643 | 73 |
+| Valsartan | 160 | 0,8 | 56 | FTBL | 18,54 | 18,54 | 0,00 | VALSARTANZENTIVA 160MG | 08440431 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,29 | 23,09 | -1,80 | VALSARTAN AUROBINDO 160MG | 18352202 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,34 | 23,09 | -1,75 | VALSARTAN RATIOPHARM 160MG | 06906380 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,34 | 23,09 | -1,75 | VALSARTAN HENNIG 160MG | 09067276 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,34 | 23,09 | -1,75 | VALSARAXIRO 160MG FTA | 16793296 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,35 | 23,09 | -1,74 | VALSARTAN BASICS 160MG FTA | 07762173 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,35 | 23,09 | -1,74 | VALSARTAN STADA 160MG | 07778346 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 21,37 | 23,09 | -1,72 | VALSARTAN AL 160MG FILMTAB | 07758409 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,07 | 23,09 | -0,02 | VALSARTAN DURA 160MG | 09239636 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSARTANZENTIVA 160MG | 08440460 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSACOR 160MG FILMTABL | 09269666 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSARTAN 1A PHARMA 160MG | 07582057 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSARTAN HEXAL 160MG | 07607076 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSARTAN PUREN 160MG FTA | 18352254 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 23,09 | 23,09 | 0,00 | VALSARTAN ABZ 160MG FTA | 07608377 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 46,89 | 23,09 | 23,80 | DIOVAN 160MG PROTECT FTA | 19709416 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 46,97 | 23,09 | 23,88 | DIOVAN 160MG FILMTABLETTEN | 15735055 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 46,98 | 23,09 | 23,89 | DIOVAN 160MG PROTECT FTA | 20107007 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 46,99 | 23,09 | 23,90 | DIOVAN 160MG PROTECT FTA | 20290709 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 46,99 | 23,09 | 23,90 | DIOVAN 160MG PROTECT FTA | 14018475 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 47,05 | 23,09 | 23,96 | DIOVAN 160MG PROTECT | 19427273 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 47,11 | 23,09 | 24,02 | DIOVAN 160MG PROTECT | 13577706 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 67,21 | 23,09 | 44,12 | DIOVAN 160MG PROTECT FILMT | 14277372 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 68,98 | 23,09 | 45,89 | DIOVAN 160 MG PROTECT FTA | 17874105 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 69,00 | 23,09 | 45,91 | DIOVAN 160MG | 04948492 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 69,09 | 23,09 | 46,00 | DIOVAN 160MG | 09236193 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 72,01 | 23,09 | 48,92 | DIOVAN 160MG PROTECT | 10979019 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 75,01 | 23,09 | 51,92 | DIOVAN 160MG | 10086907 | 73 |
+| Valsartan | 160 | 0,8 | 98 | FTBL | 110,86 | 23,09 | 87,77 | DIOVAN 160MG PROTECT FILMT | 01878472 | 73 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,14 | 16,33 | -0,19 | VALSARTAN BASICS 320MG FTA | 08798888 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSARTAN AUROBINDO 320MG | 18429100 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSARTAN 1A PHARMA 320MG | 07582063 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSACOR 320MG FILMTABL | 09269689 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSARTAN PUREN 320MG FTA | 18429212 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSARAXIRO 320MG FTA | 16793304 | 74 |
+| Valsartan | 320 | 1,5 | 28 | FTBL | 16,33 | 16,33 | 0,00 | VALSARTANZENTIVA 320MG | 08440477 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,27 | 20,28 | -0,01 | VALSARTAN BASICS 320MG FTA | 08798925 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN ABZ 320MG FTA | 07608822 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN DURA 320MG | 09333803 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN AUROBINDO 320MG | 18429117 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN PUREN 320MG FTA | 18429229 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN STADA 320MG | 07778375 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTANZENTIVA 320MG | 08440603 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSACOR 320MG FILMTABL | 09269695 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARTAN 1A PHARMA 320MG | 07582092 | 74 |
+| Valsartan | 320 | 1,5 | 56 | FTBL | 20,28 | 20,28 | 0,00 | VALSARAXIRO 320MG FTA | 16793310 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 23,90 | 26,07 | -2,17 | VALSARTAN AUROBINDO 320MG | 18352219 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 23,90 | 26,07 | -2,17 | VALSARAXIRO 320MG FTA | 16793327 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 23,90 | 26,07 | -2,17 | VALSARTAN RATIOPHARM 320MG | 06906428 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 23,91 | 26,07 | -2,16 | VALSARTAN AL 320MG FILMTAB | 07758438 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,05 | 26,07 | -0,02 | VALSACOR 320MG FILMTABL | 09269703 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,05 | 26,07 | -0,02 | VALSARTAN DURA 320MG | 09333826 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,06 | 26,07 | -0,01 | VALSARTAN BASICS 320MG FTA | 08798931 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | VALSARTAN ABZ 320MG FTA | 07608839 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | VALSARTAN 1A PHARMA 320MG | 07582100 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | VALSARTANZENTIVA 320MG | 08440744 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | VALSARTAN STADA 320MG | 07778381 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 26,07 | 26,07 | 0,00 | VALSARTAN PUREN 320MG FTA | 18352231 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 100,92 | 26,07 | 74,85 | DIOVAN 320MG FORTE FILMTAB | 10916013 | 74 |
+| Valsartan | 320 | 1,5 | 98 | FTBL | 137,50 | 26,07 | 111,43 | DIOVAN 320MG FORTE FILMTAB | 01878555 | 74 |
