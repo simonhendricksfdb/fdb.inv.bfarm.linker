@@ -102,6 +102,9 @@ def parse_medizinfuchs_pack(
         "total_quantity": None,
         "quantity_unit": None,
         "saleable_pack_count": None,
+        "outer_pack_multiplier": None,
+        "containers_per_outer": None,
+        "structure_depth": None,
     }
 
     if not raw_text:
@@ -118,6 +121,50 @@ def parse_medizinfuchs_pack(
         r"Packung(?:en)?|ml|l|µl|ul|mg|g|kg|"
         r"µg|ug|Dose(?:n)?"
     )
+
+    nested_structured = re.fullmatch(
+        rf"\s*(\d+(?:[.,]\d+)?)\s*x\s*"
+        rf"(\d+(?:[.,]\d+)?)\s*x\s*"
+        rf"(\d+(?:[.,]\d+)?)\s*"
+        rf"({unit_pattern})\s*",
+        text,
+        flags=re.IGNORECASE,
+    )
+
+    if nested_structured:
+        outer_multiplier = normalise_number(
+            nested_structured.group(1)
+        )
+        containers_per_outer = normalise_number(
+            nested_structured.group(2)
+        )
+        per_container = normalise_number(
+            nested_structured.group(3)
+        )
+        unit = normalise_unit(
+            nested_structured.group(4)
+        )
+
+        container_count = (
+            outer_multiplier
+            * containers_per_outer
+        )
+
+        result.update({
+            "parse_status": "PARSED_STRUCTURE",
+            "outer_pack_multiplier": outer_multiplier,
+            "containers_per_outer": containers_per_outer,
+            "container_count": container_count,
+            "quantity_per_container": per_container,
+            "total_quantity": (
+                container_count
+                * per_container
+            ),
+            "quantity_unit": unit,
+            "structure_depth": 3,
+        })
+
+        return result
 
     structured = re.fullmatch(
         rf"\s*(\d+(?:[.,]\d+)?)\s*x\s*"
@@ -140,6 +187,7 @@ def parse_medizinfuchs_pack(
             "quantity_per_container": per_container,
             "total_quantity": count * per_container,
             "quantity_unit": unit,
+            "structure_depth": 2,
         })
 
         return result
