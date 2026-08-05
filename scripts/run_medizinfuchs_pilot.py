@@ -219,9 +219,27 @@ def main() -> None:
             try:
                 lookup = client.lookup_pzn(pzn)
 
+                source_name = str(
+                    source_row.get("source_name")
+                    or source_row.get("product_name")
+                    or ""
+                )
+
+                medizinfuchs_name = str(
+                    lookup.get("product_name") or ""
+                )
+
                 result = {
                     **source_row,
                     "medizinfuchs": lookup,
+                    "product_identity_audit": {
+                        "source_name": source_name,
+                        "medizinfuchs_name": medizinfuchs_name,
+                        "names_exactly_equal": (
+                            source_name.strip().casefold()
+                            == medizinfuchs_name.strip().casefold()
+                        ),
+                    },
                 }
 
                 status = str(

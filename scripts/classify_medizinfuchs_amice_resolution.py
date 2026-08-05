@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from collections import Counter
@@ -471,14 +472,56 @@ def classify_row(
     }
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Classify Medizinfuchs-to-AMIce pack "
+            "reconciliation outcomes."
+        )
+    )
+    parser.add_argument(
+        "--input",
+        type=Path,
+        default=INPUT_FILE,
+        help="Matcher output JSONL file.",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=OUTPUT_FILE,
+        help="Classified output JSONL file.",
+    )
+    parser.add_argument(
+        "--summary-output",
+        type=Path,
+        default=None,
+        help=(
+            "Optional summary JSON path. By default it is "
+            "derived from --output."
+        ),
+    )
+    return parser.parse_args()
+
+
 def main() -> None:
+    args = parse_args()
+
+    input_file = args.input
+    output_file = args.output
+    summary_file = (
+        args.summary_output
+        if args.summary_output is not None
+        else output_file.with_name(
+            f"{output_file.stem}_summary.json"
+        )
+    )
     output_rows = []
 
     classification_counts = Counter()
     detail_counts = Counter()
     pack_status_counts = Counter()
 
-    with INPUT_FILE.open(encoding="utf-8") as handle:
+    with input_file.open(encoding="utf-8") as handle:
         for line in handle:
             if not line.strip():
                 continue
@@ -503,12 +546,12 @@ def main() -> None:
                 resolution["pack_resolution_status"]
             ] += 1
 
-    OUTPUT_FILE.parent.mkdir(
+    output_file.parent.mkdir(
         parents=True,
         exist_ok=True,
     )
 
-    with OUTPUT_FILE.open(
+    with output_file.open(
         "w",
         encoding="utf-8",
     ) as handle:
@@ -534,7 +577,7 @@ def main() -> None:
         ),
     }
 
-    SUMMARY_FILE.write_text(
+    summary_file.write_text(
         json.dumps(
             summary,
             indent=2,
@@ -553,8 +596,8 @@ def main() -> None:
         print(f"{count:4d}  {status}")
 
     print()
-    print(f"Wrote: {OUTPUT_FILE}")
-    print(f"Wrote: {SUMMARY_FILE}")
+    print(f"Wrote: {output_file}")
+    print(f"Wrote: {summary_file}")
 
 
 if __name__ == "__main__":

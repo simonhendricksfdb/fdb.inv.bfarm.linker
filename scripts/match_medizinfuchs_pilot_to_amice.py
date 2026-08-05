@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import math
 import re
@@ -297,6 +298,7 @@ def nested_unit_structure_matches(
         presentation
     )
 
+
     inner_count = presentation.get(
         "inner_container_count"
     )
@@ -364,9 +366,37 @@ def presentation_saleable_unit_counts(
     return counts
 
 
+def supports_discrete_container_count_mapping(
+    source_form: str | None,
+) -> bool:
+    """
+    Return True where a Medizinfuchs physical structure such as
+    "5 x 0.5 ml" can safely be compared with an AMIce count of
+    five discrete containers or dosage units.
+
+    This deliberately excludes general oral/topical liquids and
+    combination packs.
+    """
+
+    text = str(source_form or "").casefold()
+
+    return bool(re.search(
+        r"augentropfen|"
+        r"einzeldosenbehältnis|"
+        r"einzeldosisbehältnis|"
+        r"zäpfchen|suppositor|"
+        r"injektions|"
+        r"fertigspritze|"
+        r"flüssige verdünnung zur injektion|"
+        r"suspension für einen vernebler",
+        text,
+    ))
+
+
 def match_candidate(
     parsed: dict[str, Any],
     presentation: dict[str, Any],
+    source_form: str | None = None,
 ) -> dict[str, Any]:
     matched: list[str] = []
     conflicts: list[str] = []
@@ -395,6 +425,103 @@ def match_candidate(
     candidate_counts = presentation_saleable_unit_counts(
         presentation
     )
+
+    # Medizinfuchs may describe a discrete single-dose presentation
+    # using its physical container structure, while AMIce may express
+    # the same presentation either physically or as a count of units.
+    #
+    # Use direct AMIce fields here rather than the broader inferred
+    # candidate-count set. This prevents outer-carton counts from
+    # creating false presentation matches.
+    candidate_inner_count = presentation.get(
+        "inner_container_count"
+    )
+
+    candidate_is_unit_model = (
+        candidate_unit == "unit"
+        or candidate_inner_unit == "unit"
+    )
+
+    direct_inner_count_matches = (
+        source_count is not None
+        and candidate_inner_count is not None
+        and same_number(
+            source_count,
+            candidate_inner_count,
+        )
+    )
+
+    candidate_unit_total_matches = (
+        source_count is not None
+        and candidate_is_unit_model
+        and candidate_total is not None
+        and same_number(
+            source_count,
+            candidate_total,
+        )
+    )
+
+    physical_per_container_matches = (
+        source_per is not None
+        and source_unit is not None
+        and source_unit != "unit"
+        and candidate_per is not None
+        and candidate_inner_unit == source_unit
+        and same_number(
+            source_per,
+            candidate_per,
+        )
+    )
+
+    physical_aggregate_total_matches = (
+        source_total is not None
+        and source_unit is not None
+        and source_unit != "unit"
+        and candidate_total is not None
+        and candidate_unit == source_unit
+        and same_number(
+            source_total,
+            candidate_total,
+        )
+    )
+
+    source_explicitly_counts_units = (
+        source_unit == "unit"
+        and source_per is not None
+    )
+
+    structured_container_count_match = (
+        parsed.get("parse_status") == "PARSED_STRUCTURE"
+        and source_count is not None
+        and source_count > 1
+        and supports_discrete_container_count_mapping(
+            source_form
+        )
+        and (
+            candidate_unit_total_matches
+            or (
+                direct_inner_count_matches
+                and physical_per_container_matches
+                and physical_aggregate_total_matches
+            )
+            or (
+                direct_inner_count_matches
+                and source_explicitly_counts_units
+            )
+        )
+    )
+
+    if structured_container_count_match:
+        return {
+            "matched_fields": [
+                "structured_container_count_to_amice_unit_count"
+            ],
+            "conflicting_fields": [],
+            "unavailable_fields": [
+                "physical_quantity_vs_discrete_unit_representation"
+            ],
+            "match_strength": "STRONG",
+        }
 
     active_ingredients = (
         parsed.get("active_ingredients")
@@ -710,10 +837,12 @@ def classify_record(
     return "NO_AMICE_PRESENTATION_MATCH", []
 
 
-def load_medizinfuchs() -> dict[str, dict[str, Any]]:
+def load_medizinfuchs(
+    input_path: Path,
+) -> dict[str, dict[str, Any]]:
     results = {}
 
-    with MEDIZINFUCHS_FILE.open(
+    with input_path.open(
         encoding="utf-8"
     ) as handle:
         for line in handle:
@@ -728,12 +857,61 @@ def load_medizinfuchs() -> dict[str, dict[str, Any]]:
     return results
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Match Medizinfuchs PZN pack evidence to AMIce "
+            "pack presentations."
+        )
+    )
+    parser.add_argument(
+        "--input",
+        type=Path,
+        default=MEDIZINFUCHS_FILE,
+        help="Medizinfuchs result JSONL file.",
+    )
+    parser.add_argument(
+        "--amice-input",
+        type=Path,
+        default=AMICE_FILE,
+        help="MedKnowledge/AMIce association JSONL file.",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=OUTPUT_FILE,
+        help="Output match JSONL file.",
+    )
+    parser.add_argument(
+        "--summary-output",
+        type=Path,
+        default=None,
+        help=(
+            "Optional summary JSON path. By default it is "
+            "derived from --output."
+        ),
+    )
+    return parser.parse_args()
+
+
 def main() -> None:
-    med_by_pzn = load_medizinfuchs()
+    args = parse_args()
+
+    input_file = args.input
+    amice_file = args.amice_input
+    output_file = args.output
+    summary_file = (
+        args.summary_output
+        if args.summary_output is not None
+        else output_file.with_name(
+            f"{output_file.stem}_summary.json"
+        )
+    )
+    med_by_pzn = load_medizinfuchs(input_file)
     status_counts: Counter[str] = Counter()
     output_rows: list[dict[str, Any]] = []
 
-    with AMICE_FILE.open(encoding="utf-8") as handle:
+    with amice_file.open(encoding="utf-8") as handle:
         for line in handle:
             if not line.strip():
                 continue
@@ -855,6 +1033,9 @@ def main() -> None:
                     "match": match_candidate(
                         parsed,
                         presentation,
+                        source_form=amice_row.get(
+                            "source_form"
+                        ),
                     ),
                 })
 
@@ -883,12 +1064,12 @@ def main() -> None:
                 "candidate_matches": candidate_matches,
             })
 
-    OUTPUT_FILE.parent.mkdir(
+    output_file.parent.mkdir(
         parents=True,
         exist_ok=True,
     )
 
-    with OUTPUT_FILE.open(
+    with output_file.open(
         "w",
         encoding="utf-8",
     ) as handle:
@@ -906,7 +1087,7 @@ def main() -> None:
         "status_counts": dict(status_counts),
     }
 
-    SUMMARY_FILE.write_text(
+    summary_file.write_text(
         json.dumps(
             summary,
             indent=2,
@@ -916,15 +1097,15 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    print("Medizinfuchs to AMIce pilot matching:")
+    print("Medizinfuchs to AMIce matching:")
     print()
 
     for status, count in status_counts.most_common():
         print(f"{count:4d}  {status}")
 
     print()
-    print(f"Wrote: {OUTPUT_FILE}")
-    print(f"Wrote: {SUMMARY_FILE}")
+    print(f"Wrote: {output_file}")
+    print(f"Wrote: {summary_file}")
 
 
 if __name__ == "__main__":

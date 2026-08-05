@@ -292,9 +292,23 @@ class MedizinfuchsClient:
         section = body_text[heading_match.end():]
 
         end_match = re.search(
-            r"\n\s*(?:Erfahrungsberichte|Sitemap|"
+            r"\n\s*(?:"
+            r"Weitere Produkteigenschaften|"
+            r"Produktinformationen|"
+            r"Packungsgröße|"
+            r"Anwendungsgebiete|"
+            r"Dosierung|"
+            r"Nebenwirkungen|"
+            r"Gegenanzeigen|"
+            r"Erfahrungsberichte|"
+            r"Ähnliche Produkte|"
+            r"Weitere Angebote|"
+            r"Hersteller|"
+            r"Anbieter|"
+            r"Sitemap|"
             r"Informationen über Preisvergleichsportal|"
-            r"Sicherheit\s*&\s*Vertrauen)\b",
+            r"Sicherheit\s*&\s*Vertrauen"
+            r")\b",
             section,
             flags=re.IGNORECASE,
         )
@@ -323,8 +337,13 @@ class MedizinfuchsClient:
             name = lines[index]
 
             if re.search(
+                r"(?:"
                 r"^(?:Weitere Produkteigenschaften|Packungsgröße|"
-                r"verschreibungspflichtiges Medikament)",
+                r"verschreibungspflichtiges Medikament|Hersteller|"
+                r"Anbieter)|"
+                r"\b(?:GmbH|GmbH\s*&\s*Co\.?\s*KG|AG|KG|Ltd\.?|"
+                r"Pharma GmbH|Heilmittel GmbH)\b"
+                r")",
                 name,
                 flags=re.IGNORECASE,
             ):
