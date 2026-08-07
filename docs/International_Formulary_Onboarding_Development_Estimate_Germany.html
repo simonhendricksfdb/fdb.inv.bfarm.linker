@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>International Formulary Onboarding — Development Estimate (Germany)</title>
+<style>
+  :root {
+    --ink: #1a2230;
+    --muted: #5a6676;
+    --line: #dfe4ec;
+    --line-strong: #c3ccd9;
+    --bg: #ffffff;
+    --panel: #f6f8fb;
+    --accent: #1f5fae;
+    --accent-soft: #eaf1fa;
+    --good: #1f7a4d;
+    --warn: #9a5b00;
+    --warn-soft: #fbf1df;
+    --total-bg: #eef3f9;
+    --max-width: 60rem;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 5rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  main { max-width: var(--max-width); margin: 0 auto; }
+  h1, h2, h3 { line-height: 1.25; color: var(--ink); }
+  h1 { font-size: 1.9rem; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+  h2 {
+    font-size: 1.3rem;
+    margin: 2.6rem 0 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--line-strong);
+  }
+  h3 { font-size: 1.05rem; margin: 1.8rem 0 0.5rem; color: var(--accent); }
+  p { margin: 0.7rem 0; }
+  a { color: var(--accent); }
+  .subtitle { color: var(--muted); font-size: 1.02rem; margin-top: 0; }
+
+  .status {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    margin: 1.4rem 0 2rem;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  .status strong { color: var(--ink); }
+
+  .meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+  .meta-bar span b { color: var(--ink); font-weight: 600; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.4rem;
+    font-size: 0.9rem;
+  }
+  caption { caption-side: top; text-align: left; color: var(--muted); font-size: 0.85rem; margin-bottom: 0.4rem; }
+  th, td {
+    text-align: left;
+    padding: 0.5rem 0.7rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  thead th {
+    background: var(--panel);
+    border-bottom: 2px solid var(--line-strong);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.total td { background: var(--total-bg); font-weight: 700; border-top: 2px solid var(--line-strong); }
+  tr.grand td { background: var(--accent-soft); font-weight: 700; }
+  tr.optional td { color: var(--muted); font-style: italic; }
+  tbody tr:hover td { background: #fafcff; }
+  tr.total:hover td, tr.grand:hover td { background: var(--total-bg); }
+
+  .headline-table td.exp, .headline-table th.exp { background: var(--accent-soft); font-weight: 700; color: var(--ink); }
+
+  code, .mono {
+    font-family: "SF Mono", "Cascadia Code", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.85em;
+    background: var(--panel);
+    padding: 0.08em 0.35em;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+  }
+
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.7rem 1.1rem;
+    background: var(--panel);
+    border-left: 4px solid var(--line-strong);
+    border-radius: 0 6px 6px 0;
+    color: var(--muted);
+  }
+  blockquote strong { color: var(--ink); }
+
+  .callout {
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    margin: 1.2rem 0;
+    font-size: 0.92rem;
+    border: 1px solid;
+  }
+  .callout.warn { background: var(--warn-soft); border-color: #e6c98a; }
+  .callout.warn strong { color: var(--warn); }
+  .callout.note { background: var(--accent-soft); border-color: #bcd4ef; }
+
+  ul, ol { margin: 0.6rem 0; padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+
+  .pill {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 0.12em 0.5em;
+    border-radius: 999px;
+    vertical-align: middle;
+  }
+  .pill.deferrable { background: var(--warn-soft); color: var(--warn); border: 1px solid #e6c98a; }
+  .pill.largest { background: var(--accent-soft); color: var(--accent); border: 1px solid #bcd4ef; }
+  .pill.contingency { background: #fdecec; color: #a52a2a; border: 1px solid #e8b4b4; }
+
+  hr { border: none; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+
+  .toc {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1rem 1.25rem 1rem 2.4rem;
+    margin: 1.5rem 0 2rem;
+    font-size: 0.9rem;
+    columns: 2;
+    column-gap: 2rem;
+  }
+  .toc li { margin: 0.2rem 0; break-inside: avoid; }
+
+  .footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 640px) {
+    body { padding: 1.5rem 0.9rem 3rem; }
+    .toc { columns: 1; }
+    table { font-size: 0.82rem; }
+    th, td { padding: 0.4rem 0.45rem; }
+  }
+  @media print {
+    body { padding: 0; font-size: 11pt; color: #000; }
+    h2 { page-break-after: avoid; }
+    table, blockquote, .callout, .status { page-break-inside: avoid; }
+    tbody tr:hover td { background: transparent; }
+    .toc { columns: 2; }
+    a { color: #000; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="meta-bar">
+    <span><b>Document type:</b> Development estimate</span>
+    <span><b>Market:</b> Germany (first implementation)</span>
+    <span><b>Unit:</b> Developer-days</span>
+    <span><b>Status:</b> For business case</span>
+  </div>
+
+  <h1>International Formulary Onboarding — Development Estimate</h1>
+  <p class="subtitle">Germany, first implementation of a reusable international onboarding capability</p>
+
+  <div class="status">
+    <strong>Document status.</strong> Development estimation document to inform a business case for productionising the International Formulary Onboarding capability, with Germany as the first market. Derived from the validated Germany Proof of Concept (POC) in this repository, the Executive Summary and Detailed Architecture documents, and a structured requirements-scoping exercise. The estimate is expressed in <strong>developer-days</strong> assuming <strong>a pair of developers working with agentic coding assistance</strong>. Figures are <strong>planning estimates that incorporate explicit assumptions</strong> (see §3). They are not a fixed-price quotation.
+  </div>
+
+  <ol class="toc">
+    <li><a href="#s1">Purpose and scope</a></li>
+    <li><a href="#s2">Basis of estimate (method)</a></li>
+    <li><a href="#s3">Key decisions and assumptions</a></li>
+    <li><a href="#s4">What exists today vs what must be built</a></li>
+    <li><a href="#s5">Phase estimates</a></li>
+    <li><a href="#s6">Summary</a></li>
+    <li><a href="#s7">Reusable core vs Germany-specific</a></li>
+    <li><a href="#s8">Second-market marginal cost</a></li>
+    <li><a href="#s9">Sensitivity — matching variants</a></li>
+    <li><a href="#s10">Dependencies and prerequisites</a></li>
+    <li><a href="#s11">Risks</a></li>
+    <li><a href="#s12">Effort excluded from totals</a></li>
+    <li><a href="#s13">Headline for the business case</a></li>
+  </ol>
+
+  <h2 id="s1">1. Purpose and scope</h2>
+  <p>FDB is deciding whether to fund the production build of a reusable <strong>International Formulary Onboarding and Coverage Engine</strong>, with Germany as the first delivered market. This document estimates the development effort required.</p>
+
+  <h3>In scope</h3>
+  <ul>
+    <li>A reusable onboarding engine, with the country-specific work separated from the reusable core.</li>
+    <li>Germany end to end: BfArM ingestion → source enrichment → terminology normalisation → canonical artefact → Med Knowledge candidate retrieval and hybrid matching → graded confidence/policy routing → <strong>a human review and authoring application</strong> → push to Apollo via MCP.</li>
+    <li><strong>Conventional medicines only.</strong></li>
+    <li>An illustrative <strong>marginal cost for a second market</strong>.</li>
+  </ul>
+
+  <h3>Out of scope (explicitly)</h3>
+  <ul>
+    <li>The <strong>non-conventional / homoeopathic</strong> onboarding route (~34% of the German source). Deferred to a separate, separately-costed phase of work.</li>
+    <li>Any <strong>Apollo-side</strong> development. Apollo is treated purely as the import destination.</li>
+    <li>Any <strong>build of the Med Knowledge API/DB</strong> or the <strong>Apollo MCP-import endpoint</strong> — these are FDB-provided prerequisites (see §10).</li>
+    <li><strong>Non-developer effort</strong> — clinical/terminology SME time, dedicated QA, project management. A material real cost (see §12) but, per the agreed unit, <strong>not</strong> included in the developer-day figures.</li>
+  </ul>
+
+  <h2 id="s2">2. Basis of estimate (method)</h2>
+  <table>
+    <thead><tr><th style="width:26%">Parameter</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Unit</strong></td><td>Developer-days. One developer-day = one developer, one working day, <strong>with agentic coding assistance</strong>.</td></tr>
+      <tr><td><strong>Team model</strong></td><td>A pair of developers using agentic coding. The agentic-coding productivity uplift is <strong>baked into the “Expected” column</strong> (see assumption A-1).</td></tr>
+      <tr><td><strong>Ranges</strong></td><td>Three-point per phase: <strong>Low / Expected / High</strong>. “Low” ≈ strong agentic leverage and few surprises; “High” ≈ closer to traditional throughput and/or dependency friction.</td></tr>
+      <tr><td><strong>POC posture</strong></td><td>The POC is treated as a <strong>validated reference and specification, not reusable production code</strong>. The estimate assumes a <strong>production rebuild</strong>, but applies a <strong>lower contingency than a cold start</strong> because the POC has de-risked the design and matching approach.</td></tr>
+      <tr><td><strong>Matching approach costed</strong></td><td>The <strong>recommended hybrid</strong>: deterministic compatibility + vector recall + selective constrained LLM comparison. A sensitivity note covers leaner/richer variants (§9).</td></tr>
+      <tr><td><strong>Structure</strong></td><td>Phased. Phases 1–6 form the core delivery; Phase 7 (ongoing-operations hardening) is <strong>deferrable</strong>.</td></tr>
+    </tbody>
+  </table>
+
+  <blockquote>
+    <strong>Why the “Expected” figures look lower than a traditional estimate.</strong> They already assume agentic-coding throughput. A conventional (non-agentic) estimate for the same scope would be materially higher. The uplift is applied more aggressively to code-heavy work and less to design, clinical/terminology, integration and safety-testing work, which agentic tooling accelerates less.
+  </blockquote>
+
+  <h2 id="s3">3. Key decisions and assumptions (register)</h2>
+  <p>These were settled during requirements scoping and are the foundation of the estimate. If any change, the estimate changes.</p>
+  <table>
+    <thead><tr><th style="width:5%">#</th><th style="width:52%">Decision / assumption</th><th>Impact if wrong</th></tr></thead>
+    <tbody>
+      <tr><td>A-1</td><td>Agentic-coding uplift is real and sustained; it is baked into “Expected”.</td><td>Under-uplift pushes actuals toward the “High” column.</td></tr>
+      <tr><td>A-2</td><td>Reusable engine, Germany first; country logic isolated in adapter/enrichment layer.</td><td>Affects the second-market marginal (§8).</td></tr>
+      <tr><td>A-3</td><td>Conventional medicines only; non-conventional deferred.</td><td>Adding non-conventional is separate, additional scope.</td></tr>
+      <tr><td>A-4</td><td>Apollo is an import sink only; push via <strong>MCP</strong>; our side only.</td><td>If FDB must build the Apollo MCP-import endpoint, that is additional and separately owned.</td></tr>
+      <tr><td>A-5</td><td><strong>The tool owns human review and authoring</strong> — feedback on automatic matches, confidence-scored candidate selection, and authoring of Apollo-bound fields for new products/packs. Largest workstream (Phase 5).</td><td>The single biggest driver; de-scoping tiers materially change the total.</td></tr>
+      <tr><td>A-6</td><td>Relational <strong>system-of-record</strong> with workflow state + append-only audit.</td><td>Central to Phases 1 and 5.</td></tr>
+      <tr><td>A-7</td><td>Med Knowledge accessed via a <strong>live API/DB</strong> provided by FDB. The <strong>vector index remains a built/refreshed artefact</strong> derived from MK data (embeddings cannot be served live).</td><td>If no live MK access exists, Phase 4 must add an extract-and-load path (roughly cost-neutral to slightly higher).</td></tr>
+      <tr><td>A-8</td><td>Deployment/orchestration stays on the <strong>existing Orkes Conductor</strong> platform. <strong>Containerisation and CI/CD are net-new</strong> (none exist today), built in Phase 1.</td><td>A different platform re-bases Phases 1, 2, 4, 7.</td></tr>
+      <tr><td>A-9</td><td>SSO/identity is <strong>integrated, not built</strong>; RBAC with reviewer / approver / admin roles; modest (low-double-digit) concurrent content users.</td><td>Higher concurrency or bespoke identity increases Phase 5.</td></tr>
+      <tr><td>A-10</td><td><strong>Pack-information sources are pluggable</strong>. A source dying is handled by a developer building a new adapter; <strong>automated source discovery is excluded</strong> from the baseline.</td><td>Automated discovery would be a materially larger, research-flavoured build.</td></tr>
+      <tr><td>A-11</td><td><strong>DSV files</strong> arrive by email every 15 days and are <strong>manually dropped</strong> into a storage account. <strong>No delta</strong> — each drop requires <strong>snapshot diffing</strong> to derive added/changed/withdrawn PZNs.</td><td>Snapshot reconciliation and withdrawn-record handling are easy to under-scope; Phase 2 (mechanism) and Phase 7 (operation).</td></tr>
+      <tr><td>A-12</td><td><strong>Festbeträge</strong> are public PDFs published every 15 days. The POC parsed <strong>pre-converted markdown</strong>, so <strong>automated PDF→structured extraction is net-new</strong> and fragile to layout drift.</td><td>Costed in Phase 2 with elevated contingency.</td></tr>
+      <tr><td>A-13</td><td>Committed Orkes production credentials must be <strong>rotated</strong>; secret management added in Phase 1.</td><td>Security hygiene; small effort, real risk if skipped.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s4">4. What exists today (POC) versus what must be built</h2>
+  <p>From a structural review of the repository (~50k lines of Python):</p>
+  <ul>
+    <li><strong>Production-shaped and tested (~11%, ~6,700 lines):</strong> <code>bfarm_linker/</code> + <code>orchestration/</code> — BfArM DSV → <strong>AMIce Playwright enrichment</strong> → <strong>deterministic classification</strong> → enriched JSON/CSV, running as an <strong>Orkes Conductor worker</strong>. The only genuine end-to-end path today.</li>
+    <li><strong>Research scripts (~80%, ~40k lines):</strong> Med Knowledge candidate indexing, vector retrieval (ChromaDB + Azure embeddings), constrained-LLM rerank (Gemini via Orkes/Vertex), cohort analyses. <strong>Validated as evidence, but not integrated, not tested, driven by loose output files.</strong></li>
+    <li><strong>Documentation only (no code):</strong> the canonical-artefact schema, coverage/policy routing, and the <strong>Apollo bridge</strong>.</li>
+    <li><strong>Partial clients not wired into the runtime:</strong> <code>medizinfuchs_client.py</code>, <code>shop_apotheke_client.py</code>, and Festbeträge parsing exist but are invoked only from pilot/analysis scripts.</li>
+    <li><strong>Scaffolding gaps:</strong> no CI, no container, no lint config, undeclared script dependencies, committed production secrets.</li>
+  </ul>
+  <p><strong>Implication:</strong> the AMIce enrichment path and the deterministic matching core are genuinely de-risked and partly reusable in shape; almost everything else is a build, and the review/authoring application is entirely net-new.</p>
+
+  <h2 id="s5">5. Phase estimates</h2>
+  <p>Each phase is costed in developer-days (Low / Expected / High). Rationale notes what is credited to the POC and what is net-new.</p>
+
+  <h3>Phase 1 — Foundations</h3>
+  <p>Canonical formulary schema freeze; relational system-of-record with workflow state model and append-only audit; repository hardening (CI/CD, containerisation, dependency hygiene, secret rotation).</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>1 — Foundations</td><td class="num">25</td><td class="num">35</td><td class="num">55</td></tr></tbody>
+  </table>
+  <ul>
+    <li>Canonical schema is documented but not implemented as a frozen, validated contract — real design work across source/clinical/commercial/evidence/matching/Apollo field groups.</li>
+    <li>The system-of-record, workflow state machine and audit trail are net-new and underpin Phase 5.</li>
+    <li>Containerisation and CI are net-new (A-8); secret rotation per A-13.</li>
+  </ul>
+
+  <h3>Phase 2 — Germany source ingestion and enrichment <span class="pill contingency">elevated contingency</span></h3>
+  <p>BfArM DSV resolution; <strong>DSV manual-drop ingestion + snapshot-diff/change-detection</strong> (A-11); AMIce enrichment hardened into the runtime; <strong>pluggable pack-source adapter layer</strong> (A-10) wiring medizinfuchs / shop-apotheke and future sources into runtime reconciliation; <strong>Festbeträge PDF fetch + structured extraction</strong> (A-12); resilience and caching.</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>2 — Germany ingestion &amp; enrichment</td><td class="num">40</td><td class="num">55</td><td class="num">85</td></tr></tbody>
+  </table>
+  <ul>
+    <li>AMIce Playwright path and deterministic parsing are partly reusable in shape (credited) — but productionising, caching and resilience remain.</li>
+    <li>DSV snapshot diffing (no delta feed) and withdrawn-record handling are net-new.</li>
+    <li>The pluggable pack-source interface + moving reconciliation from pilot scripts into the runtime is net-new.</li>
+    <li>Festbeträge PDF→structured extraction is net-new (POC used pre-converted markdown) and fragile — the main reason for elevated contingency, alongside three scraped sites with no APIs.</li>
+  </ul>
+
+  <h3>Phase 3 — Terminology normalisation service</h3>
+  <p>Integrate EDQM (dose form/route), UCUM (units), UMLS and curated references; build the <strong>FDB mapping/curation layer</strong>; retain original source values alongside canonical values.</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>3 — Terminology normalisation</td><td class="num">28</td><td class="num">40</td><td class="num">65</td></tr></tbody>
+  </table>
+  <ul>
+    <li>POC has inventory/template builders only — no unified normaliser.</li>
+    <li>Genuine clinical-informatics complexity: salts/hydrates/active moiety, strength representation (concentration vs total dose, per-actuation, denominators), dose-form/route mapping. The architecture doc flags these as recurring hard cases.</li>
+  </ul>
+
+  <h3>Phase 4 — Med Knowledge retrieval and hybrid matching</h3>
+  <p>Live MK API/DB client + query-time snapshotting (A-7); deterministic compatibility engine (partly exists); vector index build/refresh as an Orkes task; selective constrained LLM comparison; graded confidence/policy routing.</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>4 — MK retrieval &amp; hybrid matching</td><td class="num">42</td><td class="num">60</td><td class="num">95</td></tr></tbody>
+  </table>
+  <ul>
+    <li>Deterministic checks (<code>matching.py</code>, <code>pack_matching.py</code>) are partly reusable (credited).</li>
+    <li>Vector retrieval and LLM rerank exist only as evaluation scripts + an Orkes workflow — consolidation into production modules/tasks is net-new.</li>
+    <li>MK live-access client depends on FDB providing suitable access (dependency D-2, §10).</li>
+    <li>Policy/confidence routing (auto-reuse vs review vs no-link) is documented but not built.</li>
+  </ul>
+
+  <h3>Phase 5 — Review and authoring application <span class="pill largest">largest workstream</span></h3>
+  <p>The tool’s core human surface (A-5): feedback on automatically identified matches; presentation of confidence-scored Med Knowledge candidates for selection/alignment; authoring of Apollo-bound fields for new products and packs; work queue; inline source-evidence display (AMIce URL, pack sources, compatibility findings); SSO + RBAC (A-9); reviewer-feedback capture.</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>5 — Review &amp; authoring app (tier b baseline)</td><td class="num">65</td><td class="num">90</td><td class="num">140</td></tr></tbody>
+  </table>
+  <ul>
+    <li>Entirely net-new — the POC has no UI.</li>
+    <li>Full-stack internal web application: backend API over the system-of-record, multiple route-specific screens, authoring forms with validation, audit capture, SSO integration.</li>
+    <li>Optional <strong>tier (c) ergonomics</strong> — terminology pickers, side-by-side candidate diffing, bulk actions, assignment/collaboration — itemised separately below and <strong>not</strong> in the baseline total.</li>
+  </ul>
+  <table>
+    <thead><tr><th>De-scopable increment</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr class="optional"><td>5c — clinical authoring ergonomics</td><td class="num">30</td><td class="num">40</td><td class="num">55</td></tr></tbody>
+  </table>
+
+  <h3>Phase 6 — Apollo MCP bridge</h3>
+  <p>Work-package/content schema mapping; MCP transport; validation; idempotency. <strong>Our side only</strong> (A-4).</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>6 — Apollo MCP bridge</td><td class="num">18</td><td class="num">25</td><td class="num">40</td></tr></tbody>
+  </table>
+  <ul><li>Documented design only today. Depends on the Apollo MCP-import contract existing (dependency D-1, §10).</li></ul>
+
+  <h3>Phase 7 — Ongoing-operations hardening <span class="pill deferrable">deferrable</span></h3>
+  <p>15-day scheduled refresh cadence; operationalise DSV and Festbeträge change-detection; monitoring/alerting across the architecture’s metric set; scraping-breakage detection and graceful degradation.</p>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody><tr><td>7 — Ongoing-ops hardening</td><td class="num">20</td><td class="num">30</td><td class="num">50</td></tr></tbody>
+  </table>
+  <ul><li>Can be deferred if the first goal is a one-off initial German load; required for sustainable 15-day operation.</li></ul>
+
+  <h2 id="s6">6. Summary</h2>
+  <p>All figures in developer-days.</p>
+  <table class="headline-table">
+    <thead><tr><th>Phase</th><th class="num">Low</th><th class="num exp">Expected</th><th class="num">High</th></tr></thead>
+    <tbody>
+      <tr><td>1 — Foundations</td><td class="num">25</td><td class="num exp">35</td><td class="num">55</td></tr>
+      <tr><td>2 — Germany ingestion &amp; enrichment</td><td class="num">40</td><td class="num exp">55</td><td class="num">85</td></tr>
+      <tr><td>3 — Terminology normalisation</td><td class="num">28</td><td class="num exp">40</td><td class="num">65</td></tr>
+      <tr><td>4 — MK retrieval &amp; hybrid matching</td><td class="num">42</td><td class="num exp">60</td><td class="num">95</td></tr>
+      <tr><td>5 — Review &amp; authoring app (baseline)</td><td class="num">65</td><td class="num exp">90</td><td class="num">140</td></tr>
+      <tr><td>6 — Apollo MCP bridge</td><td class="num">18</td><td class="num exp">25</td><td class="num">40</td></tr>
+      <tr class="total"><td>Core delivery (Phases 1–6)</td><td class="num">218</td><td class="num exp">305</td><td class="num">480</td></tr>
+      <tr><td>7 — Ongoing-ops hardening <span class="pill deferrable">deferrable</span></td><td class="num">20</td><td class="num exp">30</td><td class="num">50</td></tr>
+      <tr class="total"><td>Core + ongoing-ops (1–7)</td><td class="num">238</td><td class="num exp">335</td><td class="num">530</td></tr>
+      <tr class="optional"><td>5c — authoring ergonomics (optional increment)</td><td class="num">30</td><td class="num">40</td><td class="num">55</td></tr>
+      <tr class="grand"><td>Full scope (1–7 + 5c)</td><td class="num">268</td><td class="num">375</td><td class="num">585</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Elapsed-time view (a pair of developers)</h3>
+  <p>Developer-days are <strong>total effort</strong>, not calendar time. With a pair working concurrently and pairing on the hardest slices, elapsed time is roughly <strong>effort ÷ ~1.8</strong> (not ÷2 — pairing on shared problems is not fully parallel).</p>
+  <table>
+    <thead><tr><th>Scenario</th><th class="num">Expected dev-days</th><th class="num">Approx. elapsed (pair)</th></tr></thead>
+    <tbody>
+      <tr><td>Core delivery (1–6)</td><td class="num">305</td><td class="num">~5.5–6 months</td></tr>
+      <tr><td>Core + ongoing-ops (1–7)</td><td class="num">335</td><td class="num">~6–7 months</td></tr>
+      <tr><td>Full scope (1–7 + 5c)</td><td class="num">375</td><td class="num">~7–8 months</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.85rem;color:var(--muted)">Assumes ~21 working days/developer/month and no extended dependency stalls.</p>
+
+  <h2 id="s7">7. First-market split: reusable core vs Germany-specific</h2>
+  <p>To show the reuse premium, the core-delivery Expected figure is apportioned by how country-agnostic each workstream is.</p>
+  <table>
+    <thead><tr><th>Workstream</th><th>Nature</th><th class="num">Approx. share of core Expected (305 dd)</th></tr></thead>
+    <tbody>
+      <tr><td>Foundations, canonical model, SoR/audit (P1)</td><td>Reusable core</td><td class="num">~35</td></tr>
+      <tr><td>MK retrieval &amp; hybrid matching (P4)</td><td>Reusable core</td><td class="num">~60</td></tr>
+      <tr><td>Review &amp; authoring app (P5)</td><td>Reusable core</td><td class="num">~90</td></tr>
+      <tr><td>Apollo MCP bridge (P6)</td><td>Reusable core</td><td class="num">~25</td></tr>
+      <tr><td>Terminology service (P3)</td><td>Mostly reusable core + per-market mappings</td><td class="num">~30 core / ~10 DE</td></tr>
+      <tr><td>Germany ingestion &amp; enrichment (P2)</td><td><strong>Germany-specific adapter</strong></td><td class="num">~55</td></tr>
+      <tr class="total"><td>Totals</td><td></td><td class="num">~240 core / ~65 DE</td></tr>
+    </tbody>
+  </table>
+  <p>Roughly <strong>four-fifths of the first-market build is reusable</strong> across future markets. The country-specific cost concentrates in ingestion/enrichment (P2) and a slice of terminology mappings (P3).</p>
+
+  <h2 id="s8">8. Second-market marginal cost (illustrative)</h2>
+  <p>For a <strong>generic comparable EU-style market</strong>, reusing the canonical model, matching, policy, review/authoring application and Apollo bridge, the marginal build is dominated by a new source adapter + enrichment + market-specific terminology mappings.</p>
+  <table>
+    <thead><tr><th>Component</th><th class="num">Low</th><th class="num">Expected</th><th class="num">High</th></tr></thead>
+    <tbody>
+      <tr><td>New country source adapter + enrichment (pluggable pack sources)</td><td class="num">30</td><td class="num">45</td><td class="num">70</td></tr>
+      <tr><td>Market-specific terminology mappings &amp; curation</td><td class="num">12</td><td class="num">20</td><td class="num">32</td></tr>
+      <tr><td>Matching/policy tuning &amp; validation for the new market</td><td class="num">10</td><td class="num">15</td><td class="num">25</td></tr>
+      <tr><td>Integration, config, regression</td><td class="num">6</td><td class="num">10</td><td class="num">18</td></tr>
+      <tr class="total"><td>Second-market marginal</td><td class="num">58</td><td class="num">90</td><td class="num">145</td></tr>
+    </tbody>
+  </table>
+  <p><strong>≈ 90 dev-days expected vs ≈ 305 for the first market</strong> — the payoff of the reusable-core investment. Strongly dependent on the second market’s source-data quality, availability and whether it is pack-level or product-level; a market with clean APIs would trend to the low end, one requiring heavy scraping to the high end.</p>
+
+  <h2 id="s9">9. Sensitivity — matching-approach variants</h2>
+  <p>The estimate costs the recommended hybrid. The unsettled matching decision affects <strong>Phase 4 only</strong>:</p>
+  <table>
+    <thead><tr><th>Variant</th><th class="num">Phase 4 Expected</th><th class="num">Δ vs hybrid</th><th>Trade-off</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Leaner</strong> — deterministic + vector, <strong>no LLM</strong></td><td class="num">~45</td><td class="num">−15 dd</td><td>Loses the LLM’s recovery of correctly-retrieved-but-mis-ranked candidates (the POC’s main uplift); more items fall to human review.</td></tr>
+      <tr><td><strong>Hybrid (costed)</strong></td><td class="num">60</td><td class="num">—</td><td>Validated approach: ~90% confirmed-correct on automatic LLM selections in the POC.</td></tr>
+      <tr><td><strong>Richer</strong> — broader LLM use across more of the population</td><td class="num">~75</td><td class="num">+15 dd</td><td>Higher run-time token cost and less determinism/auditability; the POC evidence favours <em>selective</em>, not universal, LLM use.</td></tr>
+    </tbody>
+  </table>
+  <p>The hybrid is the recommended and validated middle path. The variance here is small relative to Phase 5.</p>
+
+  <h2 id="s10">10. Dependencies and prerequisites (FDB-provided, out of dev scope)</h2>
+  <table>
+    <thead><tr><th style="width:6%">#</th><th style="width:40%">Dependency</th><th>Risk if not ready</th></tr></thead>
+    <tbody>
+      <tr><td>D-1</td><td><strong>Apollo MCP-import endpoint / contract.</strong> Phase 6 costs our side only.</td><td>If Apollo cannot receive via MCP or has no defined import contract, Phase 6 is blocked and additional (Apollo-side) work is required, separately owned.</td></tr>
+      <tr><td>D-2</td><td><strong>Med Knowledge live API/DB access</strong> (A-7).</td><td>If unavailable, Phase 4 must add an extract-and-load path; roughly cost-neutral-to-higher and adds a data-refresh dependency.</td></tr>
+      <tr><td>D-3</td><td><strong>Reliable 15-day DSV email → storage-account drop</strong> (A-11).</td><td>Manual drop is a human process; missed/late drops stall the 15-day cadence.</td></tr>
+      <tr><td>D-4</td><td><strong>SSO/identity provider</strong> to integrate against (A-9).</td><td>Absence forces a bespoke auth build, increasing Phase 5.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s11">11. Risks (for the business case, not costed as dev-days)</h2>
+  <table>
+    <thead><tr><th style="width:6%">#</th><th style="width:34%">Risk</th><th>Notes / mitigation</th></tr></thead>
+    <tbody>
+      <tr><td>R-1</td><td><strong>Scraped-source volatility &amp; ToS.</strong> Enrichment depends on Playwright scraping BfArM AMIce, medizinfuchs.de and shop-apotheke.com — no APIs. Sites change markup, rate-limit, block, and <strong>may be withdrawn</strong>.</td><td><strong>Business go/no-go input, not a dev line.</strong> Requires a ToS/legal review of each scraped source. Mitigated technically by the pluggable pack-source adapter (A-10) and elevated Phase 2 contingency. Recommend confirming legal basis before committing.</td></tr>
+      <tr><td>R-2</td><td><strong>Pack-source disappearance</strong> (Festbeträge, shop-apotheke).</td><td>Adapter architecture (A-10) means replacement is a scoped dev task, not a re-architecture — but a replacement source must be <em>found</em> (manual) and <em>onboarded</em>.</td></tr>
+      <tr><td>R-3</td><td><strong>Festbeträge PDF layout drift</strong> every 15 days (A-12).</td><td>Automated extraction is net-new and fragile; captured in Phase 2 contingency and Phase 7 monitoring.</td></tr>
+      <tr><td>R-4</td><td><strong>DSV snapshot reconciliation</strong> complexity (A-11) — deriving change with no delta, handling withdrawals.</td><td>Easy to under-scope; explicit Phase 2 line.</td></tr>
+      <tr><td>R-5</td><td><strong>Clinical safety of automatic matching.</strong> Wrong automatic links carry clinical risk.</td><td>The POC observed no wrong retained auto-links after the safety gate, but this is not a guarantee. Requires clinical SME validation (see §12) and conservative policy thresholds.</td></tr>
+      <tr><td>R-6</td><td><strong>Committed production secrets</strong> (A-13).</td><td>Rotate Orkes credentials and add secret management in Phase 1.</td></tr>
+      <tr><td>R-7</td><td><strong>Non-developer effort excluded</strong> (see §12).</td><td>The developer-day totals will understate true delivery cost and duration if read in isolation.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s12">12. Honesty note — effort excluded from the developer-day totals</h2>
+  <div class="callout warn">
+    <p>Per the agreed unit, the figures above are <strong>developer-days only</strong>. A safe, clinically credible delivery of this system will also require, and the business case should budget separately for:</p>
+    <ul style="margin-bottom:0">
+      <li><strong>Clinical / terminology SME input</strong> — curating the FDB mapping layer, defining acceptable clinical equivalence, and validating matching safety. Substantial and on the critical path for Phases 3, 4 and 5.</li>
+      <li><strong>Dedicated QA / validation</strong> beyond developer testing — especially safety testing of the automatic-acceptance policy.</li>
+      <li><strong>Project management / delivery coordination</strong> across a ~6–8 month, multi-dependency programme.</li>
+    </ul>
+  </div>
+  <p>These are real costs. They are flagged here rather than folded into the developer-day figures so the business case can add them explicitly.</p>
+
+  <h2 id="s13">13. Headline for the business case</h2>
+  <div class="callout note">
+    <ul style="margin:0">
+      <li><strong>Core delivery (Phases 1–6): ~305 developer-days expected</strong> (range 218–480).</li>
+      <li><strong>Add ongoing-operations hardening (Phase 7): ~335 expected</strong> (238–530).</li>
+      <li><strong>Add optional authoring ergonomics (5c): ~375 expected</strong> (268–585).</li>
+      <li><strong>~80% of the first-market build is reusable</strong>; a <strong>second comparable market ≈ 90 developer-days</strong>.</li>
+      <li>Figures <strong>assume a pair using agentic coding</strong>, treat the <strong>POC as a validated reference (not reusable code)</strong>, and cost the <strong>recommended hybrid</strong> matching approach.</li>
+      <li><strong>Excluded and to be budgeted separately:</strong> clinical/terminology SME time, dedicated QA, project management, and any Apollo-side or Med-Knowledge-side work (FDB-provided prerequisites).</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    International Formulary Onboarding — Development Estimate (Germany, first implementation). Planning estimate for business-case use; not a fixed-price quotation. Companion to the Executive Summary and Detailed Architecture documents.
+  </div>
+
+</main>
+</body>
+</html>
