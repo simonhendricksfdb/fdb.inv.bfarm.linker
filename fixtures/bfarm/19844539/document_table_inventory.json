@@ -539,7 +539,7 @@
     "preview_rows": [
       [
         "Pharmazentralnummern (PZN)",
-        "15785805, 19844539, 15432171"
+        "19844539, 15432171, 15785805"
       ]
     ]
   },
@@ -669,7 +669,7 @@
         "-"
       ],
       [
-        "Entscheidung(en) Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -"
+        "Entscheidung(en) Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme -"
       ]
     ]
   },
@@ -681,11 +681,11 @@
     "preview_rows": [
       [
         "Datum des Beschlusses der Maßnahme",
-        "07.02.2021"
+        "04.02.2021"
       ],
       [
         "Laufende Nummer",
-        "2"
+        "1"
       ],
       [
         "Gremium",
@@ -697,11 +697,11 @@
       ],
       [
         "Datum des Beschlusses der Maßnahme",
-        "04.02.2021"
+        "07.02.2021"
       ],
       [
         "Laufende Nummer",
-        "1"
+        "2"
       ],
       [
         "Gremium",
@@ -721,11 +721,11 @@
     "preview_rows": [
       [
         "Laufende Nummer",
-        "2"
+        "1"
       ],
       [
         "Start der Maßnahme",
-        "07.02.2021"
+        "04.02.2021"
       ],
       [
         "Art der Maßnahme",
@@ -737,11 +737,11 @@
       ],
       [
         "Laufende Nummer",
-        "1"
+        "2"
       ],
       [
         "Start der Maßnahme",
-        "04.02.2021"
+        "07.02.2021"
       ],
       [
         "Art der Maßnahme",
@@ -788,7 +788,7 @@
         "-"
       ],
       [
-        "Entscheidung(en) Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -"
+        "Entscheidung(en) Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme -"
       ]
     ]
   },
@@ -800,11 +800,11 @@
     "preview_rows": [
       [
         "Datum des Beschlusses der Maßnahme",
-        "21.03.2023"
+        "23.02.2023"
       ],
       [
         "Laufende Nummer",
-        "2"
+        "1"
       ],
       [
         "Gremium",
@@ -816,11 +816,11 @@
       ],
       [
         "Datum des Beschlusses der Maßnahme",
-        "23.02.2023"
+        "21.03.2023"
       ],
       [
         "Laufende Nummer",
-        "1"
+        "2"
       ],
       [
         "Gremium",
@@ -840,11 +840,11 @@
     "preview_rows": [
       [
         "Laufende Nummer",
-        "1"
+        "2"
       ],
       [
         "Start der Maßnahme",
-        "23.02.2023"
+        "21.03.2023"
       ],
       [
         "Art der Maßnahme",
@@ -856,11 +856,11 @@
       ],
       [
         "Laufende Nummer",
-        "2"
+        "1"
       ],
       [
         "Start der Maßnahme",
-        "21.03.2023"
+        "23.02.2023"
       ],
       [
         "Art der Maßnahme",

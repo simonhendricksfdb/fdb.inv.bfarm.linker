@@ -1,0 +1,136 @@
+{
+  "source": "AMICE",
+  "organisations_by_role": {
+    "Zulassungsinhaber*": [
+      {
+        "role_label": "Zulassungsinhaber*",
+        "pu_number": "3000816",
+        "name": "Desitin Arzneimittel GmbH",
+        "street_address": "Weg beim Jäger 214",
+        "postal_code_and_city": "22335 Hamburg",
+        "administrative_region": null,
+        "federal_state": "Hamburg",
+        "country": "Deutschland",
+        "raw_fields": {
+          "PU-Nummer": "3000816",
+          "Name": "Desitin Arzneimittel GmbH",
+          "Straße Hausnummer": "Weg beim Jäger 214",
+          "PLZ Ort": "22335 Hamburg",
+          "Regierungsbezirk": null,
+          "Bundesland": "Hamburg",
+          "Land": "Deutschland"
+        }
+      }
+    ],
+    "Hersteller Endfreigabe": [
+      {
+        "role_label": "Hersteller Endfreigabe",
+        "pu_number": "3000816",
+        "name": "Desitin Arzneimittel GmbH",
+        "street_address": "Weg beim Jäger 214",
+        "postal_code_and_city": "22335 Hamburg",
+        "administrative_region": null,
+        "federal_state": "Hamburg",
+        "country": "Deutschland",
+        "raw_fields": {
+          "PU-Nummer": "3000816",
+          "Name": "Desitin Arzneimittel GmbH",
+          "Straße Hausnummer": "Weg beim Jäger 214",
+          "PLZ Ort": "22335 Hamburg",
+          "Regierungsbezirk": null,
+          "Bundesland": "Hamburg",
+          "Land": "Deutschland"
+        }
+      }
+    ],
+    "Wirkstoffherstellung": [
+      {
+        "role_label": "Wirkstoffherstellung",
+        "pu_number": "8102792",
+        "name": "Hetero Labs Limited (BS 1)",
+        "street_address": "Unit-I, Survey No. 10, I.D.A. -",
+        "postal_code_and_city": "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA",
+        "administrative_region": null,
+        "federal_state": null,
+        "country": "Indien",
+        "raw_fields": {
+          "PU-Nummer": "8102792",
+          "Name": "Hetero Labs Limited (BS 1)",
+          "Straße Hausnummer": "Unit-I, Survey No. 10, I.D.A. -",
+          "PLZ Ort": "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA",
+          "Land": "Indien"
+        }
+      }
+    ]
+  },
+  "authorisation_holders": [
+    {
+      "role_label": "Zulassungsinhaber*",
+      "pu_number": "3000816",
+      "name": "Desitin Arzneimittel GmbH",
+      "street_address": "Weg beim Jäger 214",
+      "postal_code_and_city": "22335 Hamburg",
+      "administrative_region": null,
+      "federal_state": "Hamburg",
+      "country": "Deutschland",
+      "raw_fields": {
+        "PU-Nummer": "3000816",
+        "Name": "Desitin Arzneimittel GmbH",
+        "Straße Hausnummer": "Weg beim Jäger 214",
+        "PLZ Ort": "22335 Hamburg",
+        "Regierungsbezirk": null,
+        "Bundesland": "Hamburg",
+        "Land": "Deutschland"
+      }
+    }
+  ],
+  "batch_release_manufacturers": [
+    {
+      "role_label": "Hersteller Endfreigabe",
+      "pu_number": "3000816",
+      "name": "Desitin Arzneimittel GmbH",
+      "street_address": "Weg beim Jäger 214",
+      "postal_code_and_city": "22335 Hamburg",
+      "administrative_region": null,
+      "federal_state": "Hamburg",
+      "country": "Deutschland",
+      "raw_fields": {
+        "PU-Nummer": "3000816",
+        "Name": "Desitin Arzneimittel GmbH",
+        "Straße Hausnummer": "Weg beim Jäger 214",
+        "PLZ Ort": "22335 Hamburg",
+        "Regierungsbezirk": null,
+        "Bundesland": "Hamburg",
+        "Land": "Deutschland"
+      }
+    }
+  ],
+  "active_substance_manufacturers": [
+    {
+      "role_label": "Wirkstoffherstellung",
+      "pu_number": "8102792",
+      "name": "Hetero Labs Limited (BS 1)",
+      "street_address": "Unit-I, Survey No. 10, I.D.A. -",
+      "postal_code_and_city": "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA",
+      "administrative_region": null,
+      "federal_state": null,
+      "country": "Indien",
+      "raw_fields": {
+        "PU-Nummer": "8102792",
+        "Name": "Hetero Labs Limited (BS 1)",
+        "Straße Hausnummer": "Unit-I, Survey No. 10, I.D.A. -",
+        "PLZ Ort": "502319 GADDAPOTHARAM VILLAGE, JINNARAM MANDAL, SANGAREDDY DISTRICT, TELANGANA",
+        "Land": "Indien"
+      }
+    }
+  ],
+  "authorisation_holder_names": [
+    "Desitin Arzneimittel GmbH"
+  ],
+  "batch_release_manufacturer_names": [
+    "Desitin Arzneimittel GmbH"
+  ],
+  "active_substance_manufacturer_names": [
+    "Hetero Labs Limited (BS 1)"
+  ]
+}

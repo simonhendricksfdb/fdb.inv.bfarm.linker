@@ -2885,7 +2885,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "15785805, 19844539, 15432171",
+            "text": "19844539, 15432171, 15785805",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3594,7 +3594,7 @@
           {
             "cell_index": 0,
             "tag": "TD",
-            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -",
+            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 04.02.2021 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 07.02.2021 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme -",
             "colspan": "2",
             "rowspan": null,
             "class_name": null
@@ -3607,7 +3607,7 @@
           {
             "cell_index": 0,
             "tag": "TD",
-            "text": "Maßnahme(n) Laufende Nummer 2 Start der Maßnahme 07.02.2021 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 1 Start der Maßnahme 04.02.2021 Art der Maßnahme n/a Ende der Maßnahme -",
+            "text": "Maßnahme(n) Laufende Nummer 1 Start der Maßnahme 04.02.2021 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 2 Start der Maßnahme 07.02.2021 Art der Maßnahme n/a Ende der Maßnahme -",
             "colspan": "2",
             "rowspan": null,
             "class_name": null
@@ -3636,7 +3636,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "07.02.2021",
+            "text": "04.02.2021",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3657,7 +3657,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "2",
+            "text": "1",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3720,7 +3720,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "04.02.2021",
+            "text": "07.02.2021",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3741,7 +3741,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "1",
+            "text": "2",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3812,7 +3812,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "2",
+            "text": "1",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3833,7 +3833,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "07.02.2021",
+            "text": "04.02.2021",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3896,7 +3896,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "1",
+            "text": "2",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -3917,7 +3917,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "04.02.2021",
+            "text": "07.02.2021",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4127,7 +4127,7 @@
           {
             "cell_index": 0,
             "tag": "TD",
-            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme -",
+            "text": "Entscheidung(en) Datum des Beschlusses der Maßnahme 23.02.2023 Laufende Nummer 1 Gremium n/a Nummer des Beschlusses der Maßnahme - Datum des Beschlusses der Maßnahme 21.03.2023 Laufende Nummer 2 Gremium n/a Nummer des Beschlusses der Maßnahme -",
             "colspan": "2",
             "rowspan": null,
             "class_name": null
@@ -4140,7 +4140,7 @@
           {
             "cell_index": 0,
             "tag": "TD",
-            "text": "Maßnahme(n) Laufende Nummer 1 Start der Maßnahme 23.02.2023 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 2 Start der Maßnahme 21.03.2023 Art der Maßnahme n/a Ende der Maßnahme -",
+            "text": "Maßnahme(n) Laufende Nummer 2 Start der Maßnahme 21.03.2023 Art der Maßnahme n/a Ende der Maßnahme - Laufende Nummer 1 Start der Maßnahme 23.02.2023 Art der Maßnahme n/a Ende der Maßnahme -",
             "colspan": "2",
             "rowspan": null,
             "class_name": null
@@ -4169,7 +4169,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "21.03.2023",
+            "text": "23.02.2023",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4190,7 +4190,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "2",
+            "text": "1",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4253,7 +4253,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "23.02.2023",
+            "text": "21.03.2023",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4274,7 +4274,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "1",
+            "text": "2",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4345,7 +4345,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "1",
+            "text": "2",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4366,7 +4366,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "23.02.2023",
+            "text": "21.03.2023",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4429,7 +4429,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "2",
+            "text": "1",
             "colspan": null,
             "rowspan": null,
             "class_name": null
@@ -4450,7 +4450,7 @@
           {
             "cell_index": 1,
             "tag": "TD",
-            "text": "21.03.2023",
+            "text": "23.02.2023",
             "colspan": null,
             "rowspan": null,
             "class_name": null

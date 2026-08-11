@@ -148,7 +148,7 @@ Darreichungsform, verkürzt	Mixtur
 Wirkstoffbezeichnung	Wirkstärke
 Zonisamid	20 mg/ml
 Pharmazentralnummern
-Pharmazentralnummern (PZN)	15785805, 19844539, 15432171
+Pharmazentralnummern (PZN)	19844539, 15432171, 15785805
 Packungsgrößen-Gruppe/Verkaufsabgrenzung
 Packungsgrößen-ID	2202372_1
 Packungsgröße	Originalpackung 250 ml
@@ -187,23 +187,23 @@ Abschließendes Ergebnis	-
 Abschlussdatum	-
 
 Entscheidung(en)
-Datum des Beschlusses der Maßnahme	07.02.2021
-Laufende Nummer	2
-Gremium	n/a
-Nummer des Beschlusses der Maßnahme	-
 Datum des Beschlusses der Maßnahme	04.02.2021
 Laufende Nummer	1
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+Datum des Beschlusses der Maßnahme	07.02.2021
+Laufende Nummer	2
 Gremium	n/a
 Nummer des Beschlusses der Maßnahme	-
 
 
 Maßnahme(n)
-Laufende Nummer	2
-Start der Maßnahme	07.02.2021
-Art der Maßnahme	n/a
-Ende der Maßnahme	-
 Laufende Nummer	1
 Start der Maßnahme	04.02.2021
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Laufende Nummer	2
+Start der Maßnahme	07.02.2021
 Art der Maßnahme	n/a
 Ende der Maßnahme	-
 Pharmakovigilanzverfahren
@@ -216,23 +216,23 @@ Abschließendes Ergebnis	-
 Abschlussdatum	-
 
 Entscheidung(en)
-Datum des Beschlusses der Maßnahme	21.03.2023
-Laufende Nummer	2
-Gremium	n/a
-Nummer des Beschlusses der Maßnahme	-
 Datum des Beschlusses der Maßnahme	23.02.2023
 Laufende Nummer	1
+Gremium	n/a
+Nummer des Beschlusses der Maßnahme	-
+Datum des Beschlusses der Maßnahme	21.03.2023
+Laufende Nummer	2
 Gremium	n/a
 Nummer des Beschlusses der Maßnahme	-
 
 
 Maßnahme(n)
-Laufende Nummer	1
-Start der Maßnahme	23.02.2023
-Art der Maßnahme	n/a
-Ende der Maßnahme	-
 Laufende Nummer	2
 Start der Maßnahme	21.03.2023
+Art der Maßnahme	n/a
+Ende der Maßnahme	-
+Laufende Nummer	1
+Start der Maßnahme	23.02.2023
 Art der Maßnahme	n/a
 Ende der Maßnahme	-
 Arzneimittelbezeichnung historisch
