@@ -205,6 +205,7 @@
     <li><a href="#s4">What exists today vs what must be built</a></li>
     <li><a href="#s5">Phase estimates</a></li>
     <li><a href="#s6">Summary</a></li>
+    <li><a href="#s6a">Indicative cost (blended rate)</a></li>
     <li><a href="#s7">Reusable core vs Germany-specific</a></li>
     <li><a href="#s8">Second-market marginal cost</a></li>
     <li><a href="#s9">Sensitivity — matching variants</a></li>
@@ -238,7 +239,7 @@
     <thead><tr><th style="width:26%">Parameter</th><th>Basis</th></tr></thead>
     <tbody>
       <tr><td><strong>Unit</strong></td><td>Developer-days. One developer-day = one developer, one working day, <strong>with agentic coding assistance</strong>.</td></tr>
-      <tr><td><strong>Team model</strong></td><td>A pair of developers using agentic coding. The agentic-coding productivity uplift is <strong>baked into the “Expected” column</strong> (see assumption A-1).</td></tr>
+      <tr><td><strong>Team model</strong></td><td>Two collaborating developers (parallel work, <strong>not strict pair-programming</strong>) using agentic coding. The agentic-coding productivity uplift is <strong>baked into the “Expected” column</strong> (see A-1). Effort is measured as total person-days and is <strong>independent of team structure</strong>.</td></tr>
       <tr><td><strong>Ranges</strong></td><td>Three-point per phase: <strong>Low / Expected / High</strong>. “Low” ≈ strong agentic leverage and few surprises; “High” ≈ closer to traditional throughput and/or dependency friction.</td></tr>
       <tr><td><strong>POC posture</strong></td><td>The POC is treated as a <strong>validated reference and specification, not reusable production code</strong>. The estimate assumes a <strong>production rebuild</strong>, but applies a <strong>lower contingency than a cold start</strong> because the POC has de-risked the design and matching approach.</td></tr>
       <tr><td><strong>Matching approach costed</strong></td><td>The <strong>recommended hybrid</strong>: deterministic compatibility + vector recall + selective constrained LLM comparison. A sensitivity note covers leaner/richer variants (§9).</td></tr>
@@ -268,6 +269,7 @@
       <tr><td>A-11</td><td><strong>DSV files</strong> arrive by email every 15 days and are <strong>manually dropped</strong> into a storage account. <strong>No delta</strong> — each drop requires <strong>snapshot diffing</strong> to derive added/changed/withdrawn PZNs.</td><td>Snapshot reconciliation and withdrawn-record handling are easy to under-scope; Phase 2 (mechanism) and Phase 7 (operation).</td></tr>
       <tr><td>A-12</td><td><strong>Festbeträge</strong> are public PDFs published every 15 days. The POC parsed <strong>pre-converted markdown</strong>, so <strong>automated PDF→structured extraction is net-new</strong> and fragile to layout drift.</td><td>Costed in Phase 2 with elevated contingency.</td></tr>
       <tr><td>A-13</td><td>Committed Orkes production credentials must be <strong>rotated</strong>; secret management added in Phase 1.</td><td>Security hygiene; small effort, real risk if skipped.</td></tr>
+      <tr><td>A-14</td><td>Costed with a <strong>two-developer team: 1 senior (£330.93/day) + 1 software developer (£287.35/day)</strong> (collaborating, not strict pair-programming), assuming a roughly <strong>even (50/50) effort split</strong> → <strong>blended £309.14/developer-day</strong> (see §6a). Development build cost only.</td><td>If the effort split shifts, the blended rate moves within £287.35–£330.93 (±~7%). Excludes non-dev roles (§12), infrastructure/hosting, LLM run-time and terminology licensing.</td></tr>
     </tbody>
   </table>
 
@@ -385,17 +387,54 @@
     </tbody>
   </table>
 
-  <h3>Elapsed-time view (a pair of developers)</h3>
-  <p>Developer-days are <strong>total effort</strong>, not calendar time. With a pair working concurrently and pairing on the hardest slices, elapsed time is roughly <strong>effort ÷ ~1.8</strong> (not ÷2 — pairing on shared problems is not fully parallel).</p>
+  <h3>Elapsed-time view (two collaborating developers)</h3>
+  <p>Developer-days are <strong>total effort</strong> (person-days), not calendar time, and are <strong>independent of team structure</strong> — they measure the work content, not how it is shared. Two developers working <strong>largely in parallel and collaborating (not strict pair-programming)</strong> achieve roughly <strong>÷1.8 effective parallelism</strong>; task dependencies within a phase and coordination/integration/review overhead prevent a full ÷2.</p>
   <table>
-    <thead><tr><th>Scenario</th><th class="num">Expected dev-days</th><th class="num">Approx. elapsed (pair)</th></tr></thead>
+    <thead><tr><th>Scenario</th><th class="num">Expected dev-days</th><th class="num">Approx. elapsed (two devs)</th></tr></thead>
     <tbody>
-      <tr><td>Core delivery (1–6)</td><td class="num">305</td><td class="num">~5.5–6 months</td></tr>
-      <tr><td>Core + ongoing-ops (1–7)</td><td class="num">335</td><td class="num">~6–7 months</td></tr>
-      <tr><td>Full scope (1–7 + 5c)</td><td class="num">375</td><td class="num">~7–8 months</td></tr>
+      <tr><td>Core delivery (1–6)</td><td class="num">305</td><td class="num">~8 months</td></tr>
+      <tr><td>Core + ongoing-ops (1–7)</td><td class="num">335</td><td class="num">~9 months</td></tr>
+      <tr><td>Full scope (1–7 + 5c)</td><td class="num">375</td><td class="num">~10 months</td></tr>
     </tbody>
   </table>
-  <p style="font-size:0.85rem;color:var(--muted)">Assumes ~21 working days/developer/month and no extended dependency stalls.</p>
+  <p style="font-size:0.85rem;color:var(--muted)">Elapsed = effort ÷ 1.8 ÷ ~21 working days/developer/month; assumes no extended dependency stalls. Strict pair-programming would lengthen this and raise effort (a “pairing tax”) — parallel collaboration is assumed instead.</p>
+
+  <h2 id="s6a">6a. Indicative cost (blended day rate)</h2>
+  <p>Costed at the FDB rate card with a <strong>two-developer team (1 senior + 1 developer)</strong> (A-14):</p>
+  <ul>
+    <li>Senior developer: <strong>£330.93/day</strong></li>
+    <li>Software developer: <strong>£287.35/day</strong></li>
+    <li>Even (50/50) effort split → <strong>blended £309.14 per developer-day</strong></li>
+  </ul>
+  <div class="callout warn">
+    All figures GBP, <strong>development build cost only</strong>, indicative, rounded to the nearest pound; day rates taken as quoted (assumed exclusive of VAT). <strong>Excludes</strong> clinical/terminology SME, QA and PM effort (§12), infrastructure/hosting, LLM run-time (token) cost, and any terminology licensing.
+  </div>
+
+  <h3>Cost by scenario</h3>
+  <table class="headline-table">
+    <thead><tr><th>Scenario</th><th class="num">Low</th><th class="num exp">Expected</th><th class="num">High</th></tr></thead>
+    <tbody>
+      <tr><td>Core delivery (Phases 1–6)</td><td class="num">£67,393</td><td class="num exp">£94,288</td><td class="num">£148,387</td></tr>
+      <tr><td>Core + ongoing-ops (1–7)</td><td class="num">£73,575</td><td class="num exp">£103,562</td><td class="num">£163,844</td></tr>
+      <tr class="grand"><td>Full scope (1–7 + 5c)</td><td class="num">£82,850</td><td class="num">£115,928</td><td class="num">£180,847</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Expected cost by phase</h3>
+  <table>
+    <thead><tr><th>Phase</th><th class="num">Expected dev-days</th><th class="num">Expected cost</th></tr></thead>
+    <tbody>
+      <tr><td>1 — Foundations</td><td class="num">35</td><td class="num">£10,820</td></tr>
+      <tr><td>2 — Germany ingestion &amp; enrichment</td><td class="num">55</td><td class="num">£17,003</td></tr>
+      <tr><td>3 — Terminology normalisation</td><td class="num">40</td><td class="num">£12,366</td></tr>
+      <tr><td>4 — MK retrieval &amp; hybrid matching</td><td class="num">60</td><td class="num">£18,548</td></tr>
+      <tr><td>5 — Review &amp; authoring app (baseline)</td><td class="num">90</td><td class="num">£27,823</td></tr>
+      <tr><td>6 — Apollo MCP bridge</td><td class="num">25</td><td class="num">£7,729</td></tr>
+      <tr class="total"><td>Core delivery (1–6)</td><td class="num">305</td><td class="num">£94,288</td></tr>
+      <tr><td>7 — Ongoing-ops hardening <span class="pill deferrable">deferrable</span></td><td class="num">30</td><td class="num">£9,274</td></tr>
+      <tr class="optional"><td>5c — authoring ergonomics (optional)</td><td class="num">40</td><td class="num">£12,366</td></tr>
+    </tbody>
+  </table>
 
   <h2 id="s7">7. First-market split: reusable core vs Germany-specific</h2>
   <p>To show the reuse premium, the core-delivery Expected figure is apportioned by how country-agnostic each workstream is.</p>
@@ -425,6 +464,7 @@
       <tr class="total"><td>Second-market marginal</td><td class="num">58</td><td class="num">90</td><td class="num">145</td></tr>
     </tbody>
   </table>
+  <p>At the blended <strong>£309.14/day</strong>: <strong>£17,930 / £27,823 / £44,825</strong> (low / expected / high).</p>
   <p><strong>≈ 90 dev-days expected vs ≈ 305 for the first market</strong> — the payoff of the reusable-core investment. Strongly dependent on the second market’s source-data quality, availability and whether it is pack-level or product-level; a market with clean APIs would trend to the low end, one requiring heavy scraping to the high end.</p>
 
   <h2 id="s9">9. Sensitivity — matching-approach variants</h2>
@@ -478,12 +518,12 @@
   <h2 id="s13">13. Headline for the business case</h2>
   <div class="callout note">
     <ul style="margin:0">
-      <li><strong>Core delivery (Phases 1–6): ~305 developer-days expected</strong> (range 218–480).</li>
-      <li><strong>Add ongoing-operations hardening (Phase 7): ~335 expected</strong> (238–530).</li>
-      <li><strong>Add optional authoring ergonomics (5c): ~375 expected</strong> (268–585).</li>
-      <li><strong>~80% of the first-market build is reusable</strong>; a <strong>second comparable market ≈ 90 developer-days</strong>.</li>
-      <li>Figures <strong>assume a pair using agentic coding</strong>, treat the <strong>POC as a validated reference (not reusable code)</strong>, and cost the <strong>recommended hybrid</strong> matching approach.</li>
-      <li><strong>Excluded and to be budgeted separately:</strong> clinical/terminology SME time, dedicated QA, project management, and any Apollo-side or Med-Knowledge-side work (FDB-provided prerequisites).</li>
+      <li><strong>Core delivery (Phases 1–6): ~305 developer-days expected → ~£94,000</strong> (range £67k–£148k).</li>
+      <li><strong>Add ongoing-operations hardening (Phase 7): ~335 expected → ~£104,000</strong> (£74k–£164k).</li>
+      <li><strong>Add optional authoring ergonomics (5c): ~375 expected → ~£116,000</strong> (£83k–£181k).</li>
+      <li><strong>~80% of the first-market build is reusable</strong>; a <strong>second comparable market ≈ 90 developer-days → ~£28,000</strong>.</li>
+      <li>Costed at a <strong>two-developer team (1 senior + 1 developer)</strong> (blended <strong>£309.14/day</strong>); figures <strong>assume agentic coding</strong>, treat the <strong>POC as a validated reference (not reusable code)</strong>, and cost the <strong>recommended hybrid</strong> matching approach.</li>
+      <li><strong>Development build cost only.</strong> Excluded and to be budgeted separately: clinical/terminology SME time, dedicated QA, project management, infrastructure/hosting, LLM run-time cost, terminology licensing, and any Apollo-side or Med-Knowledge-side work (FDB-provided prerequisites).</li>
     </ul>
   </div>
 

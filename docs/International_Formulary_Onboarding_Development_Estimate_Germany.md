@@ -32,7 +32,7 @@ FDB is deciding whether to fund the production build of a reusable **Internation
 | Parameter | Basis |
 |---|---|
 | **Unit** | Developer-days. One developer-day = one developer, one working day, **with agentic coding assistance**. |
-| **Team model** | A pair of developers using agentic coding. The agentic-coding productivity uplift is **baked into the "Expected" column** (see assumption A-1). |
+| **Team model** | Two collaborating developers (parallel work, **not strict pair-programming**) using agentic coding. The agentic-coding productivity uplift is **baked into the "Expected" column** (see A-1). Effort is measured as total person-days and is **independent of team structure**. |
 | **Ranges** | Three-point per phase: **Low / Expected / High**. "Low" ≈ strong agentic leverage and few surprises; "High" ≈ closer to traditional throughput and/or dependency friction. |
 | **POC posture** | The POC is treated as a **validated reference and specification, not reusable production code**. The estimate assumes a **production rebuild**, but applies a **lower contingency than a cold start** because the POC has de-risked the design and matching approach. |
 | **Matching approach costed** | The **recommended hybrid**: deterministic compatibility + vector recall + selective constrained LLM comparison. A sensitivity note covers leaner/richer variants (§9). |
@@ -61,6 +61,7 @@ These were settled during requirements scoping and are the foundation of the est
 | **A-11** | **DSV files** arrive by email every 15 days and are **manually dropped** into a storage account. There is **no delta** — each drop requires **snapshot diffing** to derive added/changed/withdrawn PZNs. | Snapshot reconciliation and withdrawn-record handling are easy to under-scope; sits in Phase 2 (mechanism) and Phase 7 (operation). |
 | **A-12** | **Festbeträge** are public PDFs published every 15 days. The POC parsed **pre-converted markdown**, so **automated PDF→structured extraction is net-new** and fragile to layout drift. | Costed in Phase 2 with elevated contingency. |
 | **A-13** | Committed Orkes production credentials must be **rotated**; secret management added in Phase 1. | Security hygiene; small effort, real risk if skipped. |
+| **A-14** | Costed with a **two-developer team: 1 senior (£330.93/day) + 1 software developer (£287.35/day)** (collaborating, not strict pair-programming), assuming a roughly **even (50/50) effort split** → **blended £309.14/developer-day** (see §6a). Development build cost only. | If the effort split shifts, the blended rate moves within £287.35–£330.93 (±~7%). Excludes non-dev roles (§12), infrastructure/hosting, LLM run-time and terminology licensing. |
 
 ---
 
@@ -180,17 +181,51 @@ All figures in developer-days.
 | *5c — authoring ergonomics (optional increment)* | *30* | *40* | *55* |
 | **Full scope (1–7 + 5c)** | **268** | **375** | **585** |
 
-### Elapsed-time view (a pair of developers)
+### Elapsed-time view (two collaborating developers)
 
-Developer-days are **total effort**, not calendar time. With a pair working concurrently and pairing on the hardest slices, elapsed time is roughly **effort ÷ ~1.8** (not ÷2 — pairing on shared problems is not fully parallel).
+Developer-days are **total effort** (person-days), not calendar time, and are **independent of team structure** — they measure the work content, not how it is shared. Two developers working **largely in parallel and collaborating (not strict pair-programming)** achieve roughly **÷1.8 effective parallelism**; task dependencies within a phase and coordination/integration/review overhead prevent a full ÷2.
 
-| Scenario | Expected dev-days | Approx. elapsed (pair) |
+| Scenario | Expected dev-days | Approx. elapsed (two devs) |
 |---|---:|---:|
-| Core delivery (1–6) | 305 | ~5.5–6 months |
-| Core + ongoing-ops (1–7) | 335 | ~6–7 months |
-| Full scope (1–7 + 5c) | 375 | ~7–8 months |
+| Core delivery (1–6) | 305 | ~8 months |
+| Core + ongoing-ops (1–7) | 335 | ~9 months |
+| Full scope (1–7 + 5c) | 375 | ~10 months |
 
-*Assumes ~21 working days/developer/month and no extended dependency stalls.*
+*Elapsed = effort ÷ 1.8 ÷ ~21 working days/developer/month; assumes no extended dependency stalls. Strict pair-programming would lengthen this and raise effort (a "pairing tax") — parallel collaboration is assumed instead.*
+
+---
+
+## 6a. Indicative cost (blended day rate)
+
+Costed at the FDB rate card with a **two-developer team (1 senior + 1 developer)** (A-14):
+
+- Senior developer: **£330.93/day**
+- Software developer: **£287.35/day**
+- Even (50/50) effort split → **blended £309.14 per developer-day**
+
+All figures GBP, **development build cost only**, indicative, rounded to the nearest pound; day rates taken as quoted (assumed exclusive of VAT). **Excludes** clinical/terminology SME, QA and PM effort (§12), infrastructure/hosting, LLM run-time (token) cost, and any terminology licensing.
+
+### Cost by scenario
+
+| Scenario | Low | Expected | High |
+|---|---:|---:|---:|
+| Core delivery (Phases 1–6) | £67,393 | **£94,288** | £148,387 |
+| Core + ongoing-ops (1–7) | £73,575 | **£103,562** | £163,844 |
+| Full scope (1–7 + 5c) | £82,850 | **£115,928** | £180,847 |
+
+### Expected cost by phase
+
+| Phase | Expected dev-days | Expected cost |
+|---|---:|---:|
+| 1 — Foundations | 35 | £10,820 |
+| 2 — Germany ingestion & enrichment | 55 | £17,003 |
+| 3 — Terminology normalisation | 40 | £12,366 |
+| 4 — MK retrieval & hybrid matching | 60 | £18,548 |
+| 5 — Review & authoring app (baseline) | 90 | £27,823 |
+| 6 — Apollo MCP bridge | 25 | £7,729 |
+| **Core delivery (1–6)** | **305** | **£94,288** |
+| 7 — Ongoing-ops hardening *(deferrable)* | 30 | £9,274 |
+| *5c — authoring ergonomics (optional)* | *40* | *£12,366* |
 
 ---
 
@@ -223,6 +258,8 @@ For a **generic comparable EU-style market**, reusing the canonical model, match
 | Matching/policy tuning & validation for the new market | 10 | 15 | 25 |
 | Integration, config, regression | 6 | 10 | 18 |
 | **Second-market marginal** | **58** | **90** | **145** |
+
+At the blended **£309.14/day**: **£17,930 / £27,823 / £44,825** (low / expected / high).
 
 **≈ 90 dev-days expected vs ≈ 305 for the first market** — the payoff of the reusable-core investment. This is strongly dependent on the second market's source-data quality, availability and whether it is pack-level or product-level; a market with clean APIs would trend to the low end, one requiring heavy scraping to the high end.
 
@@ -281,9 +318,9 @@ These are real costs. They are flagged here rather than folded into the develope
 
 ## 13. Headline for the business case
 
-- **Core delivery (Phases 1–6): ~305 developer-days expected (range 218–480).**
-- **Add ongoing-operations hardening (Phase 7): ~335 expected (238–530).**
-- **Add optional authoring ergonomics (5c): ~375 expected (268–585).**
-- **~80% of the first-market build is reusable**; a **second comparable market ≈ 90 developer-days**.
-- Figures **assume a pair using agentic coding**, treat the **POC as a validated reference (not reusable code)**, and cost the **recommended hybrid** matching approach.
-- **Excluded and to be budgeted separately:** clinical/terminology SME time, dedicated QA, project management, and any Apollo-side or Med-Knowledge-side work (FDB-provided prerequisites).
+- **Core delivery (Phases 1–6): ~305 developer-days expected → ~£94,000 (range £67k–£148k).**
+- **Add ongoing-operations hardening (Phase 7): ~335 expected → ~£104,000 (£74k–£164k).**
+- **Add optional authoring ergonomics (5c): ~375 expected → ~£116,000 (£83k–£181k).**
+- **~80% of the first-market build is reusable**; a **second comparable market ≈ 90 developer-days → ~£28,000**.
+- Costed at a **two-developer team (1 senior + 1 developer)** (blended **£309.14/day**); figures **assume agentic coding**, treat the **POC as a validated reference (not reusable code)**, and cost the **recommended hybrid** matching approach.
+- **Development build cost only.** Excluded and to be budgeted separately: clinical/terminology SME time, dedicated QA, project management, infrastructure/hosting, LLM run-time cost, terminology licensing, and any Apollo-side or Med-Knowledge-side work (FDB-provided prerequisites).
