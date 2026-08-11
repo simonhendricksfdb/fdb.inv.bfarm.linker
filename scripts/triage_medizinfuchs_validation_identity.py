@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from collections import Counter
@@ -23,6 +24,33 @@ SUMMARY_FILE = Path(
     "output/shop_apotheke_pack_lookup/"
     "medizinfuchs_validation_250_identity_triage_summary.json"
 )
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Triage Medizinfuchs product identity audit results "
+            "into automatic acceptance or review."
+        )
+    )
+
+    parser.add_argument(
+        "--input",
+        type=Path,
+        default=INPUT_FILE,
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=OUTPUT_FILE,
+    )
+    parser.add_argument(
+        "--summary-output",
+        type=Path,
+        default=SUMMARY_FILE,
+    )
+
+    return parser.parse_args()
 
 
 STOPWORDS = {
@@ -239,10 +267,12 @@ def classify(
 
 
 def main() -> None:
+    args = parse_args()
+
     output_rows = []
     counts: Counter[str] = Counter()
 
-    with INPUT_FILE.open(encoding="utf-8") as handle:
+    with args.input.open(encoding="utf-8") as handle:
         for line in handle:
             if not line.strip():
                 continue
@@ -267,7 +297,13 @@ def main() -> None:
             output_rows.append(output)
             counts[status] += 1
 
-    with OUTPUT_FILE.open(
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.summary_output.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    with args.output.open(
         "w",
         encoding="utf-8",
     ) as handle:
@@ -295,7 +331,7 @@ def main() -> None:
         ),
     }
 
-    SUMMARY_FILE.write_text(
+    args.summary_output.write_text(
         json.dumps(
             summary,
             indent=2,

@@ -589,39 +589,108 @@ class BfarmClient:
     ) -> list[dict[str, Any]]:
         """
         Extract the complete table structure from a document-output page.
+
+        Each table includes its nearest preceding heading where that
+        heading occurs before any preceding table. This allows address
+        tables with identical structures to be distinguished by AMIce
+        role labels such as Zulassungsinhaber and Hersteller Endfreigabe.
         """
 
         return page.locator("table").evaluate_all(
             """
-            tables => tables.map((table, tableIndex) => ({
-                table_index: tableIndex,
-                id: table.id || null,
-                class_name: table.className || null,
-                caption: table.caption
-                    ? (table.caption.innerText || "")
+            tables => {
+                const normalise = value =>
+                    (value || "")
                         .replace(/\\s+/g, " ")
-                        .trim()
-                    : null,
-                rows: Array.from(table.rows).map(
-                    (row, rowIndex) => ({
-                        row_index: rowIndex,
-                        cells: Array.from(row.cells).map(
-                            (cell, cellIndex) => ({
-                                cell_index: cellIndex,
-                                tag: cell.tagName,
-                                text: (cell.innerText || "")
-                                    .replace(/\\s+/g, " ")
-                                    .trim(),
-                                colspan:
-                                    cell.getAttribute("colspan"),
-                                rowspan:
-                                    cell.getAttribute("rowspan"),
+                        .trim();
+
+                const findPrecedingHeading = table => {
+                    let element = table.previousElementSibling;
+
+                    while (element) {
+                        const tag = element.tagName.toUpperCase();
+
+                        if (
+                            tag === "H1"
+                            || tag === "H2"
+                            || tag === "H3"
+                            || tag === "H4"
+                            || tag === "H5"
+                            || tag === "H6"
+                        ) {
+                            return {
+                                tag: tag,
+                                text: normalise(
+                                    element.innerText
+                                ),
+                                id: element.id || null,
                                 class_name:
-                                    cell.className || null
-                            })
-                        )
-                    })
-                )
-            }))
+                                    element.className || null
+                            };
+                        }
+
+                        if (tag === "TABLE") {
+                            return null;
+                        }
+
+                        element = element.previousElementSibling;
+                    }
+
+                    return null;
+                };
+
+                return tables.map(
+                    (table, tableIndex) => {
+                        const rows = Array.from(
+                            table.rows
+                        ).map(
+                            (row, rowIndex) => {
+                                const cells = Array.from(
+                                    row.cells
+                                ).map(
+                                    (cell, cellIndex) => ({
+                                        cell_index: cellIndex,
+                                        tag: cell.tagName,
+                                        text: normalise(
+                                            cell.innerText
+                                        ),
+                                        colspan:
+                                            cell.getAttribute(
+                                                "colspan"
+                                            ),
+                                        rowspan:
+                                            cell.getAttribute(
+                                                "rowspan"
+                                            ),
+                                        class_name:
+                                            cell.className || null
+                                    })
+                                );
+
+                                return {
+                                    row_index: rowIndex,
+                                    cells: cells
+                                };
+                            }
+                        );
+
+                        return {
+                            table_index: tableIndex,
+                            id: table.id || null,
+                            class_name:
+                                table.className || null,
+                            caption: table.caption
+                                ? normalise(
+                                    table.caption.innerText
+                                )
+                                : null,
+                            preceding_heading:
+                                findPrecedingHeading(table),
+                            rows: rows
+                        };
+                    }
+                );
+            }
             """
         )
+

@@ -48,6 +48,185 @@ def extract_global_document_id(document_url: str) -> str:
     return values[0]
 
 
+def extract_pharmaceutical_organisations(
+    detail_page,
+) -> dict:
+    organisations = detail_page.locator(
+        "h3, h4"
+    ).evaluate_all(
+        """
+        headings => {
+            const normalise = value =>
+                (value || "")
+                    .replace(/\\s+/g, " ")
+                    .trim();
+
+            const output = [];
+            let insideOrganisationSection = false;
+
+            for (const heading of headings) {
+                const tag = heading.tagName.toUpperCase();
+                const headingText = normalise(
+                    heading.innerText
+                );
+
+                if (tag === "H3") {
+                    insideOrganisationSection =
+                        headingText ===
+                        "Pharmazeutische Unternehmer";
+                    continue;
+                }
+
+                if (
+                    tag !== "H4"
+                    || !insideOrganisationSection
+                ) {
+                    continue;
+                }
+
+                let sibling = heading.nextElementSibling;
+
+                while (
+                    sibling
+                    && sibling.tagName.toUpperCase() !== "H3"
+                    && sibling.tagName.toUpperCase() !== "H4"
+                    && sibling.tagName.toUpperCase() !== "TABLE"
+                ) {
+                    sibling = sibling.nextElementSibling;
+                }
+
+                if (
+                    !sibling
+                    || sibling.tagName.toUpperCase() !== "TABLE"
+                ) {
+                    continue;
+                }
+
+                const fields = {};
+
+                for (const row of sibling.rows) {
+                    const cells = Array.from(row.cells);
+
+                    if (cells.length < 2) {
+                        continue;
+                    }
+
+                    const label = normalise(
+                        cells[0].innerText
+                    );
+                    const value = normalise(
+                        cells[1].innerText
+                    );
+
+                    if (label) {
+                        fields[label] =
+                            value && value !== "-"
+                                ? value
+                                : null;
+                    }
+                }
+
+                output.push({
+                    role_label: headingText,
+                    fields
+                });
+            }
+
+            return output;
+        }
+        """
+    )
+
+    role_key_map = {
+        "Zulassungsinhaber*": "authorisation_holders",
+        "Zulassungsinhaber": "authorisation_holders",
+        "Hersteller Endfreigabe": (
+            "batch_release_manufacturers"
+        ),
+        "Wirkstoffherstellung": (
+            "active_substance_manufacturers"
+        ),
+    }
+
+    result = {
+        "source": "AMICE",
+        "organisations_by_role": {},
+        "authorisation_holders": [],
+        "batch_release_manufacturers": [],
+        "active_substance_manufacturers": [],
+    }
+
+    for organisation in organisations:
+        role_label = organisation["role_label"]
+        fields = organisation["fields"]
+
+        record = {
+            "role_label": role_label,
+            "pu_number": fields.get("PU-Nummer"),
+            "name": fields.get("Name"),
+            "street_address": fields.get(
+                "Straße Hausnummer"
+            ),
+            "postal_code_and_city": fields.get(
+                "PLZ Ort"
+            ),
+            "administrative_region": fields.get(
+                "Regierungsbezirk"
+            ),
+            "federal_state": fields.get(
+                "Bundesland"
+            ),
+            "country": fields.get("Land"),
+            "raw_fields": fields,
+        }
+
+        result["organisations_by_role"].setdefault(
+            role_label,
+            [],
+        ).append(record)
+
+        role_key = role_key_map.get(role_label)
+
+        if role_key:
+            result[role_key].append(record)
+
+    result["authorisation_holder_names"] = list(
+        dict.fromkeys(
+            record["name"]
+            for record in result[
+                "authorisation_holders"
+            ]
+            if record.get("name")
+        )
+    )
+
+    result[
+        "batch_release_manufacturer_names"
+    ] = list(
+        dict.fromkeys(
+            record["name"]
+            for record in result[
+                "batch_release_manufacturers"
+            ]
+            if record.get("name")
+        )
+    )
+
+    result[
+        "active_substance_manufacturer_names"
+    ] = list(
+        dict.fromkeys(
+            record["name"]
+            for record in result[
+                "active_substance_manufacturers"
+            ]
+            if record.get("name")
+        )
+    )
+
+    return result
+
+
 def main() -> None:
     OUTPUT_DIRECTORY.mkdir(
         parents=True,
@@ -170,6 +349,12 @@ def main() -> None:
                     }
                 )
 
+            organisations = (
+                extract_pharmaceutical_organisations(
+                    detail_page
+                )
+            )
+
             metadata = {
                 "pzn": PZN,
                 "document_url": document_url,
@@ -230,6 +415,18 @@ def main() -> None:
 
             (
                 OUTPUT_DIRECTORY
+                / "document_organisations.json"
+            ).write_text(
+                json.dumps(
+                    organisations,
+                    ensure_ascii=False,
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
+
+            (
+                OUTPUT_DIRECTORY
                 / "document_body.txt"
             ).write_text(
                 body_text,
@@ -272,6 +469,10 @@ def main() -> None:
                             str(
                                 OUTPUT_DIRECTORY
                                 / "document_table_inventory.json"
+                            ),
+                            str(
+                                OUTPUT_DIRECTORY
+                                / "document_organisations.json"
                             ),
                             str(
                                 OUTPUT_DIRECTORY

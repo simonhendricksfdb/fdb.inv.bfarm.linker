@@ -712,6 +712,119 @@ def _parse_historical_names(
     ]
 
 
+def _parse_pharmaceutical_organisations(
+    tables: list[dict[str, Any]],
+) -> dict[str, Any]:
+    role_key_map = {
+        "Zulassungsinhaber*": "authorisation_holders",
+        "Zulassungsinhaber": "authorisation_holders",
+        "Hersteller Endfreigabe": (
+            "batch_release_manufacturers"
+        ),
+        "Wirkstoffherstellung": (
+            "active_substance_manufacturers"
+        ),
+    }
+
+    result: dict[str, Any] = {
+        "organisations_by_role": {},
+        "authorisation_holders": [],
+        "batch_release_manufacturers": [],
+        "active_substance_manufacturers": [],
+    }
+
+    for table in tables:
+        preceding_heading = (
+            table.get("preceding_heading") or {}
+        )
+
+        role_label = _clean_text(
+            preceding_heading.get("text")
+        )
+
+        if role_label not in role_key_map:
+            continue
+
+        values = _key_value_table(table)
+
+        if not values:
+            continue
+
+        name = _empty_to_none(
+            values.get("Name")
+        )
+
+        if not name:
+            continue
+
+        record = {
+            "role_label": role_label,
+            "pu_number": _empty_to_none(
+                values.get("PU-Nummer")
+            ),
+            "name": name,
+            "street_address": _empty_to_none(
+                values.get("Straße Hausnummer")
+            ),
+            "postal_code_and_city": _empty_to_none(
+                values.get("PLZ Ort")
+            ),
+            "administrative_region": _empty_to_none(
+                values.get("Regierungsbezirk")
+            ),
+            "federal_state": _empty_to_none(
+                values.get("Bundesland")
+            ),
+            "country": _empty_to_none(
+                values.get("Land")
+            ),
+            "raw_fields": {
+                key: _empty_to_none(value)
+                for key, value in values.items()
+            },
+        }
+
+        result["organisations_by_role"].setdefault(
+            role_label,
+            [],
+        ).append(record)
+
+        result[
+            role_key_map[role_label]
+        ].append(record)
+
+    def unique_names(
+        records: list[dict[str, Any]],
+    ) -> list[str]:
+        return list(
+            dict.fromkeys(
+                record["name"]
+                for record in records
+                if record.get("name")
+            )
+        )
+
+    result["authorisation_holder_names"] = (
+        unique_names(
+            result["authorisation_holders"]
+        )
+    )
+
+    result[
+        "batch_release_manufacturer_names"
+    ] = unique_names(
+        result["batch_release_manufacturers"]
+    )
+
+    result[
+        "active_substance_manufacturer_names"
+    ] = unique_names(
+        result["active_substance_manufacturers"]
+    )
+
+    return result
+
+
 def parse_document_tables(
     tables: list[dict[str, Any]],
     *,
@@ -834,6 +947,12 @@ def parse_document_tables(
         "all_pzns": _parse_pzns(tables),
     }
 
+    organisations = (
+        _parse_pharmaceutical_organisations(
+            tables
+        )
+    )
+
     regulatory = {
         "approval_effective_date": (
             _empty_to_none(
@@ -881,5 +1000,6 @@ def parse_document_tables(
         "historical_names": (
             _parse_historical_names(tables)
         ),
+        "organisations": organisations,
         "provenance": provenance,
     }

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import unicodedata
@@ -25,6 +26,33 @@ SUMMARY_FILE = Path(
     "output/shop_apotheke_pack_lookup/"
     "medizinfuchs_validation_250_identity_summary.json"
 )
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Audit product identity between MedKnowledge and "
+            "Medizinfuchs lookup results."
+        )
+    )
+
+    parser.add_argument(
+        "--input",
+        type=Path,
+        default=INPUT_FILE,
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=OUTPUT_FILE,
+    )
+    parser.add_argument(
+        "--summary-output",
+        type=Path,
+        default=SUMMARY_FILE,
+    )
+
+    return parser.parse_args()
 
 
 def normalise_text(value: Any) -> str:
@@ -199,10 +227,12 @@ def classify_identity(
 
 
 def main() -> None:
+    args = parse_args()
+
     rows = []
     counts: Counter[str] = Counter()
 
-    with INPUT_FILE.open(encoding="utf-8") as handle:
+    with args.input.open(encoding="utf-8") as handle:
         for line in handle:
             if not line.strip():
                 continue
@@ -238,7 +268,13 @@ def main() -> None:
                 **audit,
             })
 
-    with OUTPUT_FILE.open(
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.summary_output.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    with args.output.open(
         "w",
         encoding="utf-8",
     ) as handle:
@@ -256,7 +292,7 @@ def main() -> None:
         "identity_statuses": dict(counts),
     }
 
-    SUMMARY_FILE.write_text(
+    args.summary_output.write_text(
         json.dumps(
             summary,
             indent=2,

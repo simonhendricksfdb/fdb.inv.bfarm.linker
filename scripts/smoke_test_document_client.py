@@ -53,6 +53,9 @@ def main() -> None:
             "regulatory": document[
                 "regulatory"
             ],
+            "organisations": document.get(
+                "organisations"
+            ),
             "provenance": document[
                 "provenance"
             ],
